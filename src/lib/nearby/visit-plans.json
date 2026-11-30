@@ -878,5 +878,25 @@
       "es": "Empieza en el Camino de Casabermeja, pasea hasta el estanque con esculturas y vuelve por la zona ajardinada.",
       "zh": "从 Camino de Casabermeja 入园，走到雕塑池塘，再经绿化区返回。"
     }
+  },
+  "cine-albeniz": {
+    "address": "Calle Alcazabilla 4",
+    "minutes": "10–20",
+    "kind": "theatre",
+    "walk": {
+      "en": "Find the entrance and screenings board at Alcazabilla 4. The suggested time is for a street stop. For a film, use the session’s start time and running time.",
+      "es": "Busca la entrada y la cartelera en Alcazabilla 4. El tiempo sugerido es para una parada en la calle. Si vas al cine, consulta la hora y la duración de la sesión.",
+      "zh": "在 Alcazabilla 街 4 号找入口和排片牌。建议时长适用于沿街短停。若要看电影，请按开场和片长安排。"
+    }
+  },
+  "teatro-canovas": {
+    "address": "Plaza El Ejido 5",
+    "minutes": "10–20",
+    "kind": "theatre",
+    "walk": {
+      "en": "Go to the signed entrance at Plaza El Ejido 5. Allow the suggested time for a look at the exterior, or plan around the show and its auditorium if you have a ticket.",
+      "es": "Ve al acceso señalizado en plaza El Ejido 5. El tiempo sugerido es para ver el exterior. Si tienes entrada, planifica la visita según la función y la sala.",
+      "zh": "从 Plaza El Ejido 5 号有标识的入口到访。建议时长适用于看外观，持票观演时按演出时间和演出厅安排。"
+    }
   }
 }

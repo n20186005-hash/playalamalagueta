@@ -3,6 +3,8 @@ import type { Localized } from './types';
 const q = (en: string, es: string, zh: string): Localized => ({ en, es, zh });
 
 export const questions: Record<string, Localized> = {
+  'cine-albeniz': q('What does VOSE mean in the listings?', '¿Qué significa VOSE en la cartelera?', '排片表里的 VOSE 是什么意思？'),
+  'teatro-canovas': q('How do I choose a performance for children?', '¿Cómo elijo una función para ir con niños?', '带孩子看演出时怎么选场次？'),
   'mercado-de-carranque': q('Can I make a short visit by metro?', '¿Puedo hacer una visita breve en metro?', '可以搭地铁来短暂停留吗？'),
   'parque-de-la-alegria': q('Is there a short walk suitable for a family stop?', '¿Hay un paseo corto para una parada en familia?', '有适合一家人短走的路线吗？'),
   'mercado-de-el-palo': q('Can I combine the market with a walk by the sea?', '¿Se puede combinar el mercado con un paseo junto al mar?', '可以把市场和海边散步排在同一趟吗？'),

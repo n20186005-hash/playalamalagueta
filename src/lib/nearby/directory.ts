@@ -1,3 +1,4 @@
+import { albenizAndCanovas } from './albeniz-and-canovas';
 import { carranqueAndAlegria } from './carranque-and-alegria';
 import { elPaloAndCampanillas } from './el-palo-and-campanillas';
 import { ciudadJardinAndForest } from './ciudad-jardin-and-forest';
@@ -19,7 +20,7 @@ import { secondRound } from './second-round';
 import { secondWave } from './second-wave';
 import type { Area } from './types';
 
-export const places = [...landmarks, ...streets, ...museums, ...coast, ...secondRound, ...secondWave, ...westMalaga, ...marketAndFlamenco, ...bailenAndSoho, ...morlacoAndAviation, ...mvaAndRosaleda, ...brenanAndBridge, ...sanTelmoAndCine, ...sanJuanAndLitoral, ...ciudadJardinAndForest, ...elPaloAndCampanillas, ...carranqueAndAlegria];
+export const places = [...landmarks, ...streets, ...museums, ...coast, ...secondRound, ...secondWave, ...westMalaga, ...marketAndFlamenco, ...bailenAndSoho, ...morlacoAndAviation, ...mvaAndRosaleda, ...brenanAndBridge, ...sanTelmoAndCine, ...sanJuanAndLitoral, ...ciudadJardinAndForest, ...elPaloAndCampanillas, ...carranqueAndAlegria, ...albenizAndCanovas];
 export const getPlace = (slug: string) => places.find((place) => place.slug === slug);
 
 export const checkedOn = '2026-11-24';

@@ -1,0 +1,77 @@
+import { foundation, place, type Place } from './types';
+
+export const albenizAndCanovas: Place[] = [
+  {
+    ...place(
+      'cine-albeniz', 'Cine Albéniz', 'center',
+      'https://cinealbeniz.com/', foundation('Málaga Procultura · Ayuntamiento de Málaga'),
+      [
+        'Cine Albéniz, Málaga’s municipal cinema on Calle Alcazabilla',
+        'Opened in 1945, Cine Albéniz became a venue for the Festival de Málaga. Málaga Procultura manages the municipal cinema. Its programme includes new releases and Filmoteca screenings with original audio and Spanish subtitles.',
+        'Look for the cinema frontage along Calle Alcazabilla. If you want to see a film, compare the regular listings with the Filmoteca programme and check the audio language of the session you choose.',
+        'From La Malagueta, walk west along Paseo del Parque to Plaza de la Aduana. Continue into Calle Alcazabilla and find the cinema entrance at number 4, near the Roman Theatre.',
+        'Check the date, screen and language on the cinema’s website before buying. For a specific accessibility need, ask the cinema about the auditorium for your chosen screening.',
+        'Photograph the frontage or listings from the street. Put your phone away during the film and ask staff before photographing inside.',
+        'VOSE means the film has its original audio with Spanish subtitles. Check the listed original language, since it can differ from film to film.',
+      ],
+      [
+        'Cine Albéniz, cine municipal de Málaga en calle Alcazabilla',
+        'Inaugurado en 1945, el Cine Albéniz se convirtió en una sede del Festival de Málaga. Málaga Procultura gestiona el cine municipal. La cartelera reúne estrenos y sesiones de Filmoteca en versión original con subtítulos en español.',
+        'Busca la fachada del cine en calle Alcazabilla. Para ver una película, compara la cartelera habitual con la programación de Filmoteca y comprueba el idioma de la sesión elegida.',
+        'Desde La Malagueta, ve al oeste por el Paseo del Parque hasta la plaza de la Aduana. Continúa por calle Alcazabilla y busca la entrada del cine en el número 4, cerca del Teatro Romano.',
+        'Comprueba la fecha, la sala y el idioma en la web del cine antes de comprar. Si necesitas alguna adaptación, pregunta por la sala asignada a tu sesión.',
+        'Fotografía la fachada o la cartelera desde la calle. Guarda el móvil durante la película y pregunta al personal antes de hacer fotos en el interior.',
+        'VOSE significa versión original subtitulada en español. Comprueba el idioma original indicado, porque cambia de una película a otra.',
+      ],
+      [
+        '阿尔贝尼斯电影院：阿尔卡萨比利亚街上的马拉加市立影院',
+        '阿尔贝尼斯电影院于 1945 年启用，后来成为马拉加电影节场地之一。这座市立影院由 Málaga Procultura 管理，既放映新片，也安排保留原声、配西班牙语字幕的 Filmoteca 影展场次。',
+        '先在 Calle Alcazabilla 找影院立面。若想看电影，可对照日常排片和 Filmoteca 片单，再核对所选场次的原声语言。',
+        '从马拉盖塔沿公园大道向西到海关广场，再走进 Calle Alcazabilla。影院在 4 号，靠近古罗马剧场。',
+        '购票前在影院官网核对日期、影厅和语言。若有无障碍需求，先向影院确认所选场次的影厅条件。',
+        '可从街上拍立面或排片牌。放映时收起手机，在影院内部拍照前先问工作人员。',
+        'VOSE 表示保留影片原声并配西班牙语字幕。每部片的原声语言可能不同，请查看场次说明。',
+      ],
+      'Cine Albéniz, Calle Alcazabilla 4',
+    ),
+    checkedOn: '2026-11-30',
+    furtherReading: 'https://festivaldemalaga.com/maf/index.php?id_noticia=447&seccion=noticias',
+  },
+  {
+    ...place(
+      'teatro-canovas', 'Teatro Cánovas', 'north',
+      'https://www.juntadeandalucia.es/organismos/culturapatrimoniohistoricoydeporte/servicios/directorio-instituciones/detalle/2799.html',
+      foundation('Agencia Andaluza de Instituciones Culturales · Junta de Andalucía'),
+      [
+        'Teatro Cánovas, a performing arts venue in Málaga’s El Ejido',
+        'Teatro Cánovas opened in 1991 on the El Ejido hill. The Andalusian cultural institutions agency has managed it since 2005. It stages theatre and dance, with a focus on young audiences and families.',
+        'When choosing a date, check the age guidance and language in the event listing. Some listings belong to the main auditorium or Sala B, so use the room named on your ticket.',
+        'From La Malagueta, take Paseo del Parque towards the old town. Continue via Plaza de la Merced towards El Ejido, allowing for an uphill stretch. The theatre is at Plaza El Ejido 5.',
+        'Check the official listing for ticketing, age guidance and the exact venue. Ask the theatre about step-free access to your auditorium and when its doors open.',
+        'Take a picture of the sign at Plaza El Ejido before the audience arrives. Follow the theatre’s rules on photographs and recordings during the performance.',
+        'Choose a listing with age guidance that fits your group, then check the running time, language and auditorium. Some shows are specifically programmed for children and young people.',
+      ],
+      [
+        'Teatro Cánovas, artes escénicas en El Ejido de Málaga',
+        'El Teatro Cánovas abrió en 1991 en la colina de El Ejido. La Agencia Andaluza de Instituciones Culturales lo gestiona desde 2005. Acoge teatro y danza, con atención a públicos infantiles, juveniles y familiares.',
+        'Al elegir fecha, comprueba la edad recomendada y el idioma en la ficha. Algunas funciones se celebran en la sala principal o en la Sala B. Ve a la que figure en tu entrada.',
+        'Desde La Malagueta, toma el Paseo del Parque hacia el casco antiguo. Sigue por la plaza de la Merced en dirección a El Ejido, contando con un tramo de subida. El teatro está en plaza El Ejido 5.',
+        'Consulta la ficha oficial para entradas, edad recomendada y recinto exacto. Pregunta al teatro por el acceso sin escalones a tu sala y la apertura de puertas.',
+        'Fotografía el rótulo desde la plaza antes de que llegue el público. Respeta las normas sobre fotografía y grabación durante la función.',
+        'Elige una función cuya edad recomendada encaje con tu grupo y revisa la duración, el idioma y la sala. Parte de la programación se dirige a niños y jóvenes.',
+      ],
+      [
+        '卡诺瓦斯剧院：马拉加埃尔埃希多的表演艺术场馆',
+        '卡诺瓦斯剧院于 1991 年在埃尔埃希多山坡上启用，自 2005 年由安达卢西亚文化机构署管理。剧院上演戏剧和舞蹈，并设有面向儿童、青少年和家庭的节目。',
+        '选场次时先看建议年龄与演出语言。节目可能安排在主厅或 B 厅，应以票面所列演出厅为准。',
+        '从马拉盖塔沿公园大道往老城走，经梅尔塞德广场去埃尔埃希多，中间有一段上坡。剧院位于 Plaza El Ejido 5 号。',
+        '查官方节目页面，确认购票方式、建议年龄和具体场地。需要无台阶通道时，向剧院确认该场次的入场方式和开门时间。',
+        '可在观众到场前从广场拍剧院标识。演出期间遵守场馆的拍摄与录音规定。',
+        '先选适合同行儿童年龄的场次，再确认时长、语言和演出厅。剧院有专门为儿童和青少年安排的节目。',
+      ],
+      'Teatro Cánovas, Plaza El Ejido 5',
+    ),
+    checkedOn: '2026-11-30',
+    furtherReading: 'https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/actividades/por-provincia/malaga',
+  },
+];
