@@ -1198,5 +1198,15 @@
       "es": "Entra en el compás desde calle La Serna y mira las dos espadañas. Si el templo está abierto a las visitas, pasa por la puerta central y recorre la nave mayor.",
       "zh": "从 Calle La Serna 进入前院，抬头看双钟墙。如果教堂开放，可走中间大门进入，沿主纵廊看室内。"
     }
+  },
+  "iglesia-stella-maris-malaga": {
+    "address": "Alameda Principal 29",
+    "minutes": "15–25",
+    "kind": "church",
+    "walk": {
+      "en": "Start with the façade at number 29. If the church is open to visitors, step inside and take a quiet look toward the altar from the back.",
+      "es": "Empieza por la fachada del número 29. Si el templo está abierto a las visitas, entra y observa el espacio hacia el altar desde el fondo, en silencio.",
+      "zh": "先看 29 号的沿街立面。若教堂对访客开放，可入内在后方安静地朝祭坛看。"
+    }
   }
 }
