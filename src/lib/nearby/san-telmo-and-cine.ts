@@ -1,0 +1,76 @@
+import { city, place, type Place } from './types';
+
+export const sanTelmoAndCine: Place[] = [
+  {
+    ...place(
+      'acueducto-de-san-telmo', 'Acueducto de San Telmo', 'north',
+      'https://www.malaga.eu/el-ayuntamiento/notas-de-prensa/detalle-de-la-nota-de-prensa/index.html?id=174322', city,
+      [
+        'San Telmo Aqueduct, viewed from the Sendero del CAU in Mangas Verdes',
+        'The late eighteenth-century San Telmo aqueduct brought water to Málaga through a network of bridges, channels and underground sections. One urban stretch passes through Mangas Verdes, where the city inaugurated a new public walk and lookout in 2025.',
+        'From the paved path, look for the masonry of the Melero bridge and follow the line of the channel across the slope. At the lookout, turn towards Ciudad Jardín to see how the waterworks fit into the terrain.',
+        'From La Malagueta, head inland through the old town towards Ciudad Jardín. For a shorter trip, check the current EMT service from the centre towards Mangas Verdes. Use Calle Panala as the starting point for the public Sendero del CAU.',
+        'Visit this stretch from the public path between Calle Panala and Calle Pulgarín Bajo. Allow for slopes, follow any posted access notices and stay on the paved walk when looking at the aqueduct.',
+        'Use the path for a side view of the bridge, then take a wider frame from the lookout to show the slope and the neighbourhood.',
+        'Yes. Start on Calle Panala, stroll to the lookout and use the same entrance to return if you want a short out-and-back. Continue to Calle Pulgarín Bajo if it suits your onward route.',
+      ],
+      [
+        'Acueducto de San Telmo desde el Sendero del CAU, en Mangas Verdes',
+        'El acueducto de San Telmo llevó agua a Málaga desde finales del siglo XVIII mediante puentes, canales y tramos subterráneos. Un tramo urbano pasa por Mangas Verdes, donde en 2025 se inauguró un paseo público con mirador.',
+        'Desde el paseo pavimentado, busca la fábrica del puente del Melero y sigue con la vista la línea del canal por la ladera. En el mirador, vuelve la vista hacia Ciudad Jardín para entender cómo se adapta la obra al terreno.',
+        'Desde La Malagueta, cruza el casco antiguo hacia el interior, en dirección a Ciudad Jardín. Para acortar el trayecto, comprueba el servicio de EMT desde el centro hacia Mangas Verdes. Empieza el Sendero del CAU por calle Panala.',
+        'Visita este tramo desde el espacio público entre calle Panala y calle Pulgarín Bajo. Cuenta con pendientes, atiende a los avisos de acceso y permanece en el paseo pavimentado para ver el acueducto.',
+        'Busca una vista lateral del puente desde el sendero y abre después el encuadre desde el mirador para incluir la ladera y el barrio.',
+        'Sí. Entra por calle Panala, pasea hasta el mirador y vuelve por el mismo acceso si quieres una visita corta. Puedes seguir hasta calle Pulgarín Bajo si te conviene para continuar.',
+      ],
+      [
+        '圣特尔莫引水渠：从曼加斯韦尔德斯的 CAU 步道参观',
+        '圣特尔莫引水渠自 18 世纪末起，通过渡槽、水道与地下管线向马拉加供水。其中一段穿过曼加斯韦尔德斯，市政府在 2025 年公布开放此处的公共步道与观景台。',
+        '从铺装步道找梅莱罗渡槽桥的砌体，再顺着坡面辨认水道的走向。到观景台后朝 Ciudad Jardín 看，体会水利工程如何利用当地地形。',
+        '从马拉盖塔穿过老城向内陆的 Ciudad Jardín 方向走。想少走一段，可先查市中心开往曼加斯韦尔德斯的 EMT 公交。从 Calle Panala 进入公共 CAU 步道。',
+        '可沿 Calle Panala 与 Calle Pulgarín Bajo 之间的公共步道看引水渠。这一带有坡，按现场提示通行，留在铺装步道上观察。',
+        '从步道拍摄渡槽桥的侧面，再到观景台取一张包含坡地与街区的广角照片。',
+        '可以。从 Calle Panala 走到观景台后原路返回，适合短停。如果下一段行程更方便，也可继续走到 Calle Pulgarín Bajo。',
+      ],
+      'Sendero del CAU, Acueducto de San Telmo, Calle Panala, Mangas Verdes',
+    ),
+    checkedOn: '2026-11-30',
+    furtherReading: 'https://www.juntadeandalucia.es/boja/2009/68/49',
+  },
+  {
+    ...place(
+      'parque-del-cine', 'Parque del Cine', 'west',
+      'https://medioambiente.malaga.eu/parques-y-jardines/parques-y-jardines-de-malaga/grandes-parques/detalle-del-parque/Parque-del-Cine/', city,
+      [
+        'Parque del Cine, Málaga’s film-themed public park in Teatinos',
+        'Málaga opened this municipal park in 2010 with a cinema-inspired design. In 2015 the Festival de Málaga added a memorial to filmmaker Orson Welles at the entrance on the street that bears his name.',
+        'Start at the Welles memorial and look for film references in the park’s design. The open paths and play areas make it easy to combine a short look at the memorial with a family stop.',
+        'From La Malagueta, head west along Paseo del Parque to the centre. Check an EMT connection towards Teatinos. Metro line 1 to Carranque is another option with a walk at the end. Use the entrance on Calle Orson Welles.',
+        'Plan a daytime visit and read the gate notices. If you are planning to attend an outdoor screening, check the Festival de Málaga programme for the specific date, venue and admission details.',
+        'Photograph the Welles memorial and film-themed details from the path. Frame away from children using the play areas.',
+        'Yes. The park and the Welles memorial are the destination on a normal park visit. For a screening, check the programme separately.',
+      ],
+      [
+        'Parque del Cine, parque público de temática cinematográfica en Teatinos',
+        'Málaga inauguró en 2010 este parque municipal inspirado en el cine. En 2015 el Festival de Málaga instaló un homenaje al cineasta Orson Welles en la entrada de la calle que lleva su nombre.',
+        'Empieza por el monolito dedicado a Welles y busca referencias al cine en el diseño del parque. Los paseos y las áreas de juego permiten combinar el monumento con una parada en familia.',
+        'Desde La Malagueta, ve al oeste por el Paseo del Parque hasta el centro. Consulta una conexión de EMT hacia Teatinos. Otra opción es la línea 1 de metro hasta Carranque y seguir a pie. Entra por calle Orson Welles.',
+        'Organiza una visita diurna y lee los avisos de la entrada. Si buscas una proyección al aire libre, verifica el día, el recinto y las condiciones en la programación del Festival de Málaga.',
+        'Fotografía el homenaje a Orson Welles y los detalles del parque desde el paseo. Evita incluir a menores que estén jugando.',
+        'Sí. En una visita ordinaria puedes recorrer el parque y ver el monumento a Welles. Para asistir a una proyección, consulta la cartelera por separado.',
+      ],
+      [
+        '电影公园：马拉加特阿蒂诺斯的电影主题公园',
+        '这座以电影为主题的市政公园于 2010 年开放。2015 年，马拉加电影节在奥逊·威尔斯街的入口设立纪念碑，向这位电影人致敬。',
+        '从威尔斯纪念碑开始，在公园设计里找与电影有关的细节。园路和游乐区适合把参观纪念碑和家庭短停安排在一起。',
+        '从马拉盖塔沿公园大道向西到市中心，再查询往特阿蒂诺斯的 EMT 公交。也可搭地铁 1 号线到 Carranque 后步行。入口在 Calle Orson Welles。',
+        '建议白天到访并查看入口告示。若计划看露天电影，先在马拉加电影节的节目单里查日期、放映地点和入场方式。',
+        '从园路拍威尔斯纪念碑和电影主题细节，取景时避开在游乐区玩耍的儿童。',
+        '可以。平时也能逛公园和看威尔斯纪念碑。想看电影则另查节目单。',
+      ],
+      'Parque del Cine, Calle Orson Welles, Teatinos',
+    ),
+    checkedOn: '2026-11-30',
+    furtherReading: 'https://festivaldemalaga.com/actualidad/ver-noticia/?id=690',
+  },
+];

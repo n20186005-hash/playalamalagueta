@@ -778,5 +778,25 @@
       "es": "Acércate por el Pasillo de Santa Isabel. Mira el puente y la iglesia desde la acera antes de cruzar. Si el paso está abierto, vuelve por la misma pasarela o sigue por la margen oeste.",
       "zh": "从 Pasillo de Santa Isabel 走到桥头，先在人行道看桥和教堂。桥面开放时，可过河后原路返回，或继续沿西岸走。"
     }
+  },
+  "acueducto-de-san-telmo": {
+    "address": "Calle Panala, Sendero del CAU, Mangas Verdes",
+    "minutes": "20–40",
+    "kind": "outdoor",
+    "walk": {
+      "en": "Start on Calle Panala. Follow the public path to the lookout and view the Melero bridge from the path. Return to Panala or leave by Calle Pulgarín Bajo.",
+      "es": "Empieza en calle Panala. Sigue el paseo público hasta el mirador y observa el puente del Melero desde el camino. Regresa a Panala o sal por calle Pulgarín Bajo.",
+      "zh": "从 Calle Panala 进步道，沿公共路段到观景台，并从路上看梅莱罗渡槽桥。可原路返回，或从 Calle Pulgarín Bajo 离开。"
+    }
+  },
+  "parque-del-cine": {
+    "address": "Calle Orson Welles, Teatinos",
+    "minutes": "25–50",
+    "kind": "garden",
+    "walk": {
+      "en": "Start by the Welles memorial on Calle Orson Welles. Explore the themed paths, then allow extra time for the playground if you are visiting with children.",
+      "es": "Empieza junto al monolito de calle Orson Welles. Recorre los paseos temáticos y, si vas con niños, reserva un rato para el área de juegos.",
+      "zh": "从 Calle Orson Welles 的纪念碑入口开始，走一段主题园路。带孩子时可另留时间在游乐区停留。"
+    }
   }
 }
