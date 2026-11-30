@@ -1,0 +1,76 @@
+import { city, foundation, place, type Place } from './types';
+
+export const sanJuanAndLitoral: Place[] = [
+  {
+    ...place(
+      'cementerio-san-juan-el-palo', 'Cementerio San Juan – El Palo', 'east',
+      'https://parcema.com/cementerio-de-el-palo/', foundation('Parcemasa · Ayuntamiento de Málaga'),
+      [
+        'San Juan Cemetery in El Palo, a neighbourhood history stop',
+        'El Palo’s residents sought a new cemetery in 1865 as the neighbourhood grew. The town bought part of a market garden called El Saladero for the new burial ground. The cemetery is managed by the municipal operator Parcemasa and remains in use.',
+        'At the entrance, look for the old water fountain. From the public paths, notice the whitewashed walls, the flowers placed by families and the branching palm near the gate.',
+        'From La Malagueta, follow the seafront east through Pedregalejo towards El Palo. Turn inland towards Avenida de Salvador Allende and go to number 151. Enter from the pedestrian square, Plaza de Nuestra Señora del Rosario. Parcemasa lists EMT lines 3 and 11 as bus options.',
+        'Check Parcemasa’s current opening hours before leaving, especially in summer or on holidays. Keep voices low, give families space and take another path if a service is underway.',
+        'Use the pedestrian square for a photograph of the entrance. Inside, ask staff about photography and avoid photographing mourners or close-ups of graves.',
+        'Yes. The square and old gate are enough for a short stop. If entering, allow time for a quiet walk on the main paths and check the gate hours first.',
+      ],
+      [
+        'Cementerio San Juan de El Palo, historia de un barrio de Málaga',
+        'En 1865, ante el crecimiento del barrio, los vecinos de El Palo solicitaron un nuevo cementerio. El Ayuntamiento compró parte de la huerta conocida como El Saladero para el camposanto. Lo gestiona la empresa municipal Parcemasa y sigue en uso.',
+        'Busca la antigua fuente de agua junto a la entrada. Desde los caminos públicos, observa los muros encalados, las flores que dejan las familias y la palmera de varios brazos cerca de la puerta.',
+        'Desde La Malagueta, sigue el litoral hacia el este por Pedregalejo hasta El Palo. Gira hacia la avenida de Salvador Allende y busca el número 151. El acceso se hace desde la plaza peatonal de Nuestra Señora del Rosario. Parcemasa indica las líneas 3 y 11 de EMT.',
+        'Consulta el horario vigente de Parcemasa antes de salir, sobre todo en verano y festivos. Habla en voz baja, deja espacio a las familias y cambia de camino si hay una ceremonia.',
+        'Fotografía la entrada desde la plaza peatonal. En el interior pregunta al personal y evita fotografiar a las familias o sacar primeros planos de sepulturas.',
+        'Sí. Basta con acercarse a la plaza y ver la puerta histórica. Si entras, comprueba antes el horario y reserva unos minutos para un paseo tranquilo por los caminos principales.',
+      ],
+      [
+        '埃尔帕洛圣胡安墓园：马拉加街区历史',
+        '埃尔帕洛人口增长后，居民于 1865 年提出新建墓园。市政府买下名为 El Saladero 的菜园的一部分作为墓地。墓园由市属运营方 Parcemasa 管理，今天仍在使用。',
+        '在入口附近找旧水泉。从公共园路可观察白灰墙、家属摆放的鲜花，以及靠近门口的一棵多分枝棕榈。',
+        '从马拉盖塔沿海向东，经佩德雷加莱霍到埃尔帕洛，再转向 Avenida de Salvador Allende，找 151 号。从步行广场 Plaza de Nuestra Señora del Rosario 进入。Parcemasa 列出的公交选择有 EMT 3 路和 11 路。',
+        '出门前查看 Parcemasa 公布的开放时间，夏季和节假日尤其要核对。园内轻声交谈，给家属留出空间，遇到仪式时绕行。',
+        '可从步行广场拍摄入口。入园拍摄前先问工作人员，避开悼念者和墓穴特写。',
+        '可以。走到广场看看老门就适合短停。若打算入园，先核对门禁时间，再留几分钟沿主园路安静走一段。',
+      ],
+      'Cementerio San Juan El Palo, Avenida de Salvador Allende 151',
+    ),
+    checkedOn: '2026-11-30',
+    furtherReading: 'https://parcema.com/parcemasa/',
+  },
+  {
+    ...place(
+      'parque-litoral', 'Parque Litoral (25 de Noviembre)', 'west',
+      'https://medioambiente.malaga.eu/parques-y-jardines/parques-y-jardines-de-malaga/grandes-parques/detalle-del-parque/Parque-Infantil-Litoral/', city,
+      [
+        'Parque Litoral, a neighbourhood park near Málaga’s west coast',
+        'The city opened Parque Litoral on 25 November 2008, hence its other name, Parque Litoral 25 de Noviembre. The park on Calle Villanueva de Algaidas gives the area a public green space for walking, play and rest.',
+        'Use the small hill and wooden lookout in the play area as landmarks. For a quieter walk, follow the paths and look for benches away from the playground.',
+        'From La Malagueta head west to Alameda Principal. Continue to Guadalmedina and take metro line 2 towards Palacio de los Deportes, then use local streets to reach the park on Calle Villanueva de Algaidas.',
+        'The city lists opening from 08:00 to 22:00. Use the entrance signs for any change. Allow more time if children will use the play area, and choose the flatter park paths if the hill is unsuitable.',
+        'Frame the landscaped hill and wooden lookout from a public path. Keep children using the playground out of your photographs.',
+        'Yes. A daytime park visit can fit before or after the west-coast promenade. Leave time for the walk between the park and the shore, and check the gate hours for an evening stop.',
+      ],
+      [
+        'Parque Litoral, un parque de barrio cerca de la costa oeste de Málaga',
+        'Málaga inauguró el Parque Litoral el 25 de noviembre de 2008, de donde procede su nombre alternativo, Parque Litoral 25 de Noviembre. En calle Villanueva de Algaidas ofrece al barrio una zona verde pública para pasear, jugar y descansar.',
+        'Orienta el paseo por la colina y el pequeño mirador de madera de la zona infantil. Para un rato más tranquilo, sigue los caminos y busca los bancos alejados del área de juegos.',
+        'Desde La Malagueta, ve al oeste hasta la Alameda Principal. Continúa a Guadalmedina y toma la línea 2 del metro hacia Palacio de los Deportes. Desde allí, sigue por las calles del barrio hasta el parque en Villanueva de Algaidas.',
+        'El Ayuntamiento publica horario de 08:00 a 22:00. Consulta los avisos del acceso si hay cambios. Reserva más tiempo para los juegos infantiles y elige caminos llanos si la colina no te conviene.',
+        'Encuadra la colina ajardinada y el mirador de madera desde un camino público. Evita incluir a menores que estén jugando.',
+        'Sí. Puedes visitar el parque de día antes o después del paseo marítimo occidental. Cuenta con el trayecto entre el parque y la costa y comprueba el cierre si vas por la tarde.',
+      ],
+      [
+        '滨海公园：马拉加西海岸附近的街区公园',
+        '马拉加于 2008 年 11 月 25 日启用这座公园，因此它也叫 11 月 25 日滨海公园。Calle Villanueva de Algaidas 上的这处公共绿地供街坊散步、游玩和休息。',
+        '可用游乐区的小坡和木观景台辨认方向。想安静走走时，沿园路找远离游乐区的长椅。',
+        '从马拉盖塔向西走到阿拉梅达主大道，再到 Guadalmedina 搭地铁 2 号线前往 Palacio de los Deportes。下车后沿街区步行到 Calle Villanueva de Algaidas 的公园入口。',
+        '市政府公布的开放时间是 08:00–22:00，如有变化以入口公告为准。带孩子游玩可多留些时间，不便走坡时可选平坦园路。',
+        '从公共园路拍绿坡和木观景台。取景时避开在游乐区玩耍的儿童。',
+        '可以。白天可在西岸海滨步道散步前后安排公园短停，记得留出公园和海边之间的步行时间。傍晚到访时先查关门时间。',
+      ],
+      'Parque Litoral 25 de Noviembre, Calle Villanueva de Algaidas',
+    ),
+    checkedOn: '2026-11-30',
+    furtherReading: 'https://metromalaga.es/contigo_al_centro/Guadalmedina-Atarazanas/',
+  },
+];

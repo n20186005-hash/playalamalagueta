@@ -798,5 +798,25 @@
       "es": "Empieza junto al monolito de calle Orson Welles. Recorre los paseos temáticos y, si vas con niños, reserva un rato para el área de juegos.",
       "zh": "从 Calle Orson Welles 的纪念碑入口开始，走一段主题园路。带孩子时可另留时间在游乐区停留。"
     }
+  },
+  "cementerio-san-juan-el-palo": {
+    "address": "Avenida de Salvador Allende 151, El Palo",
+    "minutes": "15–30",
+    "kind": "gated",
+    "walk": {
+      "en": "Approach through Plaza de Nuestra Señora del Rosario. Look for the old fountain at the gate, then follow the main paths if the cemetery is open.",
+      "es": "Acércate por la plaza de Nuestra Señora del Rosario. Busca la fuente antigua junto a la puerta y sigue los caminos principales si el cementerio está abierto.",
+      "zh": "经 Plaza de Nuestra Señora del Rosario 走到入口，找旧水泉。墓园开放时，可沿主路安静走一段。"
+    }
+  },
+  "parque-litoral": {
+    "address": "Calle Villanueva de Algaidas",
+    "minutes": "25–55",
+    "kind": "garden",
+    "walk": {
+      "en": "Enter from Calle Villanueva de Algaidas. Walk towards the hill and wooden lookout, then choose a bench or follow the paths back towards the gate.",
+      "es": "Entra por calle Villanueva de Algaidas. Camina hacia la colina y el mirador de madera, y después busca un banco o vuelve por los caminos hacia la entrada.",
+      "zh": "从 Calle Villanueva de Algaidas 入园，朝小坡和木观景台走。可找长椅休息，或沿园路返回入口。"
+    }
   }
 }
