@@ -53,6 +53,7 @@ export default async function NearbyPlace({ params }: Props) {
     zh: { about: '关于', address: '地址或入口', duration: '建议停留', mapTitle: '地图', reviews: '在 Google 地图查看近期游客评价', photoCredit: '照片与署名', furtherReading: '延伸阅读' },
   }[locale];
   const photo = photos[slug];
+  const reviewed = place.checkedOn ?? checkedOn;
   const ui = {
     en: {facts:'Visitor essentials',local:'Local name',kind:'Site type',hours:'Opening hours',fees:'Tickets and costs',trip:'On-site walking route',sleep:'Where to stay',reviews:'Visitor reviews',min:'minutes',short:'What should I prioritise at',image:'Where can I photograph',entrance:'Entrance and arrival',focus:'Main stop',return:'Return and viewpoint',open:'Visitor access'},
     es: {facts:'Datos para la visita',local:'Nombre local',kind:'Tipo de lugar',hours:'Horarios de apertura',fees:'Entradas y precios',trip:'Recorrido en el lugar',sleep:'Dónde alojarse',reviews:'Opiniones de visitantes',min:'minutos',short:'¿Qué conviene priorizar en',image:'¿Desde dónde se puede fotografiar',entrance:'Entrada y llegada',focus:'Parada principal',return:'Regreso y perspectiva',open:'Acceso de visitantes'},
@@ -76,7 +77,7 @@ export default async function NearbyPlace({ params }: Props) {
     {
       '@context': 'https://schema.org', '@type': 'WebPage',
       name: title, description: place.history[locale], url, inLanguage: locale,
-      dateModified: checkedOn, about: { '@type': 'Place', name: place.name, hasMap: map },
+      dateModified: reviewed, about: { '@type': 'Place', name: place.name, hasMap: map },
     },
   ];
 
@@ -84,7 +85,7 @@ export default async function NearbyPlace({ params }: Props) {
     <>
       <Header/>
       <main className="text-[var(--text-primary)]">
-        <TravelHero title={title} subtitle={place.history[locale]} photo={photo.file} alt={title}
+        <TravelHero title={title} subtitle={place.history[locale]} photo={photo?.file} alt={title}
           breadcrumb={<nav className="mb-4 flex flex-wrap gap-3 text-sm text-white/90"><a className="underline" href={`/${locale}`}>{t.beach}</a><a className="underline" href={`/${locale}/nearby`}>{t.directory}</a><span>{areaNames[place.area][locale]}</span></nav>}>
           <span>{place.duration?.[locale] ?? `${plan.minutes} ${ui.min}`}</span>
           <a className="rounded-full bg-white/15 px-4 py-2 underline" href={map}>{t.map}</a>
@@ -132,7 +133,7 @@ export default async function NearbyPlace({ params }: Props) {
                 <img className="h-auto w-full rounded-xl" src={photo.file} width={photo.width} height={photo.height} loading="lazy" alt={title} />
                 <figcaption className="mt-2 text-sm">{title} · <a className="underline" href={photo.source}>{photo.artist || labels.photoCredit}</a>{photo.license ? ` · ${photo.license}` : ''}</figcaption>
               </figure>
-            ) : <p className="mt-3 rounded-lg border border-dashed border-[var(--border-color)] p-4 text-sm">{t.photoPending}</p>}
+            ) : null}
           </section>
           <section><h2 className="font-display text-2xl font-semibold text-[var(--text-primary)]">{ui.sleep}</h2><p className="mt-3">{plan.stay}</p></section>
           <section><h2 className="font-display text-2xl font-semibold text-[var(--text-primary)]">{ui.reviews}</h2><a className="mt-3 inline-block underline" href={map}>{labels.reviews} · {title}</a></section>
@@ -164,7 +165,7 @@ export default async function NearbyPlace({ params }: Props) {
             {place.furtherReading && (
               <p className="mt-2"><a className="underline" href={place.furtherReading}>{labels.furtherReading}</a></p>
             )}
-            <p className="mt-2 text-sm">{t.checked} <time dateTime={checkedOn}>{checkedOn}</time></p>
+            <p className="mt-2 text-sm">{t.checked} <time dateTime={reviewed}>{reviewed}</time></p>
           </section>
           <section>
             <h2 className="font-display text-2xl font-semibold text-[var(--text-primary)]">{t.related}</h2>

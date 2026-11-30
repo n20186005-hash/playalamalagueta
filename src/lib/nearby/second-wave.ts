@@ -1,0 +1,87 @@
+import { city, place, type Place } from './types';
+
+export const secondWave: Place[] = [
+  {
+    ...place(
+      'teatro-echegaray', 'Teatro Echegaray', 'center',
+      'https://www.teatrocervantes.com/es/seccion/historia-teatro-echegaray/',
+      { en: 'Municipal venue operated by Málaga Procultura', es: 'Recinto municipal gestionado por Málaga Procultura', zh: '由马拉加市属文化机构 Málaga Procultura 运营的市政剧场' },
+      [
+        'Teatro Echegaray, from cinema to live stage',
+        'This former cinema on Calle Echegaray opened in 1932 and reopened in 2009 as a municipal theatre. The old cinema frontage still leads into a working performance venue.',
+        'Look for the vertical sign and the decorated street frontage. If attending a performance, look for the stained glass moved from the original auditorium to the foyers.',
+        'From La Malagueta, walk west along Paseo del Parque to Plaza de la Marina. Go into the old town by Calle Molina Lario, pass the cathedral and turn toward Calle Echegaray. Check that your ticket says number 6 on this street.',
+        'The exterior is on a public street. For the interior, check the event listing and ticket before setting out. The theatre gives a separate address and public-service hours for Echegaray on performance days.',
+        'From the opposite edge of Calle Echegaray, look up to include the sign and upper windows. The street is narrow, so leave the doorway and the audience queue clear.',
+        'No. Teatro Echegaray is at Calle Echegaray 6. Teatro Cervantes is on Calle Ramos Marín. Both use the same programme website, so check the venue before buying or setting off.',
+      ],
+      [
+        'Teatro Echegaray, del cine al escenario',
+        'El antiguo cine de calle Echegaray abrió en 1932 y se convirtió en teatro municipal en 2009. La fachada del cine sigue dando paso a una sala de espectáculos en activo.',
+        'Busca el rótulo vertical y la decoración de la fachada. Si asistes a una función, fíjate en las vidrieras que pasaron del antiguo patio de butacas a los vestíbulos.',
+        'Desde La Malagueta, sigue el Paseo del Parque hacia el oeste hasta la plaza de la Marina. Entra al casco antiguo por Molina Lario, pasa por la catedral y gira hacia calle Echegaray. Comprueba que tu entrada indique el número 6 de esa calle.',
+        'La fachada se ve desde la vía pública. Para entrar, consulta la ficha de la función y tu entrada antes de salir. El teatro indica dirección propia y atención al público en días de espectáculo.',
+        'Desde el lado opuesto de calle Echegaray, mira hacia arriba para incluir el rótulo y las ventanas superiores. Deja libre la entrada y evita ocupar la cola en esta calle estrecha.',
+        'No. El Echegaray está en calle Echegaray 6 y el Cervantes en calle Ramos Marín. Comparten web de programación, así que comprueba el recinto al comprar o antes de salir.',
+      ],
+      [
+        '埃切加赖剧院，从电影院到现场舞台',
+        '埃切加赖街的这座电影院于 1932 年开门，2009 年重新启用为市政剧院。今天从旧影院的立面进入，里面仍是上演节目的剧场。',
+        '先看街面的竖招牌和装饰立面。持票进场后，可留意从原观众厅迁入门厅的彩绘玻璃。',
+        '从马拉盖塔海滩沿公园大道向西到滨海广场，从 Molina Lario 街进入老城，经主教座堂转入埃切加赖街，核对票面的 6 号门牌。',
+        '外观可从公共街道观看。进场前核对当场演出页面及门票；埃切加赖剧院有独立地址，演出日另有观众服务时间。',
+        '从埃切加赖街对侧向上取景，可把招牌和上层窗户一并拍入。街道较窄，请留出入口与观众排队通道。',
+        '两处不同。埃切加赖剧院在 Calle Echegaray 6，塞万提斯剧院在 Calle Ramos Marín。两处共用节目网站，购票和出发前都要看清场馆。',
+      ],
+      'Teatro Echegaray, Calle Echegaray 6, 29015',
+    ),
+    historyDetail: {
+      en: 'Architect Manuel Rivera Vera designed the cinema. The conversion kept the historic façade and foyer and rebuilt the auditorium for different stage layouts, including a stage surrounded by seats.',
+      es: 'Manuel Rivera Vera diseñó el cine. La reconversión conservó la fachada y el vestíbulo, y rehízo la sala para admitir distintas disposiciones, incluida la escena rodeada de público.',
+      zh: '电影院由建筑师曼努埃尔·里韦拉·贝拉设计。改造保留了历史立面与门厅，重新布置观众厅，使剧场可以采用包括观众围坐中央舞台在内的多种布局。',
+    },
+    checkedOn: '2026-11-30',
+    furtherReading: 'https://www.teatrocervantes.com/es/seccion/donde-estamos-y-atencion-al-publico/',
+  },
+  {
+    ...place(
+      'mucac-la-coracha', 'MUCAC Málaga · Sede La Coracha', 'harbor',
+      'https://mucacmalaga.eu/', city,
+      [
+        'MUCAC Málaga at La Coracha',
+        'La Coracha is the Paseo de Reding venue of Málaga’s municipal contemporary art museum. Its collection brings together historical municipal holdings, including works from the former MUPAM, and later acquisitions.',
+        'Start by asking which galleries are open. Pick one painting and one work in another medium, then use the labels to compare how the artists treat the same subject or period.',
+        'From the beach, head inland toward Plaza del General Torrijos. Use the marked crossings to reach Paseo de Reding 1 on the hillside side. The museum is at street level near the east end of Paseo del Parque; there is no need to climb to the castle.',
+        'The museum lists opening Tuesday to Sunday, 10:00–20:00, and free admission. Check its current programme for gallery closures, individual activities and access arrangements.',
+        'Use the pavement on Paseo de Reding to frame the venue’s sign and entrance. Ask staff about photography before taking pictures of works inside.',
+        'For La Coracha use Paseo de Reding 1. The museum lists Mayoristas separately on Calle Alemania, so choose La Coracha in Maps if you are coming from the beach.',
+      ],
+      [
+        'MUCAC Málaga en la sede La Coracha',
+        'La Coracha es la sede del Paseo de Reding del museo municipal de arte contemporáneo. Su colección reúne fondos históricos municipales, incluidas obras del antiguo MUPAM, y adquisiciones posteriores.',
+        'Pregunta primero qué salas están abiertas. Escoge una pintura y una obra de otro medio, y usa las cartelas para comparar cómo los artistas abordan un asunto o una época.',
+        'Desde la playa camina hacia el interior hasta la plaza del General Torrijos. Usa los pasos señalizados para llegar al paseo de Reding 1, del lado de la ladera. El museo está a pie de calle junto al extremo este del Paseo del Parque, sin tener que subir al castillo.',
+        'El museo anuncia apertura de martes a domingo de 10:00 a 20:00 y entrada gratuita. Consulta su programa para conocer cierres de salas, actividades y condiciones de acceso.',
+        'Desde la acera del paseo de Reding, encuadra el rótulo y la entrada. Pregunta al personal antes de fotografiar obras en el interior.',
+        'Para La Coracha, usa paseo de Reding 1. El museo identifica Mayoristas como otra sede, en calle Alemania. Selecciona La Coracha en el mapa si vienes desde la playa.',
+      ],
+      [
+        '马拉加当代艺术中心拉科拉查馆',
+        '拉科拉查馆是马拉加市立当代艺术中心在雷丁大道的馆址。藏品既有原市立遗产博物馆 MUPAM 等市政历史馆藏，也有后来入藏的作品。',
+        '先看当天开放哪些展厅。可以选一幅绘画和一件不同媒介的作品，借展签比较两位艺术家怎样处理同一主题或时期。',
+        '从海滩向内陆走到托里霍斯将军广场，经有标识的过街点到靠山一侧的雷丁大道 1 号。展馆在公园大道东端附近的街面，无须往城堡上坡。',
+        '馆方公布周二至周日 10:00–20:00 开放，入馆免费。出发前可查看当期展览、活动和通行安排。',
+        '在雷丁大道的人行道上把馆名与入口一并入镜。拍摄室内展品前先询问工作人员。',
+        '请定位雷丁大道 1 号的拉科拉查馆。Mayoristas 是博物馆设在 Calle Alemania 的另一处馆址，从海滩出发请在地图选 La Coracha。',
+      ],
+      'MUCAC Málaga Sede La Coracha, Paseo de Reding 1, 29016',
+    ),
+    historyDetail: {
+      en: 'The museum describes a collection spanning the late nineteenth century to the present. Paintings, photographs, sculpture and moving-image work give visitors different ways to read that history; the current displays rotate.',
+      es: 'El museo sitúa su colección entre finales del siglo XIX y la actualidad. Pintura, fotografía, escultura y audiovisual permiten acercarse a esa historia desde lenguajes distintos; la selección expuesta va cambiando.',
+      zh: '馆方介绍，馆藏年代从 19 世纪末延续至今。绘画、摄影、雕塑和影像提供不同的观看角度，实际陈列随展览调整。',
+    },
+    checkedOn: '2026-11-30',
+    furtherReading: 'https://mucacmalaga.eu/contacto/',
+  },
+];

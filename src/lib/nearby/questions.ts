@@ -3,6 +3,8 @@ import type { Localized } from './types';
 const q = (en: string, es: string, zh: string): Localized => ({ en, es, zh });
 
 export const questions: Record<string, Localized> = {
+  'teatro-echegaray': q('Is this the same venue as Teatro Cervantes?', '¿Es la misma sala que el Teatro Cervantes?', '这里与塞万提斯剧院是同一个场馆吗？'),
+  'mucac-la-coracha': q('Which museum address should I use from the beach?', '¿Qué dirección del museo debo usar si vengo desde la playa?', '从海滩出发，应定位博物馆的哪个馆址？'),
   'alcazaba-malaga': q('Is this the same visit as Gibralfaro?', '¿Es la misma visita que Gibralfaro?', '这里和希布拉尔法罗是同一处吗？'),
   'teatro-romano-malaga': q('Can I see the remains when the site is closed?', '¿Se ven las ruinas cuando el recinto está cerrado?', '内部关闭时还能看到遗迹吗？'),
   'catedral-malaga': q('How should I plan a roof visit?', '¿Cómo se organiza la visita a las cubiertas?', '想登上屋顶应如何安排？'),

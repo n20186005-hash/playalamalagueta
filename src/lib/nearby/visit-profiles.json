@@ -202,5 +202,39 @@
       "hours": "白天更容易认出入口。救生与海滩服务按季节及时段运行，靠近水域前请留意旗帜和现场公告。",
       "fee": "公共海岸与步道不需门票，躺椅、俱乐部、船只和餐馆分别收费。"
     }
+  },
+  "echegaray": {
+    "en": {
+      "type": "Municipal performing-arts venue",
+      "hours": "The venue lists public service at Echegaray only on performance days, from one hour before until 30 minutes after the start. Use the advertised time on your ticket to plan arrival.",
+      "fee": "Ticket prices vary by performance. Select Teatro Echegaray in the official programme and check the event page."
+    },
+    "es": {
+      "type": "Teatro municipal",
+      "hours": "La atención al público del Echegaray abre solo los días de función, desde una hora antes hasta media hora después del comienzo. Para llegar, sigue la hora de tu entrada.",
+      "fee": "El precio depende de la función. Selecciona Teatro Echegaray en la programación oficial y consulta la ficha del espectáculo."
+    },
+    "zh": {
+      "type": "市立演出剧场",
+      "hours": "场馆公布的观众服务只在演出日开放，从开演前一小时至开演后半小时。实际到场请按票面时间安排。",
+      "fee": "票价视演出而定。在官方节目表先确认场馆是 Teatro Echegaray，再查对应场次的票价。"
+    }
+  },
+  "mucac": {
+    "en": {
+      "type": "Municipal contemporary art museum",
+      "hours": "La Coracha lists Tuesday to Sunday 10:00–20:00 and closes on Monday. Check the museum’s current programme for special access or gallery closures.",
+      "fee": "The museum lists free gallery admission. Check any activity listing for separate sign-up."
+    },
+    "es": {
+      "type": "Museo municipal de arte contemporáneo",
+      "hours": "La Coracha abre de martes a domingo de 10:00 a 20:00 y cierra los lunes. Consulta la programación para accesos especiales o cierres de salas.",
+      "fee": "El museo anuncia entrada gratuita. Consulta si alguna actividad requiere inscripción aparte."
+    },
+    "zh": {
+      "type": "市立当代艺术馆",
+      "hours": "拉科拉查馆公布周二至周日 10:00–20:00 开放，周一闭馆。展厅若有临时调整，请查馆方当期信息。",
+      "fee": "展厅入场免费；参加活动时请查看有无另行报名要求。"
+    }
   }
 }

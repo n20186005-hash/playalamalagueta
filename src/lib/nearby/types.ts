@@ -16,6 +16,7 @@ export type Place = {
   history: Localized;
   historyDetail?: Localized;
   furtherReading?: string;
+  checkedOn?: string;
   observation: Localized;
   route: Localized;
   access: Localized;

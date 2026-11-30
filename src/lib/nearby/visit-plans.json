@@ -638,5 +638,25 @@
       "es": "Desde la Alameda mira por el cauce antes de cruzar. Detente en la acera opuesta para ver la avenida en sentido inverso y elige entre continuar por la margen oeste o volver al casco antiguo.",
       "zh": "从林荫大道一端先望向河道再过桥，到对岸人行道回看大道轴线。下一段可继续走西岸街巷，或返回老城。"
     }
+  },
+  "teatro-echegaray": {
+    "address": "Calle Echegaray 6, 29015",
+    "minutes": "10–15",
+    "kind": "echegaray",
+    "walk": {
+      "en": "Allow 10–15 minutes for the façade and old cinema sign. If you have a ticket, arrive before the time printed on it and look for the foyer stained glass. Allow the running time of your specific show separately.",
+      "es": "Reserva 10–15 minutos para la fachada y el rótulo del antiguo cine. Si tienes entrada, llega antes de la hora indicada y fíjate en las vidrieras del vestíbulo. Cuenta aparte la duración de tu función.",
+      "zh": "看立面和旧影院招牌可留 10–15 分钟。持票观演时按票面时间提前到场，入场后留意门厅的彩绘玻璃。演出时长另计。"
+    }
+  },
+  "mucac-la-coracha": {
+    "address": "Paseo de Reding 1, 29016",
+    "minutes": "45–75",
+    "kind": "mucac",
+    "walk": {
+      "en": "Begin with one open gallery and use its wall text to choose a few works worth comparing. If time allows, ask whether the audiovisual room is showing anything, then check the return route by the Pedro Luis Alonso Gardens.",
+      "es": "Empieza por una sala abierta y usa el texto de sala para elegir unas pocas obras que comparar. Si tienes tiempo, pregunta si hay proyección en el espacio audiovisual. A la salida puedes regresar por los jardines de Pedro Luis Alonso.",
+      "zh": "先选一间开放展厅，读导言后挑几件作品对照看。有时间可问当天影像空间有没有放映，离馆后可经佩德罗·路易斯·阿隆索花园折回。"
+    }
   }
 }
