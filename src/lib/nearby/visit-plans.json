@@ -1128,5 +1128,15 @@
       "es": "Entra por el número 49. Pregunta en información en qué sala se celebra la exposición actual. Deja más tiempo si quieres consultar el fondo local.",
       "zh": "从 49 号进馆，在咨询台询问当期展览所在的展厅。若打算查阅地方文献，可多预留些时间。"
     }
+  },
+  "museo-del-cautivo-y-la-trinidad": {
+    "address": "Plaza de Bailén 4",
+    "minutes": "25–45",
+    "kind": "museum",
+    "walk": {
+      "en": "Enter at number 4. Begin with the earlier image of the Virgin, then follow the open rooms toward the coronation display and the brotherhood’s historical collection.",
+      "es": "Entra por el número 4. Empieza por la antigua imagen de la Virgen y sigue por las salas abiertas hacia la sección de la coronación y la colección histórica.",
+      "zh": "从 4 号进馆，先看早期圣母像，再沿当天开放的展室参观加冕仪式展区和兄弟会历史藏品。"
+    }
   }
 }

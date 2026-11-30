@@ -1,3 +1,4 @@
+import { museoCautivo } from './museo-cautivo';
 import { bibliotecaProvincial } from './biblioteca-provincial';
 import { astillerosNereo } from './astilleros-nereo';
 import { contenedorCultural } from './contenedor-cultural';
@@ -41,7 +42,7 @@ import { secondRound } from './second-round';
 import { secondWave } from './second-wave';
 import type { Area } from './types';
 
-export const places = [...landmarks, ...streets, ...museums, ...coast, ...secondRound, ...secondWave, ...westMalaga, ...marketAndFlamenco, ...bailenAndSoho, ...morlacoAndAviation, ...mvaAndRosaleda, ...brenanAndBridge, ...sanTelmoAndCine, ...sanJuanAndLitoral, ...ciudadJardinAndForest, ...elPaloAndCampanillas, ...carranqueAndAlegria, ...albenizAndCanovas, ...ateneoAndLetras, ...santoDomingoAndNorte, dosHermanasMarket, alfonsoCanalesGardens, garciaGranaMarket, portadaAltaMarket, laVirreinaForest, archivoMunicipal, sanPabloChurch, funeraryMosques, fycma, museoEstudiantes, laLlave, cajaBlanca, mariaCristina, lagarTorrijos, yacimientosLaArana, rectoradoUma, contenedorCultural, astillerosNereo, bibliotecaProvincial];
+export const places = [...landmarks, ...streets, ...museums, ...coast, ...secondRound, ...secondWave, ...westMalaga, ...marketAndFlamenco, ...bailenAndSoho, ...morlacoAndAviation, ...mvaAndRosaleda, ...brenanAndBridge, ...sanTelmoAndCine, ...sanJuanAndLitoral, ...ciudadJardinAndForest, ...elPaloAndCampanillas, ...carranqueAndAlegria, ...albenizAndCanovas, ...ateneoAndLetras, ...santoDomingoAndNorte, dosHermanasMarket, alfonsoCanalesGardens, garciaGranaMarket, portadaAltaMarket, laVirreinaForest, archivoMunicipal, sanPabloChurch, funeraryMosques, fycma, museoEstudiantes, laLlave, cajaBlanca, mariaCristina, lagarTorrijos, yacimientosLaArana, rectoradoUma, contenedorCultural, astillerosNereo, bibliotecaProvincial, museoCautivo];
 export const getPlace = (slug: string) => places.find((place) => place.slug === slug);
 
 export const checkedOn = '2026-11-24';

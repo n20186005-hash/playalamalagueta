@@ -3,6 +3,7 @@ import type { Localized } from './types';
 const q = (en: string, es: string, zh: string): Localized => ({ en, es, zh });
 
 export const questions: Record<string, Localized> = {
+  'museo-del-cautivo-y-la-trinidad': q('Where do visitors enter the museum?', '¿Por dónde se entra al museo?', '博物馆从哪里进？'),
   'biblioteca-provincial-de-malaga': q('Can I stop in just to see an exhibition?', '¿Puedo entrar solo para ver una exposición?', '可以只进去看展吗？'),
   'ecomuseo-astilleros-nereo': q('Can I book a guided shipyard visit?', '¿Puedo reservar una visita guiada al astillero?', '可以预约船厂导览吗？'),
   'contenedor-cultural-uma': q('Can I attend if I am not a student?', '¿Puedo asistir si no soy estudiante?', '校外游客可以参加活动吗？'),
