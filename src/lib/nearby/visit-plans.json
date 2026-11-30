@@ -818,5 +818,25 @@
       "es": "Entra por calle Villanueva de Algaidas. Camina hacia la colina y el mirador de madera, y después busca un banco o vuelve por los caminos hacia la entrada.",
       "zh": "从 Calle Villanueva de Algaidas 入园，朝小坡和木观景台走。可找长椅休息，或沿园路返回入口。"
     }
+  },
+  "mercado-de-ciudad-jardin": {
+    "address": "Avenida de Santiago Ramón y Cajal 148",
+    "minutes": "20–35",
+    "kind": "market",
+    "walk": {
+      "en": "Start outside the three-arched façade. Browse the produce and fish counters, then return to the avenue for your onward trip.",
+      "es": "Empieza fuera, frente a la fachada de tres arcos. Pasa por las fruterías y pescaderías y vuelve a la avenida para continuar.",
+      "zh": "从有三道拱门的立面前开始。逛果蔬摊与鱼摊，再返回大道继续行程。"
+    }
+  },
+  "parque-forestal-ciudad-de-malaga": {
+    "address": "Camino de las Erizas, acceso al parque",
+    "minutes": "45–75",
+    "kind": "outdoor",
+    "walk": {
+      "en": "From Camino de las Erizas, follow a marked trail into the woodland. Stop at a clear viewpoint, then return along the same path.",
+      "es": "Desde el Camino de las Erizas, sigue un sendero señalizado hacia el bosque. Haz una parada en un punto con vistas y vuelve por el mismo camino.",
+      "zh": "从 Camino de las Erizas 进入，沿有标记的步道走进林地。在视野开阔处停一下，再原路返回。"
+    }
   }
 }

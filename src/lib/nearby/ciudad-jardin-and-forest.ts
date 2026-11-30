@@ -1,0 +1,76 @@
+import { city, place, type Place } from './types';
+
+export const ciudadJardinAndForest: Place[] = [
+  {
+    ...place(
+      'mercado-de-ciudad-jardin', 'Mercado de Ciudad Jardín', 'north',
+      'https://mercadosmunicipalesyviapublica.malaga.eu/mercados-municipales/mercados-municipales/sgnoticia/Mercado-de-Ciudad-Jardin/', city,
+      [
+        'Ciudad Jardín Market, a protected neighbourhood market in Málaga',
+        'This municipal food market opened in 1953. Designed by Luis Gutiérrez Mérida, the protected building has a whitewashed frontage with three round arches. Fish tables, produce stands and enclosed stalls formed the original market layout.',
+        'See the three arches from the pavement before going inside. Browse the produce and fish counters to get a sense of how the market still serves the neighbourhood.',
+        'From La Malagueta, cross the old town towards the Guadalmedina and head north to Ciudad Jardín. For a shorter trip, check EMT service from the centre. The municipal market directory gives Avenida de Santiago Ramón y Cajal 148.',
+        'Aim for the morning and confirm the hours for your day, especially for holidays or a particular stall. If you are buying food for later, ask which items need refrigeration.',
+        'Photograph the three-arched frontage from the pavement. Ask a vendor before taking a close-up of their stall and keep the aisles clear.',
+        'Yes. Start with the façade and make a short morning circuit inside if the market is open. The building alone is worth a look while passing along the avenue.',
+      ],
+      [
+        'Mercado de Ciudad Jardín, mercado de barrio protegido en Málaga',
+        'Este mercado municipal de abastos abrió en 1953. Es un edificio protegido de Luis Gutiérrez Mérida, con fachada encalada y tres arcos de medio punto. Su distribución original incluía mesas de pescado, puestos de fruta y verdura y casetas.',
+        'Mira los tres arcos desde la acera antes de entrar. Pasa por las fruterías y las pescaderías para ver cómo el mercado sigue abasteciendo al barrio.',
+        'Desde La Malagueta, cruza el casco antiguo hacia el Guadalmedina y sigue al norte hasta Ciudad Jardín. Para acortar el trayecto, consulta el servicio de EMT desde el centro. El directorio municipal indica avenida de Santiago Ramón y Cajal 148.',
+        'Ve por la mañana y confirma el horario del día, sobre todo si es festivo o buscas un puesto concreto. Si compras comida para más tarde, pregunta qué necesita refrigeración.',
+        'Fotografía la fachada de tres arcos desde la acera. Pide permiso antes de fotografiar un puesto de cerca y deja despejados los pasillos.',
+        'Sí. Empieza por la fachada y da una vuelta corta por dentro por la mañana si el mercado está abierto. El edificio por sí solo merece una pausa al pasar por la avenida.',
+      ],
+      [
+        '花园城市场：马拉加受保护的街区菜市场',
+        '这座市政菜市场于 1953 年开放，由路易斯·古铁雷斯·梅里达设计。建筑受市级保护，白色正立面有三道半圆拱。市场最初按鱼台、果蔬摊和独立摊间区分。',
+        '进门前先从人行道看三道拱门，再逛果蔬和鱼摊，看看市场至今怎样服务附近居民。',
+        '从马拉盖塔穿过老城朝瓜达尔梅迪纳河走，再向北到花园城区。想少走一段，可查市中心的 EMT 公交。市政市场目录列出的地址为 Avenida de Santiago Ramón y Cajal 148 号。',
+        '建议上午到访，遇节假日或想找特定摊位时，先确认营业时间。若要买东西稍后食用，可问摊主哪些食品需要冷藏。',
+        '可从人行道拍三拱立面。近拍摊位前先征得摊主同意，并给其他顾客留出通道。',
+        '可以。先看看立面，若市场开放，上午进场走一小圈即可。从大道路过时，也值得停下来看看建筑。',
+      ],
+      'Mercado de Ciudad Jardín, Avenida de Santiago Ramón y Cajal 148',
+    ),
+    checkedOn: '2026-11-30',
+    furtherReading: 'https://mercadosmunicipalesyviapublica.malaga.eu/',
+  },
+  {
+    ...place(
+      'parque-forestal-ciudad-de-malaga', 'Parque Forestal Ciudad de Málaga', 'north',
+      'https://medioambiente.malaga.eu/parques-y-jardines/parques-y-jardines-de-malaga/zonas-forestales/detalle-del-parque/Parque-Forestal-Ciudad-de-Malaga/', city,
+      [
+        'Parque Forestal Ciudad de Málaga, a woodland walk north of the city',
+        'This municipal forest park in the hills north of Málaga has walking trails, stream valleys and the ruins of the old La Pola estate. The city’s park inventory records Aleppo pine, carob, wild olive and lentisk among its Mediterranean vegetation.',
+        'Start with a short stretch of trail and look for changes in vegetation between exposed slopes and lower ground. Where a signposted path offers a view of the old La Pola estate, observe the remains from the trail.',
+        'Use transport from La Malagueta to the northern city, then navigate to the Camino de las Erizas approach. The city lists access from both Camino de las Erizas and Carlinda. Use the same approach for your return if you plan a short walk.',
+        'Go in daylight, carry water and wear shoes suited to uneven ground. Stay on marked paths, check municipal notices before going in severe weather and give streams plenty of space after rain.',
+        'Use an open stretch of path for a wide photograph of the hills. A closer frame of pine or carob branches can show the character of the woodland.',
+        'Yes. Pick a marked route from Camino de las Erizas, set a turnaround time and come back by the same trail. The short stop is for the landscape and woodland.',
+      ],
+      [
+        'Parque Forestal Ciudad de Málaga, paseo por el monte al norte de la ciudad',
+        'Este parque forestal municipal en los montes del norte de Málaga reúne senderos, valles de arroyos y las ruinas de la antigua finca La Pola. El inventario municipal recoge entre su vegetación mediterránea pinos carrascos, algarrobos, acebuches y lentiscos.',
+        'Haz primero un tramo corto y observa cómo cambia la vegetación entre las laderas expuestas y las partes bajas. Si un sendero señalizado ofrece vistas hacia La Pola, observa los restos desde el camino.',
+        'Desde La Malagueta, desplázate hacia el norte de Málaga y busca el acceso del Camino de las Erizas. El Ayuntamiento indica accesos desde ese camino y desde Carlinda. Si haces una visita corta, vuelve por el mismo punto.',
+        'Ve con luz, lleva agua y usa calzado para terreno irregular. Sigue los caminos señalizados, consulta los avisos municipales si hay mal tiempo y mantente alejado de los arroyos después de la lluvia.',
+        'Busca un tramo despejado del sendero para encuadrar los montes. Una toma cercana de ramas de pino o algarrobo ayuda a mostrar el carácter del bosque.',
+        'Sí. Elige un camino señalizado desde el Camino de las Erizas, fija la hora para dar la vuelta y regresa por el mismo tramo. La parada corta permite disfrutar del paisaje y el bosque.',
+      ],
+      [
+        '马拉加城市森林公园：城市北部的林间步道',
+        '这座市政森林公园位于马拉加北部丘陵，有步道、溪谷和旧拉波拉庄园遗址。市政公园资料列出的地中海植被包括阿勒颇松、角豆树、野橄榄和乳香黄连木。',
+        '先走一小段，看看开阔坡面和低地的植被有什么变化。若标记步道上能望见拉波拉庄园，就留在路上观察遗址。',
+        '从马拉盖塔搭车到马拉加北部，再导航到 Camino de las Erizas 一侧的入口。市政府列出这个入口和 Carlinda 一侧的入口。若只短走一段，建议从同一入口离开。',
+        '在日间到访，带水并穿适合不平路面的鞋。沿有标记的步道行走，天气恶劣时先查市政公告，雨后远离溪沟。',
+        '在开阔的步道段拍丘陵全景，也可近拍松枝或角豆树枝，记录这一片林地的植被。',
+        '可以。从 Camino de las Erizas 选一条有标记的步道，定好折返时间，再原路返回。短停也能看到林地和丘陵景色。',
+      ],
+      'Parque Forestal Ciudad de Málaga, Camino de las Erizas',
+    ),
+    checkedOn: '2026-11-30',
+    furtherReading: 'https://medioambiente.malaga.eu/parques-y-jardines/parques-y-jardines-de-malaga/zonas-forestales/',
+  },
+];
