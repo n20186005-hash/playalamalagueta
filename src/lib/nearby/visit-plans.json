@@ -858,5 +858,25 @@
       "es": "Empieza por el lado de calle Fausto, sigue los caminos con vegetación junto al canal y vuelve por el mismo acceso para una visita corta.",
       "zh": "从 Calle Fausto 一侧进园，沿水渠和绿化带旁的园路走一段，再原路返回。"
     }
+  },
+  "mercado-de-carranque": {
+    "address": "Calle Virgen de la Esperanza 18",
+    "minutes": "20–35",
+    "kind": "market",
+    "walk": {
+      "en": "Enter on Calle Virgen de la Esperanza, make one circuit of the trading hall and return to the same street.",
+      "es": "Entra por calle Virgen de la Esperanza, da una vuelta por la nave de puestos y sal a la misma calle.",
+      "zh": "从 Calle Virgen de la Esperanza 入场，在摊位大厅走一圈，再回到原来的街道。"
+    }
+  },
+  "parque-de-la-alegria": {
+    "address": "Camino de Casabermeja 43, Ciudad Jardín",
+    "minutes": "25–45",
+    "kind": "garden",
+    "walk": {
+      "en": "Start on Camino de Casabermeja, walk to the sculpture pond and return through the planted area.",
+      "es": "Empieza en el Camino de Casabermeja, pasea hasta el estanque con esculturas y vuelve por la zona ajardinada.",
+      "zh": "从 Camino de Casabermeja 入园，走到雕塑池塘，再经绿化区返回。"
+    }
   }
 }

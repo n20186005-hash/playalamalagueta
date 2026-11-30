@@ -1,0 +1,76 @@
+import { city, place, type Place } from './types';
+
+export const carranqueAndAlegria: Place[] = [
+  {
+    ...place(
+      'mercado-de-carranque', 'Mercado de Carranque', 'west',
+      'https://www.malaga.eu/la-ciudad/mercados-y-mercadillos/detalle/Mercado-de-Carranque-00001/', city,
+      [
+        'Carranque Market, the neighbourhood food hall in Cruz de Humilladero',
+        'Málaga set up the municipal market in 1958 as Carranque was growing. A 2009 renovation replaced the original arrangement of small stalls with fewer, larger trading spaces. The building has also hosted local exhibitions.',
+        'Take a slow circuit past the counters and notice the room available around the stalls after the renovation. If you are buying food for later, ask vendors about seasonal produce and which purchases need refrigeration.',
+        'From La Malagueta walk west towards Atarazanas. Take metro line 1 towards Andalucía Tech, get off at Carranque and walk to the market at Calle Virgen de la Esperanza 18.',
+        'The municipal listing gives 08:00–15:00 Monday to Saturday. Go in the morning and check the hours of any stall you want to visit. Contact the market in advance if you need step-free entry.',
+        'Photograph the entrance from the pavement. Ask vendors before taking close-ups inside and leave the aisles clear.',
+        'Yes. Allow enough time for the walk from the metro and a short circuit of the hall. A morning stop gives you more time to browse.',
+      ],
+      [
+        'Mercado de Carranque, mercado de barrio en Cruz de Humilladero',
+        'Málaga habilitó el mercado municipal en 1958, mientras crecía Carranque. La reforma de 2009 sustituyó la distribución original de puestos pequeños por menos espacios comerciales y de mayor tamaño. El mercado también ha acogido exposiciones locales.',
+        'Recorre los mostradores con calma y fíjate en el espacio que dejó la reforma alrededor de los puestos. Si compras para más tarde, pregunta por los productos de temporada y por los que necesiten frío.',
+        'Desde La Malagueta, camina al oeste hacia Atarazanas. Toma la línea 1 del metro hacia Andalucía Tech, baja en Carranque y sigue a pie hasta calle Virgen de la Esperanza 18.',
+        'La ficha municipal indica de 08:00 a 15:00 de lunes a sábado. Ve por la mañana y comprueba el horario del puesto que te interese. Si necesitas un acceso sin escalones, consulta antes al mercado.',
+        'Fotografía el acceso desde la acera. Pide permiso antes de fotografiar un puesto de cerca y deja libres los pasillos.',
+        'Sí. Cuenta con el paseo desde el metro y una vuelta corta por el mercado. Por la mañana tendrás más tiempo para recorrer los puestos.',
+      ],
+      [
+        '卡兰克市政市场：十字区的街区菜市场',
+        '卡兰克街区扩张时，马拉加于 1958 年开设这座市政市场。2009 年改造后，原有的小摊位减少，每个经营空间变得更宽敞。市场也曾举办本地展览。',
+        '沿柜台慢慢走一圈，看看改造后摊位周围留出的空间。若要买东西稍后食用，可问摊主哪些食材正当季，哪些需要冷藏。',
+        '从马拉盖塔向西步行到 Atarazanas，乘地铁 1 号线往 Andalucía Tech 方向，在 Carranque 下车，再步行到 Calle Virgen de la Esperanza 18 号。',
+        '市政府列出的开放时间为周一至周六 08:00–15:00。建议上午到访，并核对想逛的摊位营业时间。需要无台阶入口时，先联系市场。',
+        '可从人行道拍入口。近拍摊位前先征得同意，并给其他顾客留出通道。',
+        '可以。留出从地铁站走过去和在市场内走一小圈的时间。上午到访会有更充裕的时间逛摊。',
+      ],
+      'Mercado de Carranque, Calle Virgen de la Esperanza 18',
+    ),
+    checkedOn: '2026-11-30',
+    furtherReading: 'https://www.malaga.eu/la-ciudad/instalaciones-y-espacios/detalle-de-la-instalacion/?id=165',
+  },
+  {
+    ...place(
+      'parque-de-la-alegria', 'Parque de la Alegría', 'north',
+      'https://medioambiente.malaga.eu/parques-y-jardines/parques-y-jardines-de-malaga/parques-infantiles-y-biosaludables/detalle-del-parque/Parque-de-La-Alegria/', city,
+      [
+        'Parque de la Alegría, a pond and garden walk in Ciudad Jardín',
+        'Málaga opened this municipal park in 2011. Its planted areas include palms, ficus, araucarias and cypresses. The city lists a sculpture pond, paths for running and cycling, and separate areas for play and exercise.',
+        'Start by the pond and compare the tree silhouettes with the shapes of the sculptures. Notice the different colours used for the running and cycling tracks, and use the pedestrian paths for a slower visit.',
+        'From La Malagueta, go inland through the centre towards Ciudad Jardín. For a shorter journey, check EMT service towards Camino de Casabermeja. Navigate to the park access at Camino de Casabermeja 43.',
+        'Plan a daytime visit and read the notices at the gate. Check the municipal calendar if you are going for a specific open-air event. Keep to the paths at the pond and give riders room on the cycle track.',
+        'Frame the sculptures and their reflections from the path by the pond. Choose an angle that keeps children in the play area out of the picture.',
+        'Yes. Start at the Camino de Casabermeja entrance, walk to the pond and return by the garden paths. Leave extra time if children want to use the play area.',
+      ],
+      [
+        'Parque de la Alegría, paseo con estanque y jardines en Ciudad Jardín',
+        'Málaga inauguró este parque municipal en 2011. Sus jardines reúnen palmeras, ficus, araucarias y cipreses. El Ayuntamiento describe un estanque con esculturas, pistas de carrera y bicicleta, y zonas diferenciadas de juego y ejercicio.',
+        'Empieza en el estanque y compara las siluetas de los árboles con las formas de las esculturas. Fíjate en los colores de las pistas de carrera y bicicleta y usa los caminos peatonales para pasear con calma.',
+        'Desde La Malagueta, cruza el centro hacia el interior en dirección a Ciudad Jardín. Para acortar el trayecto, consulta el servicio de EMT hacia el Camino de Casabermeja. Busca el acceso del parque en Camino de Casabermeja 43.',
+        'Ve con luz y lee los avisos de la entrada. Si vas a un acto al aire libre, comprueba la programación municipal. Junto al estanque sigue los caminos y deja libre la pista de bicicletas.',
+        'Encuadra las esculturas y sus reflejos desde el paseo junto al agua. Elige un ángulo que deje fuera de la foto a los menores que juegan.',
+        'Sí. Entra por el Camino de Casabermeja, acércate al estanque y vuelve por los senderos del jardín. Reserva más tiempo si los niños quieren usar la zona de juegos.',
+      ],
+      [
+        '欢乐公园：花园城区的池塘与园路',
+        '马拉加于 2011 年开放这座市政公园。园中种有棕榈、榕树、南洋杉和柏树。市政府资料列有雕塑池塘、跑步道、自行车道，以及分开的游乐和健身区。',
+        '从池塘开始，对照树木轮廓与雕塑形状。留意跑步道和自行车道的不同颜色，慢走时选步行园路。',
+        '从马拉盖塔穿过市中心，向内陆的花园城区走。想少走一段可查往 Camino de Casabermeja 的 EMT 公交。公园入口位于 Camino de Casabermeja 43 号。',
+        '白天到访并查看入口告示。若专程参加露天活动，先核对市政日程。池塘边沿园路走，并给自行车留出通道。',
+        '可从池塘旁的园路拍雕塑和倒影。取景时避开在游乐区玩耍的儿童。',
+        '可以。从 Camino de Casabermeja 入口走到池塘，再沿园路返回。孩子想去游乐区时可多留些时间。',
+      ],
+      'Parque de la Alegría, Camino de Casabermeja 43, Ciudad Jardín',
+    ),
+    checkedOn: '2026-11-30',
+    furtherReading: 'https://visita.malaga.eu/es/que-ver-y-hacer/turismo-en-familia/los-parques-y-jardines-mas-sorprendentes',
+  },
+];
