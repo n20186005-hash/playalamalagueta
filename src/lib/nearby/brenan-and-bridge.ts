@@ -1,0 +1,76 @@
+import { city, place, type Place } from './types';
+
+export const brenanAndBridge: Place[] = [
+  {
+    ...place(
+      'casa-gerald-brenan', 'Casa Gerald Brenan', 'west',
+      'https://www.malaga.eu/la-ciudad/instalaciones-y-espacios/detalle-de-la-instalacion/?id=7448', city,
+      [
+        'Casa Gerald Brenan, a literary house and cultural centre in Churriana',
+        'The City of Málaga runs a cultural centre in the house associated with the British writer and Hispanist Gerald Brenan. A recreated room brings together books, photographs and objects connected with the house and its neighbours. The centre also programmes exhibitions, talks and performances.',
+        'In the recreated room, compare the older photographs with the books and objects on display. Ask which exhibition is open and whether the consultation library is available during your visit.',
+        'From La Malagueta walk west along Paseo del Parque to Alameda Principal. Check EMT’s current line 10 stop towards Churriana, then walk from your stop to the visitor entrance at Calle Torremolinos 56.',
+        'Use the city’s cultural-centre listing and the notice for your chosen exhibition. Contact the house before making the trip if you need step-free access or want to consult the library.',
+        'Photograph the street entrance from the pavement. Ask the staff about photographing the recreated room, documents or current exhibition.',
+        'Yes, if the rooms are open during your visit. Check with the centre before travelling for the house and exhibition alone. Any scheduled talk or workshop can have separate entry arrangements.',
+      ],
+      [
+        'Casa Gerald Brenan, casa literaria y centro cultural de Churriana',
+        'El Ayuntamiento de Málaga gestiona un centro cultural en la casa vinculada al escritor e hispanista británico Gerald Brenan. Una sala recrea el ambiente de la vivienda con libros, fotografías y objetos relacionados con la casa y sus vecinos. El centro programa exposiciones, charlas y actuaciones.',
+        'En la sala de ambiente, compara las fotografías antiguas con los libros y objetos expuestos. Pregunta qué exposición está abierta y si se puede acceder a la biblioteca de consulta durante tu visita.',
+        'Desde La Malagueta, ve al oeste por el Paseo del Parque hasta la Alameda Principal. Comprueba en EMT la parada vigente de la línea 10 hacia Churriana y camina desde tu parada hasta la entrada de calle Torremolinos 56.',
+        'Consulta la ficha municipal del centro y el anuncio de la exposición elegida. Contacta con la casa antes de desplazarte si necesitas acceso sin escalones o si quieres consultar la biblioteca.',
+        'Fotografía la entrada desde la acera. Pregunta al personal si se pueden fotografiar la sala de ambiente, los documentos o la exposición.',
+        'Sí, siempre que las salas estén abiertas durante tu visita. Consulta al centro antes de ir solo a ver la casa y la exposición. Las charlas y los talleres pueden tener otras condiciones de entrada.',
+      ],
+      [
+        '杰拉尔德·布雷南故居：丘里亚纳的文学文化中心',
+        '马拉加市政府在这座与英国作家、西班牙研究者杰拉尔德·布雷南有关的房屋里开设文化中心。一间复原的房间陈列与故居及街坊有关的书籍、照片和物件。中心也举办展览、讲座和演出。',
+        '在复原房间里，对照旧照片与展出的书籍和物件。到场后可问目前开放哪场展览，以及当天能否使用阅览室。',
+        '从马拉盖塔沿公园大道向西到阿拉梅达主大道。查看 EMT 10 路前往丘里亚纳方向的当前站点，下车后步行到 Calle Torremolinos 56 号入口。',
+        '出发前查市政府文化中心页面及所选展览公告。若需要无台阶通道，或希望查阅图书，请提前联系中心。',
+        '可从人行道拍摄沿街入口。拍摄复原房间、文献或当期展品前，先向工作人员询问。',
+        '可以，前提是到访时展厅开放。若只想参观故居和看展，出发前先向中心确认。讲座或工作坊可能另有入场规定。',
+      ],
+      'Casa Gerald Brenan, Calle Torremolinos 56, Churriana',
+    ),
+    checkedOn: '2026-11-30',
+    furtherReading: 'https://cultura.malaga.eu/es/noticias/detalle-de-la-noticia/index.html?id=178983',
+  },
+  {
+    ...place(
+      'puente-de-los-alemanes', 'Puente de los Alemanes (Puente de Santo Domingo)', 'center',
+      'https://visita.malaga.eu/en/what-to-see-and-do/culture/historic-monuments/monuments/the-german-s-bridge-p103358', city,
+      [
+        'Puente de los Alemanes, the Santo Domingo footbridge in Málaga',
+        'The metal footbridge across the Guadalmedina dates to 1909. The provincial archive traces its German funding to Málaga residents’ rescue efforts after the 1900 wreck of the Gneisenau and records how a flood in 1907 swept away the previous wooden bridge.',
+        'From the east bank, look at the metal frame against the church of Santo Domingo on the opposite side. If the crossing is open, look for the plaque and compare the view upstream and downstream.',
+        'From La Malagueta, walk west through Paseo del Parque and Alameda Principal. At the Guadalmedina, keep to the east bank and turn north along Pasillo de Santa Isabel to the bridge approach opposite the church of Santo Domingo.',
+        'The bridge is an outdoor public landmark. Follow any signs at the approach. If work or an event closes the crossing, view it from the east-bank pavement and continue along the river.',
+        'Use the pavement on Pasillo de Santa Isabel to frame both the bridge and the church. If you stop on the deck, leave room for people to cross.',
+        'Yes. The short route starts at Pasillo de Santa Isabel on the old-town side. You can view the span from there before choosing whether to cross to Santo Domingo.',
+      ],
+      [
+        'Puente de los Alemanes, pasarela de Santo Domingo en Málaga',
+        'La pasarela metálica sobre el Guadalmedina data de 1909. El Archivo Histórico Provincial vincula la financiación alemana al rescate de los náufragos del Gneisenau en 1900 y documenta cómo la riada de 1907 se llevó el puente anterior de madera.',
+        'Desde la margen este, mira la estructura metálica con la iglesia de Santo Domingo al fondo. Si el paso está abierto, busca la placa y compara las vistas río arriba y río abajo.',
+        'Desde La Malagueta, ve al oeste por el Paseo del Parque y la Alameda Principal. Al llegar al Guadalmedina, quédate en la margen este y gira hacia el norte por el Pasillo de Santa Isabel hasta la entrada del puente, frente a la iglesia de Santo Domingo.',
+        'El puente es un monumento público al aire libre. Respeta las indicaciones del acceso. Si hay un cierre por obras o por un acto, puedes verlo desde la acera de la margen este y seguir junto al río.',
+        'Encuadra el puente con la iglesia desde la acera del Pasillo de Santa Isabel. Si te paras sobre la pasarela, deja espacio para el paso.',
+        'Sí. El tramo corto empieza en el Pasillo de Santa Isabel, del lado del casco antiguo. Desde allí puedes ver la estructura y decidir si quieres cruzar hacia Santo Domingo.',
+      ],
+      [
+        '德国人桥：马拉加圣多明各步行桥',
+        '这座跨越瓜达尔梅迪纳河的金属步行桥建于 1909 年。省历史档案馆记载，德方出资建桥是为了感谢马拉加居民在 1900 年格奈森瑙号沉船事故中的救援。此前的木桥被 1907 年的洪水冲毁。',
+        '从东岸看金属桥架和对岸的圣多明各教堂。桥面开放时，可以找纪念牌，再对照上游与下游的景色。',
+        '从马拉盖塔沿公园大道和阿拉梅达主大道向西。到瓜达尔梅迪纳河后留在东岸，沿 Pasillo de Santa Isabel 向北走到步行桥入口，教堂就在对岸。',
+        '这是一处户外公共地标。以入口现场指示为准。若因工程或活动暂停通行，可从东岸人行道看桥，再沿河继续走。',
+        '可在 Pasillo de Santa Isabel 人行道上把桥和教堂拍进同一画面。在桥面停留时，给行人留出通行空间。',
+        '可以。从老城一侧的 Pasillo de Santa Isabel 走到桥头，先看桥身，再决定是否过河去圣多明各一侧。',
+      ],
+      'Puente de los Alemanes (Puente de Santo Domingo), Pasillo de Santa Isabel',
+    ),
+    checkedOn: '2026-11-30',
+    furtherReading: 'https://www.juntadeandalucia.es/organismos/culturapatrimoniohistoricoydeporte/areas/cultura/archivos/archivos-consejeria/archivo-historico-provincial-malaga/ahpma-recomienda/paginas/documento-ahpma-jul-2016.html',
+  },
+];

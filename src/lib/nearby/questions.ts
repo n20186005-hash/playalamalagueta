@@ -3,6 +3,8 @@ import type { Localized } from './types';
 const q = (en: string, es: string, zh: string): Localized => ({ en, es, zh });
 
 export const questions: Record<string, Localized> = {
+  'casa-gerald-brenan': q('Can I see the house without attending an event?', '¿Se puede visitar la casa sin asistir a una actividad?', '不参加活动也可以参观故居吗？'),
+  'puente-de-los-alemanes': q('Can I see the bridge on a short walk from the old town?', '¿Se puede ver el puente en un paseo corto desde el casco antiguo?', '从老城可以顺路走去看桥吗？'),
   'centro-cultural-maria-victoria-atencia': q('Can I see an exhibition without going to an evening event?', '¿Puedo ver una exposición sin asistir a un acto por la tarde?', '白天可以单独看展吗？'),
   'estadio-la-rosaleda': q('Does a stadium tour use the same ticket as a match?', '¿La visita al estadio usa la misma entrada que un partido?', '球场导览和比赛用的是同一张票吗？'),
   'parque-forestal-el-morlaco': q('Is there a short visit without doing the whole park?', '¿Se puede hacer una visita corta sin recorrer todo el parque?', '不逛完整座公园，也能安排短途游览吗？'),

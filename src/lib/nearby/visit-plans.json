@@ -758,5 +758,25 @@
       "es": "Reúnete con el guía en la Puerta 0. Sigue el itinerario del día por el museo y el estadio, y consulta antes al club si los escalones o una sala concreta condicionan tu visita.",
       "zh": "在 0 号门与导览员会合，按当天路线参观博物馆和球场。若楼梯或特定展区开放情况会影响游览，先向俱乐部确认。"
     }
+  },
+  "casa-gerald-brenan": {
+    "address": "Calle Torremolinos 56, Churriana",
+    "minutes": "30–60",
+    "kind": "museum",
+    "walk": {
+      "en": "Enter at Calle Torremolinos 56. Ask first about the recreated room and current exhibition. Allow extra time if you plan to attend an event.",
+      "es": "Entra por calle Torremolinos 56. Pregunta primero por la sala de ambiente y la exposición actual. Reserva más tiempo si vas a asistir a una actividad.",
+      "zh": "从 Calle Torremolinos 56 号入内，先问复原房间和当期展览的开放情况。如要参加活动，另留时间。"
+    }
+  },
+  "puente-de-los-alemanes": {
+    "address": "Pasillo de Santa Isabel, Puente de Santo Domingo",
+    "minutes": "10–20",
+    "kind": "outdoor",
+    "walk": {
+      "en": "Approach from Pasillo de Santa Isabel. View the bridge and the church from the pavement before crossing. If access is open, come back across or continue along the west bank.",
+      "es": "Acércate por el Pasillo de Santa Isabel. Mira el puente y la iglesia desde la acera antes de cruzar. Si el paso está abierto, vuelve por la misma pasarela o sigue por la margen oeste.",
+      "zh": "从 Pasillo de Santa Isabel 走到桥头，先在人行道看桥和教堂。桥面开放时，可过河后原路返回，或继续沿西岸走。"
+    }
   }
 }
