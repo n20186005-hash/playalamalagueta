@@ -1138,5 +1138,15 @@
       "es": "Entra por el número 4. Empieza por la antigua imagen de la Virgen y sigue por las salas abiertas hacia la sección de la coronación y la colección histórica.",
       "zh": "从 4 号进馆，先看早期圣母像，再沿当天开放的展室参观加冕仪式展区和兄弟会历史藏品。"
     }
+  },
+  "paraje-natural-desembocadura-del-guadalhorce": {
+    "address": "Calle Guadalhorce, acceso peatonal desde Guadalmar",
+    "minutes": "45–75",
+    "kind": "outdoor",
+    "walk": {
+      "en": "Cross the bridge at the trailhead, follow the Río Viejo signs to the Casilla hide and return by the same path. The estimate is for the trail and a brief birdwatching stop.",
+      "es": "Cruza el puente del inicio, sigue las señales de Río Viejo hasta el observatorio de la Casilla y vuelve por el mismo sendero. El tiempo incluye el paseo y una parada breve de observación.",
+      "zh": "从起点过桥，沿 Río Viejo 路标走到 Casilla 观鸟屋，再原路返回。建议时长包含步道往返和短暂停留观鸟。"
+    }
   }
 }
