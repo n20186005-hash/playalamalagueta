@@ -1048,5 +1048,15 @@
       "es": "Accede desde la calle por el número 77. El tiempo sugerido es para una exposición. Para las actuaciones, utiliza la duración indicada en el programa.",
       "zh": "从街上的 77 号入口进场。建议时长适用于参观展览。演出时长请查活动节目单。"
     }
+  },
+  "la-caja-blanca": {
+    "address": "Avenida del Editor Ángel Caffarena 8",
+    "minutes": "30–45",
+    "kind": "theatre",
+    "walk": {
+      "en": "Enter from the avenue at number 8. Ask at reception for the ground-floor gallery or the auditorium. The suggested time is for a gallery visit. For a performance, follow the programme.",
+      "es": "Accede por el número 8 de la avenida. Pregunta en recepción por la sala de exposiciones de la planta baja o por el auditorio. El tiempo sugerido es para la exposición. Para un espectáculo, consulta el programa.",
+      "zh": "从大道 8 号进场，可在接待处询问一楼展厅或演出厅的位置。建议时长适用于看展，演出时长请查节目单。"
+    }
   }
 }
