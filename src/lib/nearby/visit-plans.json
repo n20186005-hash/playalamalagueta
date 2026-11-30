@@ -1168,5 +1168,15 @@
       "es": "Empieza en la entrada de la avenida de la Aurora. Si el templo está abierto a las visitas, recorre la nave en silencio y fíjate en la cubierta de madera.",
       "zh": "从 Avenida de la Aurora 的入口开始。若当时对访客开放，可安静地看中殿和木屋顶。"
     }
+  },
+  "iglesia-de-san-agustin-malaga": {
+    "address": "Calle San Agustín, portada de la iglesia junto al Museo Picasso",
+    "minutes": "15–25",
+    "kind": "church",
+    "walk": {
+      "en": "Start at the Baroque doorway on Calle San Agustín. When the church is open to visitors, follow the nave toward the main altarpiece and look into the open side chapels.",
+      "es": "Empieza frente a la portada barroca de calle San Agustín. Cuando esté abierto a las visitas, recorre la nave hacia el retablo mayor y mira las capillas laterales abiertas.",
+      "zh": "从 Calle San Agustín 的巴洛克门廊开始。若教堂开放，可沿中殿朝主祭坛屏走，再看当天开放的两侧小堂。"
+    }
   }
 }
