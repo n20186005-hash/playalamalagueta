@@ -698,5 +698,25 @@
       "es": "Pregunta qué salas están abiertas. Empieza por los instrumentos y sigue hacia las grabaciones para comparar cómo se conservaba el sonido. Vuelve a la salida de calle para continuar a la plaza de la Merced.",
       "zh": "先问哪些展厅开放。从乐器看起，再去找录音展品，比较不同年代保留声音的方式。之后从街道入口离馆，步行接上梅尔塞德广场。"
     }
+  },
+  "mercado-de-bailen": {
+    "address": "Plaza de Bailén 8",
+    "minutes": "20–35",
+    "kind": "market",
+    "walk": {
+      "en": "Start at the entrance on Plaza de Bailén. Browse one aisle for fresh products and another for prepared foods, then return to the square.",
+      "es": "Entra desde la plaza de Bailén. Recorre un pasillo de productos frescos y otro de comida preparada antes de volver a la plaza.",
+      "zh": "从拜伦广场的入口进去，先逛一排生鲜摊、再看一排熟食摊，最后回到广场。"
+    }
+  },
+  "teatro-del-soho-caixabank": {
+    "address": "Calle Córdoba 13",
+    "minutes": "10–20",
+    "kind": "theatre",
+    "walk": {
+      "en": "Use the signed entrance on Calle Córdoba. The suggested time is for an exterior stop. For a show, allow the time given on your ticket and the programme.",
+      "es": "Busca la entrada señalizada en calle Córdoba. El tiempo sugerido corresponde a una parada exterior. Si vas a una función, sigue el horario de tu entrada y del programa.",
+      "zh": "从科尔多瓦街有标识的入口前到访。建议时长适用于在门外短停。若要看演出，以票面和节目单时间为准。"
+    }
   }
 }

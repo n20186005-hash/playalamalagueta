@@ -1,4 +1,5 @@
 import { westMalaga } from './west-malaga';
+import { bailenAndSoho } from './bailen-and-soho';
 import { marketAndFlamenco } from './market-and-flamenco';
 import { routing } from '@/i18n/routing';
 import { BASE_URL, type Locale } from '@/lib/topic-types';
@@ -10,7 +11,7 @@ import { secondRound } from './second-round';
 import { secondWave } from './second-wave';
 import type { Area } from './types';
 
-export const places = [...landmarks, ...streets, ...museums, ...coast, ...secondRound, ...secondWave, ...westMalaga, ...marketAndFlamenco];
+export const places = [...landmarks, ...streets, ...museums, ...coast, ...secondRound, ...secondWave, ...westMalaga, ...marketAndFlamenco, ...bailenAndSoho];
 export const getPlace = (slug: string) => places.find((place) => place.slug === slug);
 
 export const checkedOn = '2026-11-24';

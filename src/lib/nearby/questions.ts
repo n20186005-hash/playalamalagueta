@@ -3,6 +3,8 @@ import type { Localized } from './types';
 const q = (en: string, es: string, zh: string): Localized => ({ en, es, zh });
 
 export const questions: Record<string, Localized> = {
+  'mercado-de-bailen': q('Can I stop by without doing a full shop?', '¿Puedo pasar sin hacer la compra completa?', '不打算采购也可以进去看看吗？'),
+  'teatro-del-soho-caixabank': q('Can I enter outside performance times?', '¿Puedo entrar fuera del horario de las funciones?', '没有演出时可以入内吗？'),
   'mercado-del-carmen': q('Can I visit between the station and the city centre?', '¿Se puede visitar entre la estación y el centro?', '从火车站去市中心时能顺路逛吗？'),
   'museo-flamenco-juan-breva': q('Does a museum visit include a live show?', '¿La visita al museo incluye una actuación?', '参观博物馆包含现场演出吗？'),
   'mercado-de-huelin': q('When is Huelin Market a good choice over Atarazanas?', '¿Cuándo conviene elegir Huelin en lugar de Atarazanas?', '什么行程适合选韦林市场？'),

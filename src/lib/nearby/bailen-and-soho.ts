@@ -1,0 +1,76 @@
+import { city, foundation, place, type Place } from './types';
+
+export const bailenAndSoho: Place[] = [
+  {
+    ...place(
+      'mercado-de-bailen', 'Mercado de Bailén', 'west',
+      'https://www.malaga.eu/la-ciudad/mercados-y-mercadillos/detalle/Mercado-de-Bailen-00001/', city,
+      [
+        'Mercado de Bailén, a neighbourhood market in Málaga',
+        'Opened in 1964, this municipal food market serves Bailén-Miraflores. It is one of the city’s larger public markets, with fresh-food stalls and a café area.',
+        'Start with the fresh produce and fish counters, then look for vendors selling prepared food if you are walking back to the coast without a cooler.',
+        'Follow Paseo del Parque and Alameda Principal west from La Malagueta. Cross the Guadalmedina, head north on the west side of the river and turn inland for the market at Plaza de Bailén 8.',
+        'The municipal listing gives 8:00–15:00 Monday to Saturday. Go in the morning and confirm holiday hours or step-free access with the city before setting out.',
+        'Frame the market sign from the square. Ask stallholders before photographing their displays up close, and keep the shopping aisles clear.',
+        'Yes. It works as a morning stop for a short look around the stalls. If you want a coffee, check whether the café is serving when you arrive.',
+      ],
+      [
+        'Mercado de Bailén, mercado de barrio en Málaga',
+        'Inaugurado en 1964, este mercado municipal de abastos sirve al barrio de Bailén-Miraflores. Es uno de los grandes mercados públicos de Málaga y reúne puestos de productos frescos y una zona de cafetería.',
+        'Empieza por los puestos de fruta, verdura y pescado. Si después vuelves a la costa a pie y no llevas bolsa térmica, busca entre los puestos de comida preparada.',
+        'Desde La Malagueta, sigue al oeste por el Paseo del Parque y la Alameda Principal. Cruza el Guadalmedina, sube por su margen oeste y gira hacia el interior hasta el mercado de Plaza de Bailén 8.',
+        'La ficha municipal indica de 8:00 a 15:00 de lunes a sábado. Ve por la mañana y confirma con el Ayuntamiento el horario de festivos o el acceso sin escalones antes de salir.',
+        'Encuadra el rótulo del mercado desde la plaza. Pide permiso antes de fotografiar un puesto de cerca y deja los pasillos libres.',
+        'Sí. Es una parada de mañana para ver los puestos con calma. Si quieres un café, comprueba si la cafetería está atendiendo cuando llegues.',
+      ],
+      [
+        '拜伦市政市场：马拉加街区菜市场',
+        '这座市政菜市场于 1964 年开业，服务拜伦—米拉弗洛雷斯街区。它是马拉加规模较大的公共市场之一，设有生鲜摊位和咖啡区。',
+        '先逛果蔬和鱼摊。若接下来要步行回海边、手边又没有保冷袋，可以看看熟食摊上的即食食品。',
+        '从马拉盖塔沿公园大道和阿拉梅达主大道向西，跨过瓜达尔梅迪纳河后沿西岸向北，再转向内陆，前往 Plaza de Bailén 8 号的市场。',
+        '市政府列出的营业时间为周一至周六 8:00–15:00。建议上午来，遇节假日或需要无台阶通道时，出发前向市政府确认。',
+        '可在广场上拍市场招牌。近拍摊位前先征得摊主同意，并留出购物者通行的空间。',
+        '可以。上午来短逛几排摊位即可。想喝咖啡的话，到场时先看咖啡区有没有营业。',
+      ],
+      'Mercado de Bailén, Plaza de Bailén 8',
+    ),
+    checkedOn: '2026-11-30',
+    furtherReading: 'https://www.malaga.eu/la-ciudad/instalaciones-y-espacios/detalle-de-la-instalacion/?id=162',
+  },
+  {
+    ...place(
+      'teatro-del-soho-caixabank', 'Teatro del Soho CaixaBank', 'west',
+      'https://teatrodelsoho.com/contacto/', foundation('Teatro del Soho S.L.'),
+      [
+        'Teatro del Soho CaixaBank, Málaga’s former Teatro Alameda',
+        'The performance venue on Calle Córdoba originally opened as Teatro Alameda with an opera gala in 1961. The Andalusian cultural agenda records its later use for Málaga’s theatre and film festivals.',
+        'Find the Calle Córdoba entrance and check the venue’s programme for the work, performance language and running time. Plan a shorter visit around the façade if you are passing during the day.',
+        'Walk west from La Malagueta along Paseo del Parque to Plaza de la Marina. Continue along Alameda Principal, turn south onto Calle Córdoba and find the theatre at number 13.',
+        'Check the theatre’s programme and ticket details for the day you want. Contact the venue in advance to confirm step-free access and suitable seats for a specific performance.',
+        'Take a photograph of the Calle Córdoba façade before the doors open. Ask theatre staff about photography inside and follow the rules for your performance.',
+        'Check with the theatre before travelling. Listings in the official programme specify performance dates and admission details for that event.',
+      ],
+      [
+        'Teatro del Soho CaixaBank, antiguo Teatro Alameda de Málaga',
+        'El recinto de calle Córdoba abrió como Teatro Alameda con una gala de ópera en 1961. La agenda cultural andaluza recoge su uso posterior como sede de actividades de los festivales de teatro y cine de Málaga.',
+        'Localiza la entrada de calle Córdoba y consulta la programación del teatro para saber qué obra se representa, su idioma y duración. Si pasas de día, puedes hacer una parada breve para ver la fachada.',
+        'Desde La Malagueta, sigue al oeste por el Paseo del Parque hasta la plaza de la Marina. Continúa por la Alameda Principal, gira al sur por calle Córdoba y busca el teatro en el número 13.',
+        'Consulta la programación y las condiciones de venta del día elegido. Si necesitas acceso sin escalones o una localidad adaptada, confírmalo con el teatro antes de comprar.',
+        'Fotografía la fachada de calle Córdoba antes de que abran las puertas. Si quieres hacer fotos dentro, consulta al personal y sigue las normas de la función.',
+        'Consulta al teatro antes de desplazarte. La ficha de cada espectáculo en el programa oficial indica sus fechas y las condiciones de entrada.',
+      ],
+      [
+        '苏荷 CaixaBank 剧院：马拉加原阿拉梅达剧院',
+        '科尔多瓦街上的这座剧院原名阿拉梅达剧院，1961 年以一场歌剧晚会开幕。安达卢西亚官方文化日历记载，这里后来承办过马拉加戏剧节与电影节的部分活动。',
+        '找到科尔多瓦街的入口，再查剧院节目单，确认剧目、演出语言和时长。白天路过时，可以短停看看剧院外立面。',
+        '从马拉盖塔沿公园大道向西到海港广场，再沿阿拉梅达主大道走，转入科尔多瓦街向南，到 13 号即是剧院。',
+        '先查计划到访当日的节目和购票说明。需要无台阶通道或无障碍座位时，购票前向剧院确认该场次如何安排。',
+        '可在开门前从科尔多瓦街拍外立面。想在剧场内拍照时，先问工作人员并遵守该场演出的规定。',
+        '出发前先问剧院。官方节目单的各剧目页面会列明演出日期和入场条件。',
+      ],
+      'Teatro del Soho CaixaBank, Calle Córdoba 13',
+    ),
+    checkedOn: '2026-11-30',
+    furtherReading: 'https://www.juntadeandalucia.es/cultura/agendaculturaldeandalucia/espacios/teatro-del-soho-caixabank',
+  },
+];
