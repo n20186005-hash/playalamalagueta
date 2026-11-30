@@ -1208,5 +1208,15 @@
       "es": "Empieza por la fachada del número 29. Si el templo está abierto a las visitas, entra y observa el espacio hacia el altar desde el fondo, en silencio.",
       "zh": "先看 29 号的沿街立面。若教堂对访客开放，可入内在后方安静地朝祭坛看。"
     }
+  },
+  "biblioteca-jorge-guillen-malaga": {
+    "address": "Calle Eslava 8–10",
+    "minutes": "25–40",
+    "kind": "museum",
+    "walk": {
+      "en": "Use the library entrance on Calle Eslava. Ask for the ground-floor archaeological room, then follow the library’s signs to the permanent display.",
+      "es": "Usa la entrada de la biblioteca en calle Eslava. Pregunta por la sala arqueológica de la planta baja y sigue las indicaciones hacia la exposición permanente.",
+      "zh": "从 Calle Eslava 的图书馆入口进馆，询问地面层考古展室的位置，再沿馆内指示参观常设展。"
+    }
   }
 }
