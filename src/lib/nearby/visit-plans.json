@@ -998,5 +998,15 @@
       "es": "Entra por Alameda Principal 23 y dirígete a la sala que indique la ficha de la exposición vigente.",
       "zh": "从 Alameda Principal 23 号进入，按当期展览说明前往对应展厅。"
     }
+  },
+  "iglesia-san-pablo-malaga": {
+    "address": "Calle Trinidad 35, La Trinidad",
+    "minutes": "15–30",
+    "kind": "church",
+    "walk": {
+      "en": "Start at Calle Trinidad 35. View the doorway and spire from the street, then continue inside if the parish is receiving visitors.",
+      "es": "Empieza en calle Trinidad 35. Mira la portada y el chapitel desde la calle y entra si la parroquia está recibiendo visitas.",
+      "zh": "从 Calle Trinidad 35 号开始，在街上看门廊和尖塔。堂区开放参观时再入内。"
+    }
   }
 }
