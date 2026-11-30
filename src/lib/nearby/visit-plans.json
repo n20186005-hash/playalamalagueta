@@ -838,5 +838,25 @@
       "es": "Desde el Camino de las Erizas, sigue un sendero señalizado hacia el bosque. Haz una parada en un punto con vistas y vuelve por el mismo camino.",
       "zh": "从 Camino de las Erizas 进入，沿有标记的步道走进林地。在视野开阔处停一下，再原路返回。"
     }
+  },
+  "mercado-de-el-palo": {
+    "address": "Calle Alonso Carrillo de Albornoz 5",
+    "minutes": "20–40",
+    "kind": "market",
+    "walk": {
+      "en": "Start at the glass entrance, compare the fish and produce stalls, then retrace your route to the street for the walk towards the sea.",
+      "es": "Empieza en la entrada acristalada, compara los puestos de pescado y fruta y vuelve a la calle para seguir hacia el mar.",
+      "zh": "从玻璃立面入口进去，逛鱼摊和果蔬摊，再返回街上往海边走。"
+    }
+  },
+  "parque-lineal-campanillas": {
+    "address": "Calle Fausto, Campanillas",
+    "minutes": "25–50",
+    "kind": "garden",
+    "walk": {
+      "en": "Start at the Calle Fausto side, follow the channel-side paths beside the planting and return to the same access for a short visit.",
+      "es": "Empieza por el lado de calle Fausto, sigue los caminos con vegetación junto al canal y vuelve por el mismo acceso para una visita corta.",
+      "zh": "从 Calle Fausto 一侧进园，沿水渠和绿化带旁的园路走一段，再原路返回。"
+    }
   }
 }

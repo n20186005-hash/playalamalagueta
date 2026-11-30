@@ -1,0 +1,76 @@
+import { city, place, type Place } from './types';
+
+export const elPaloAndCampanillas: Place[] = [
+  {
+    ...place(
+      'mercado-de-el-palo', 'Mercado de El Palo', 'east',
+      'https://mercadosmunicipalesyviapublica.malaga.eu/mercados-municipales/mercados-municipales/sgnoticia/Mercado-de-El-Palo/', city,
+      [
+        'El Palo Market, the covered food hall of a Málaga fishing neighbourhood',
+        'El Palo inaugurated a municipal market in 1963. The current building opened in 2006 on the site of its predecessor. The city highlights the glass frontage, metal roof trusses and skylights that bring daylight inside.',
+        'Pause outside to look at the glass façade, then look up at the roof structure once inside. Browse the fish and produce counters and ask what is in season.',
+        'From La Malagueta, follow the coastal walk east through Pedregalejo to El Palo. Turn inland to the covered market at Calle Alonso Carrillo de Albornoz 5. For a shorter journey, check EMT service towards El Palo.',
+        'The city lists 08:00–15:00 Monday to Saturday. Go in the morning and check holiday hours or individual stall hours. Contact the market ahead of time if you need step-free entry.',
+        'Frame the glass front from the street. Inside, photograph the roof and skylights from the aisle, and ask the vendor before photographing a stall up close.',
+        'Yes. Start at the indoor market on Calle Alonso Carrillo de Albornoz, then continue towards the seafront. Leave the market visit for the morning if you want to shop.',
+      ],
+      [
+        'Mercado de El Palo, el mercado cubierto de un barrio pesquero malagueño',
+        'El Palo inauguró su mercado municipal en 1963. El edificio actual abrió en 2006 en la parcela del anterior. El Ayuntamiento destaca su fachada de vidrio, las cerchas metálicas y los lucernarios que iluminan el interior.',
+        'Detente ante la fachada de vidrio y, una vez dentro, levanta la vista hacia la cubierta. Pasa por las pescaderías y fruterías y pregunta qué productos están de temporada.',
+        'Desde La Malagueta, sigue el paseo marítimo hacia el este por Pedregalejo hasta El Palo. Gira hacia el interior para llegar al mercado cubierto en calle Alonso Carrillo de Albornoz 5. Si quieres acortar el trayecto, consulta el servicio de EMT hacia El Palo.',
+        'La ficha municipal indica de 08:00 a 15:00 de lunes a sábado. Ve por la mañana y consulta el horario de festivos o de un puesto concreto. Si necesitas un acceso sin escalones, pregunta antes al mercado.',
+        'Encuadra la fachada de vidrio desde la calle. Dentro, fotografía la cubierta y los lucernarios desde el pasillo, y pide permiso para fotografiar un puesto de cerca.',
+        'Sí. Empieza por el mercado cubierto de la calle Alonso Carrillo de Albornoz y sigue después hacia el litoral. Si quieres comprar, organiza la visita por la mañana.',
+      ],
+      [
+        '埃尔帕洛市政市场：马拉加渔业街区的室内菜市场',
+        '埃尔帕洛在 1963 年开办市政市场。现有建筑于 2006 年在旧市场地块上启用。市政府资料记载了玻璃立面、金属屋架和为室内引入自然光的天窗。',
+        '先在外面看看玻璃立面，入场后再抬头看屋架。逛鱼摊和果蔬摊时，可问摊主哪些食材正当季。',
+        '从马拉盖塔沿海滨向东走，经佩德雷加莱霍到埃尔帕洛，再转向内陆，到 Calle Alonso Carrillo de Albornoz 5 号的室内市场。想少走一段，可查看开往埃尔帕洛的 EMT 公交。',
+        '市政府列出的开放时间为周一至周六 08:00–15:00。建议上午到访，节假日和个别摊位另查时间。若需要无台阶入口，先联系市场确认。',
+        '可从街上拍玻璃正面。入场后从通道拍屋架和天窗，近拍摊位前先征得摊主同意。',
+        '可以。先到 Calle Alonso Carrillo de Albornoz 的室内市场，再往海边走。想购物的话，把逛市场安排在上午。',
+      ],
+      'Mercado de El Palo, Calle Alonso Carrillo de Albornoz 5',
+    ),
+    checkedOn: '2026-11-30',
+    furtherReading: 'https://www.malaga.eu/la-ciudad/instalaciones-y-espacios/detalle-de-la-instalacion/?id=152',
+  },
+  {
+    ...place(
+      'parque-lineal-campanillas', 'Parque Lineal de Campanillas', 'west',
+      'https://medioambiente.malaga.eu/parques-y-jardines/parques-y-jardines-de-malaga/grandes-parques/detalle-del-parque/Parque-Lineal/', city,
+      [
+        'Parque Lineal de Campanillas, a garden walk along the Rebanadilla channel',
+        'Completed in 2010, this municipal park follows the Rebanadilla stream channel through Campanillas. Its long layout connects planted areas with play and exercise spaces. The city lists three ways into the park and gives Calle Fausto as the visitor address.',
+        'Walk the length of one section and notice how the path follows the channel. Look for the different shapes of the palms, poplars and orange trees in the planted areas.',
+        'From La Malagueta, walk west to Paseo del Parque. Check the current EMT line 25 service towards Campanillas and choose the stop for Calle Fausto. Continue on foot to the park.',
+        'Plan a daytime walk and check the gate notice. After heavy rain, consult the city for temporary closures and stay on the landscaped paths beside the channel.',
+        'From a path, frame the channel and parallel planting together to show the park’s long shape. Keep the play areas and children out of the frame.',
+        'Yes. Enter from Calle Fausto, choose one stretch of the garden and return to the same access. Add time if you want to cover the full length.',
+      ],
+      [
+        'Parque Lineal de Campanillas, paseo ajardinado junto al cauce de la Rebanadilla',
+        'Terminado en 2010, este parque municipal acompaña al canal del arroyo Rebanadilla a su paso por Campanillas. Su trazado alargado conecta zonas plantadas con espacios para juego y ejercicio. El Ayuntamiento indica tres accesos y sitúa el parque en calle Fausto.',
+        'Recorre un tramo y fíjate en cómo el paseo sigue el cauce. Compara las siluetas de las palmeras, los chopos y los naranjos en las zonas ajardinadas.',
+        'Desde La Malagueta, ve hacia el oeste hasta el Paseo del Parque. Consulta el servicio vigente de la línea 25 de EMT hacia Campanillas y elige la parada que te deje cerca de calle Fausto. Sigue a pie hasta el parque.',
+        'Haz la visita con luz y lee el aviso de la entrada. Después de lluvias fuertes, consulta los cierres municipales y mantente en los caminos ajardinados junto al canal.',
+        'Desde el paseo, encuadra el cauce con la vegetación paralela para mostrar la forma alargada del parque. Evita incluir a quienes juegan en la zona infantil.',
+        'Sí. Entra por calle Fausto, recorre un tramo de los jardines y vuelve por el mismo acceso. Añade tiempo si quieres recorrerlo de punta a punta.',
+      ],
+      [
+        '坎帕尼利亚斯线形公园：沿雷瓦纳迪利亚水道的园路',
+        '这座市政公园于 2010 年建成，沿坎帕尼利亚斯的雷瓦纳迪利亚溪渠展开。狭长的布局串起绿化区、游乐区和运动区。市政府列有三个出入口，访客地址为 Calle Fausto。',
+        '选一段园路，留意它如何沿水道延伸。看看绿化区里棕榈、杨树和橙树的树形有什么不同。',
+        '从马拉盖塔向西步行到公园大道，查 EMT 25 路前往坎帕尼利亚斯的当前班次，在靠近 Calle Fausto 的站下车，再步行到公园。',
+        '建议白天到访并查看入口告示。大雨后先查市政临时关闭消息，游览时沿水渠旁的园路走。',
+        '从园路把水渠和并排的绿化带拍在一起，表现公园的狭长布局。取景时避开儿童游乐区和正在玩耍的孩子。',
+        '可以。从 Calle Fausto 入园，选一段走走，再从同一入口出来。想走完全程时可以多留些时间。',
+      ],
+      'Parque Lineal de Campanillas, Calle Fausto',
+    ),
+    checkedOn: '2026-11-30',
+    furtherReading: 'https://emtsam.org/blog/el-ayuntamiento-facilita-que-las-lineas-25-y-28-sean-gratuitas-para-los-ciudadanos-de-campanillas-durante-febrero/',
+  },
+];
