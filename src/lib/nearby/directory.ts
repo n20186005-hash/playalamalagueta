@@ -1,3 +1,4 @@
+import { iglesiaDelCarmen } from './iglesia-del-carmen';
 import { casaDelConsulado } from './casa-del-consulado';
 import { iglesiaSanAgustin } from './iglesia-san-agustin';
 import { iglesiaSanPedro } from './iglesia-san-pedro';
@@ -47,7 +48,7 @@ import { secondRound } from './second-round';
 import { secondWave } from './second-wave';
 import type { Area } from './types';
 
-export const places = [...landmarks, ...streets, ...museums, ...coast, ...secondRound, ...secondWave, ...westMalaga, ...marketAndFlamenco, ...bailenAndSoho, ...morlacoAndAviation, ...mvaAndRosaleda, ...brenanAndBridge, ...sanTelmoAndCine, ...sanJuanAndLitoral, ...ciudadJardinAndForest, ...elPaloAndCampanillas, ...carranqueAndAlegria, ...albenizAndCanovas, ...ateneoAndLetras, ...santoDomingoAndNorte, dosHermanasMarket, alfonsoCanalesGardens, garciaGranaMarket, portadaAltaMarket, laVirreinaForest, archivoMunicipal, sanPabloChurch, funeraryMosques, fycma, museoEstudiantes, laLlave, cajaBlanca, mariaCristina, lagarTorrijos, yacimientosLaArana, rectoradoUma, contenedorCultural, astillerosNereo, bibliotecaProvincial, museoCautivo, desembocaduraGuadalhorce, museoSepulcro, iglesiaSanPedro, iglesiaSanAgustin, casaDelConsulado];
+export const places = [...landmarks, ...streets, ...museums, ...coast, ...secondRound, ...secondWave, ...westMalaga, ...marketAndFlamenco, ...bailenAndSoho, ...morlacoAndAviation, ...mvaAndRosaleda, ...brenanAndBridge, ...sanTelmoAndCine, ...sanJuanAndLitoral, ...ciudadJardinAndForest, ...elPaloAndCampanillas, ...carranqueAndAlegria, ...albenizAndCanovas, ...ateneoAndLetras, ...santoDomingoAndNorte, dosHermanasMarket, alfonsoCanalesGardens, garciaGranaMarket, portadaAltaMarket, laVirreinaForest, archivoMunicipal, sanPabloChurch, funeraryMosques, fycma, museoEstudiantes, laLlave, cajaBlanca, mariaCristina, lagarTorrijos, yacimientosLaArana, rectoradoUma, contenedorCultural, astillerosNereo, bibliotecaProvincial, museoCautivo, desembocaduraGuadalhorce, museoSepulcro, iglesiaSanPedro, iglesiaSanAgustin, casaDelConsulado, iglesiaDelCarmen];
 export const getPlace = (slug: string) => places.find((place) => place.slug === slug);
 
 export const checkedOn = '2026-11-24';

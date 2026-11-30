@@ -1188,5 +1188,15 @@
       "es": "Empieza en la plaza para ver la portada de mármol. Entra por el número 7 en el horario publicado y sigue las señales de la exposición actual.",
       "zh": "先在广场看大理石门廊。按公布时段从 7 号进楼，再沿指示前往当期展览。"
     }
+  },
+  "iglesia-del-carmen-el-perchel": {
+    "address": "Calle La Serna, compás de la Iglesia del Carmen",
+    "minutes": "15–25",
+    "kind": "church",
+    "walk": {
+      "en": "Enter the forecourt from Calle La Serna and look up at the twin bell gables. If the church is open for visits, continue through the central entrance and look along the main aisle.",
+      "es": "Entra en el compás desde calle La Serna y mira las dos espadañas. Si el templo está abierto a las visitas, pasa por la puerta central y recorre la nave mayor.",
+      "zh": "从 Calle La Serna 进入前院，抬头看双钟墙。如果教堂开放，可走中间大门进入，沿主纵廊看室内。"
+    }
   }
 }
