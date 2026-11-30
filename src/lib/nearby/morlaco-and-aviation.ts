@@ -1,0 +1,76 @@
+import { city, foundation, place, type Place } from './types';
+
+export const morlacoAndAviation: Place[] = [
+  {
+    ...place(
+      'parque-forestal-el-morlaco', 'Parque Forestal de El Morlaco', 'east',
+      'https://medioambiente.malaga.eu/parques-y-jardines/parques-y-jardines-de-malaga/zonas-forestales/detalle-del-parque/Parque-Forestal-de-El-Morlaco/', city,
+      [
+        'El Morlaco Forest Park, a pinewood above Málaga’s eastern coast',
+        'The forest park occupies the site of a former gypsum mine. Aleppo pines were planted across the property in the 1950s, and the woodland is now a municipal green space.',
+        'At the Camino de la Desviación gate, look for the stone recalling the old mine. On the paths, notice how the dense pine canopy limits the undergrowth. The south lookout opens onto the promenade, harbour and western coast.',
+        'From La Malagueta, follow Paseo Marítimo Pablo Ruiz Picasso east towards the Baños del Carmen area. Turn inland and navigate to the park entrance on Camino de la Desviación. Allow for uphill walking once you leave the seafront.',
+        'The city lists different closing times for winter and summer. Check its park page before setting out, especially for a late visit. Wear shoes with grip and turn back at a viewpoint if the slopes are too much for your group.',
+        'Use the south lookout for a wide view across the bay. Try a second frame with pine trunks in the foreground, keeping to the marked paths.',
+        'Yes. From the Camino de la Desviación entrance you can head to the east lookout and return to the same gate. Leave the south lookout for a longer stop.',
+      ],
+      [
+        'Parque Forestal de El Morlaco, un pinar sobre la costa este de Málaga',
+        'El parque ocupa el terreno de una antigua mina de yeso. En los años cincuenta se plantaron pinos carrascos en la finca, hoy convertida en zona verde municipal.',
+        'Entra por el Camino de la Desviación y busca la piedra que recuerda la antigua mina. En los senderos, observa cómo la sombra del pinar limita el sotobosque. El mirador sur se abre hacia el paseo marítimo, el puerto y la costa oeste.',
+        'Desde La Malagueta, sigue el Paseo Marítimo Pablo Ruiz Picasso hacia el este, en dirección a los Baños del Carmen. Gira hacia el interior y busca el acceso del Camino de la Desviación. Cuenta con una subida al dejar la costa.',
+        'El Ayuntamiento publica distintas horas de cierre según la temporada. Comprueba la ficha del parque antes de salir, sobre todo si vas a última hora. Lleva calzado con agarre y da la vuelta en un mirador si la pendiente resulta excesiva.',
+        'Desde el mirador sur puedes encuadrar la bahía. Prueba también una toma con los troncos del pinar en primer plano, siempre desde los senderos.',
+        'Sí. Desde el acceso del Camino de la Desviación puedes ir al mirador este y volver por la misma entrada. Deja el mirador sur para una visita más larga.',
+      ],
+      [
+        '埃尔莫尔拉科森林公园：马拉加东海岸上方的松林',
+        '森林公园所在地曾是一座石膏矿。20 世纪 50 年代，当时的庄园栽植了阿勒颇松，如今这里是市政绿地。',
+        '从 Camino de la Desviación 入口进去，可找一块纪念旧矿场的石头。沿路留意茂密松冠下较为稀疏的灌木，南观景台则能望见海滨步道、港口和西部海岸。',
+        '从马拉盖塔沿毕加索海滨步道向东，朝卡门浴场一带走，再转向内陆，找 Camino de la Desviación 上的公园入口。离开海滨后有一段上坡。',
+        '市政府公布的冬夏关门时间不同，傍晚到访前先查公园页面。穿防滑鞋，同行者走坡吃力时，可以到一个观景台就折返。',
+        '从南观景台可拍海湾全景。沿标记步道走，也可尝试把松树树干放在画面前景。',
+        '可以。从 Camino de la Desviación 入口走到东观景台，再原路返回即可。时间充裕时再去南观景台。',
+      ],
+      'Parque Forestal de El Morlaco, Camino de la Desviación',
+    ),
+    checkedOn: '2026-11-30',
+    furtherReading: 'https://www.malaga.eu/la-ciudad/instalaciones-y-espacios/detalle-de-la-instalacion/?id=674',
+  },
+  {
+    ...place(
+      'museo-aeronautico-malaga', 'Museo Aeronáutico de Málaga', 'west',
+      'https://aeromuseo.org/como-llegar/', foundation('Aena · Aeropuerto de Málaga-Costa del Sol'),
+      [
+        'Málaga Aviation Museum, from the 1948 terminal to airfield technology',
+        'Aena’s museum preserves historic airport buildings, including the 1948 passenger terminal, and displays aircraft and equipment that show how civil aviation developed on the Costa del Sol.',
+        'Start with the old terminal to see what a passenger would have encountered. In the technology exhibits, compare a flight recorder with the lights and communications equipment used on the ground. Finish with the aircraft outside.',
+        'From La Malagueta, walk west through Paseo del Parque and Alameda Principal to Centro-Alameda. Take Cercanías C1 to Aeropuerto, then allow about 20 minutes on foot following the museum’s directions to Plaza Pierre Georges Latécoère beside General Aviation.',
+        'Individual admission is free and normally self-guided. Check the museum’s current hours and collect a map at reception. Access inside aircraft is offered on selected dates, which the museum announces separately.',
+        'Frame one of the aircraft from the public visitor area and use the historic buildings for context. Ask at reception before taking close-ups of people or using a tripod.',
+        'Allow about 90 minutes at the museum, plus the walk each way from the train station or bus stop. If you are catching a flight, budget the return to the passenger terminal separately.',
+      ],
+      [
+        'Museo Aeronáutico de Málaga, de la terminal de 1948 a la tecnología aeroportuaria',
+        'El museo de Aena conserva edificios históricos del aeropuerto, entre ellos la terminal de pasajeros de 1948. Sus aviones y equipos muestran cómo se desarrolló la aviación civil en la Costa del Sol.',
+        'Empieza en la antigua terminal para imaginar el recorrido de un pasajero. En el edificio de tecnología, compara una caja negra con las luces y los equipos de comunicación que se usan en tierra. Termina con los aviones de la zona exterior.',
+        'Desde La Malagueta, ve al oeste por el Paseo del Parque y la Alameda Principal hasta Centro-Alameda. Toma la línea C1 de Cercanías hasta Aeropuerto y calcula unos 20 minutos a pie según las indicaciones del museo. La entrada está en Plaza Pierre Georges Latécoère, junto a Aviación General.',
+        'La entrada individual es gratuita y la visita suele hacerse por libre. Consulta el horario vigente y recoge un plano en recepción. El museo anuncia por separado las fechas de acceso al interior de los aviones.',
+        'Encuadra un avión desde la zona de visitantes con los edificios históricos al fondo. Pregunta en recepción antes de fotografiar a alguien de cerca o de usar trípode.',
+        'Calcula unos 90 minutos en el museo, más los trayectos a pie desde la estación o la parada. Si vas a coger un vuelo, deja un margen aparte para volver a la terminal de pasajeros.',
+      ],
+      [
+        '马拉加航空博物馆：从 1948 年航站楼到机场技术',
+        'Aena 的博物馆保存了机场历史建筑，包括 1948 年的客运航站楼，并以飞机和设备展示太阳海岸民航的发展。',
+        '先从旧航站楼看当年的旅客动线。再到技术展区，对照飞机上的飞行记录器与地面使用的灯光、通信设备，最后去室外看飞机。',
+        '从马拉盖塔沿公园大道和阿拉梅达主大道向西，到 Centro-Alameda 站搭 C1 近郊列车至 Aeropuerto。按馆方指引再步行约 20 分钟，到通用航空楼旁的 Plaza Pierre Georges Latécoère 入口。',
+        '散客免费入馆，通常自行参观。先查当前开放时间，到接待处领地图。可以进入机舱的日期由馆方另行公布。',
+        '在访客区拍摄飞机，可把老建筑纳入画面交代背景。近拍人物或使用三脚架前，先问接待处。',
+        '馆内约留 90 分钟，另加往返车站或公交站的步行时间。若还要搭飞机，单独留出返回客运航站楼的时间。',
+      ],
+      'Museo Aeronáutico de Málaga, Plaza Pierre Georges Latécoère',
+    ),
+    checkedOn: '2026-11-30',
+    furtherReading: 'https://www.aena.es/es/malaga-costa-del-sol/conocenos/visitas-culturales.html',
+  },
+];

@@ -718,5 +718,25 @@
       "es": "Busca la entrada señalizada en calle Córdoba. El tiempo sugerido corresponde a una parada exterior. Si vas a una función, sigue el horario de tu entrada y del programa.",
       "zh": "从科尔多瓦街有标识的入口前到访。建议时长适用于在门外短停。若要看演出，以票面和节目单时间为准。"
     }
+  },
+  "parque-forestal-el-morlaco": {
+    "address": "Camino de la Desviación",
+    "minutes": "40–70",
+    "kind": "garden",
+    "walk": {
+      "en": "Start at the Camino de la Desviación gate and head to the east lookout. Continue to the south lookout if time and footing allow, then return to the gate.",
+      "es": "Empieza en el acceso del Camino de la Desviación y ve al mirador este. Si tienes tiempo y el sendero está en buenas condiciones, sigue hasta el mirador sur y vuelve a la entrada.",
+      "zh": "从 Camino de la Desviación 入口走到东观景台。有时间且路况允许时，再去南观景台，最后返回入口。"
+    }
+  },
+  "museo-aeronautico-malaga": {
+    "address": "Plaza Pierre Georges Latécoère",
+    "minutes": "75–100",
+    "kind": "museum",
+    "walk": {
+      "en": "Pick up a map at reception. Start in the old terminal, continue to the technology displays and finish with the aircraft in the outdoor area.",
+      "es": "Recoge un plano en recepción. Empieza en la antigua terminal, sigue por la exposición de tecnología y termina con los aviones de la zona exterior.",
+      "zh": "在接待处领地图，先看旧航站楼，再走技术展区，最后到室外看飞机。"
+    }
   }
 }
