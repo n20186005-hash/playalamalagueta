@@ -1078,5 +1078,15 @@
       "es": "Ve del aparcamiento de visitantes a la recepción. Empieza por la prensa de viga, mira las tinajas y busca el molino de aceite entre las salas abiertas ese día.",
       "zh": "从游客停车场步行至接待处。先看木梁压榨机，再看陶罐，最后在当天开放的展室里找橄榄油磨坊。"
     }
+  },
+  "yacimientos-arqueologicos-de-la-arana": {
+    "address": "Calle Escritor Aguirre García 7",
+    "minutes": "60–120",
+    "kind": "archaeology",
+    "walk": {
+      "en": "Meet at the interpretation centre. See the finds in the exhibition, then follow the guide to the shelters or caves included in your booking. Confirm the duration with the association.",
+      "es": "Reúnete con el guía en el centro de interpretación. Mira los hallazgos de la exposición y sigue al guía hasta los abrigos o cuevas incluidos en la reserva. Confirma la duración con la asociación.",
+      "zh": "在解说中心与导览员会合，先看展出的考古发现，再随导览员前往预约所含的岩棚或洞穴。参观时长以协会确认为准。"
+    }
   }
 }
