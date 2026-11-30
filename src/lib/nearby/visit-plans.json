@@ -1068,5 +1068,15 @@
       "es": "Preséntate en el número 2 a la hora indicada en tu confirmación. El tiempo sugerido es para una visita guiada. Si vas a un concierto, sigue la duración y las instrucciones de tu entrada.",
       "zh": "按预约确认上的时间到 2 号会合。建议时长适用于导览。若去听音乐会，按票面说明确认入场时间和演出时长。"
     }
+  },
+  "ecomuseo-lagar-de-torrijos": {
+    "address": "A-7000, acceso señalizado al Ecomuseo Lagar de Torrijos",
+    "minutes": "35–60",
+    "kind": "museum",
+    "walk": {
+      "en": "Walk from the visitor parking area to reception. Start with the beam press, see the jars and look for the olive oil mill in the rooms open that day.",
+      "es": "Ve del aparcamiento de visitantes a la recepción. Empieza por la prensa de viga, mira las tinajas y busca el molino de aceite entre las salas abiertas ese día.",
+      "zh": "从游客停车场步行至接待处。先看木梁压榨机，再看陶罐，最后在当天开放的展室里找橄榄油磨坊。"
+    }
   }
 }
