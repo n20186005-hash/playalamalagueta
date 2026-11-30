@@ -1028,5 +1028,15 @@
       "es": "Empieza en la avenida y localiza el acceso público. El tiempo sugerido es para ver el exterior. Si vas a un acto, sigue las indicaciones de llegada de tu entrada.",
       "zh": "从大道一侧找公众入口。建议时长适用于看外观。若参加活动，以票面或报名说明的到场指引为准。"
     }
+  },
+  "museo-cofradia-estudiantes": {
+    "address": "Calle Alcazabilla 3",
+    "minutes": "25–45",
+    "kind": "museum",
+    "walk": {
+      "en": "Enter at number 3. Start in the platform hall and continue to the display cases that are open that day.",
+      "es": "Entra por el número 3. Empieza en el salón de tronos y sigue hacia las vitrinas abiertas ese día.",
+      "zh": "从 3 号进馆，先看抬台大厅，再参观当天开放的展柜。"
+    }
   }
 }
