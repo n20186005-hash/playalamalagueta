@@ -1098,5 +1098,15 @@
       "es": "Empieza en la avenida de Cervantes para ver las dos torrecillas. En el número 2, sigue las indicaciones de la exposición. Reserva más tiempo si se ofrece una visita guiada.",
       "zh": "先在 Avenida de Cervantes 看两座塔楼。从 2 号进楼后，按指示前往当期展厅。如有导览，可多留些时间。"
     }
+  },
+  "contenedor-cultural-uma": {
+    "address": "Bulevar Louis Pasteur 23",
+    "minutes": "25–45",
+    "kind": "theatre",
+    "walk": {
+      "en": "Enter at number 23 beside the Faculty of Education. Follow the event notice to the auditorium or Espacio Cero. The suggested visit time is for an exhibition. Check the programme for performance length.",
+      "es": "Entra por el número 23, junto a la Facultad de Educación. Sigue las indicaciones de la actividad hasta el auditorio o Espacio Cero. El tiempo sugerido es para una exposición. Consulta el programa para saber cuánto dura un espectáculo.",
+      "zh": "从教育学院旁的 23 号入口进场，按活动指引前往演出厅或 Espacio Cero。建议时长适用于看展，演出时长请查节目单。"
+    }
   }
 }
