@@ -1228,5 +1228,15 @@
       "es": "Acércate por calle Esla. Da una vuelta por los puestos abiertos y regresa a la calle.",
       "zh": "从 Calle Esla 一侧到达，沿当天开放的摊位走一圈，再回到街上。"
     }
+  },
+  "mercado-de-churriana": {
+    "address": "Plaza Mayor 6, Churriana",
+    "minutes": "15–30",
+    "kind": "market",
+    "walk": {
+      "en": "Enter from the square at Plaza Mayor 6. Make a short circuit of the open stalls and exit back into the old village centre.",
+      "es": "Entra desde la plaza por el número 6. Da una vuelta breve por los puestos abiertos y vuelve al casco antiguo.",
+      "zh": "从广场 6 号进入，沿开放摊位走一小圈，再回到老城区街道。"
+    }
   }
 }
