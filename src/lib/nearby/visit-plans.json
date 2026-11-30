@@ -1018,5 +1018,15 @@
       "es": "Reúnete con el guía en calle Agua 22 y sigue el recorrido por los restos de las mezquitas y el mausoleo decorado.",
       "zh": "在 Calle Agua 22 号和导览员会合，再随导览参观清真寺遗迹和带纹饰的陵墓。"
     }
+  },
+  "palacio-de-ferias-y-congresos-de-malaga": {
+    "address": "Avenida de José Ortega y Gasset 201",
+    "minutes": "10–20",
+    "kind": "theatre",
+    "walk": {
+      "en": "Start from the avenue and find the public approach. The suggested time is for viewing the exterior. If attending an event, follow the arrival instructions on your ticket.",
+      "es": "Empieza en la avenida y localiza el acceso público. El tiempo sugerido es para ver el exterior. Si vas a un acto, sigue las indicaciones de llegada de tu entrada.",
+      "zh": "从大道一侧找公众入口。建议时长适用于看外观。若参加活动，以票面或报名说明的到场指引为准。"
+    }
   }
 }
