@@ -1148,5 +1148,15 @@
       "es": "Cruza el puente del inicio, sigue las señales de Río Viejo hasta el observatorio de la Casilla y vuelve por el mismo sendero. El tiempo incluye el paseo y una parada breve de observación.",
       "zh": "从起点过桥，沿 Río Viejo 路标走到 Casilla 观鸟屋，再原路返回。建议时长包含步道往返和短暂停留观鸟。"
     }
+  },
+  "museo-del-santo-sepulcro": {
+    "address": "Calle Alcazabilla 5",
+    "minutes": "25–45",
+    "kind": "museum",
+    "walk": {
+      "en": "Enter at number 5 and start in the ground-floor platform hall. Continue to the cases, then ask whether the upstairs gallery is open.",
+      "es": "Entra por el número 5 y empieza en el salón de tronos de la planta baja. Sigue por las vitrinas y pregunta si está abierta la pinacoteca de arriba.",
+      "zh": "从 5 号进馆，先看地面层的抬台大厅，再看展柜。随后可询问楼上画廊是否开放。"
+    }
   }
 }
