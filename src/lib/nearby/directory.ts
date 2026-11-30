@@ -1,3 +1,4 @@
+import { portadaAltaMarket } from './portada-alta';
 import { garciaGranaMarket } from './garcia-grana';
 import { alfonsoCanalesGardens } from './alfonso-canales';
 import { dosHermanasMarket } from './dos-hermanas';
@@ -25,7 +26,7 @@ import { secondRound } from './second-round';
 import { secondWave } from './second-wave';
 import type { Area } from './types';
 
-export const places = [...landmarks, ...streets, ...museums, ...coast, ...secondRound, ...secondWave, ...westMalaga, ...marketAndFlamenco, ...bailenAndSoho, ...morlacoAndAviation, ...mvaAndRosaleda, ...brenanAndBridge, ...sanTelmoAndCine, ...sanJuanAndLitoral, ...ciudadJardinAndForest, ...elPaloAndCampanillas, ...carranqueAndAlegria, ...albenizAndCanovas, ...ateneoAndLetras, ...santoDomingoAndNorte, dosHermanasMarket, alfonsoCanalesGardens, garciaGranaMarket];
+export const places = [...landmarks, ...streets, ...museums, ...coast, ...secondRound, ...secondWave, ...westMalaga, ...marketAndFlamenco, ...bailenAndSoho, ...morlacoAndAviation, ...mvaAndRosaleda, ...brenanAndBridge, ...sanTelmoAndCine, ...sanJuanAndLitoral, ...ciudadJardinAndForest, ...elPaloAndCampanillas, ...carranqueAndAlegria, ...albenizAndCanovas, ...ateneoAndLetras, ...santoDomingoAndNorte, dosHermanasMarket, alfonsoCanalesGardens, garciaGranaMarket, portadaAltaMarket];
 export const getPlace = (slug: string) => places.find((place) => place.slug === slug);
 
 export const checkedOn = '2026-11-24';

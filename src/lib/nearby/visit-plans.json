@@ -968,5 +968,15 @@
       "es": "Empieza en el número 15 y recorre los comercios que dan a la calle. Mira los mostradores abiertos y vuelve por la misma acera.",
       "zh": "从 15 号沿街走，看看营业的小店，再沿原来的人行道返回。"
     }
+  },
+  "mercado-de-portada-alta": {
+    "address": "Calle Archidona 21",
+    "minutes": "15–30",
+    "kind": "market",
+    "walk": {
+      "en": "Enter on Calle Archidona, make a circuit of the hall and return to the same entrance.",
+      "es": "Entra por calle Archidona, da una vuelta por la nave y vuelve por la misma entrada.",
+      "zh": "从 Calle Archidona 入场，在摊位大厅走一圈，再从原入口离开。"
+    }
   }
 }
