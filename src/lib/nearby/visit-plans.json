@@ -978,5 +978,15 @@
       "es": "Entra por calle Archidona, da una vuelta por la nave y vuelve por la misma entrada.",
       "zh": "从 Calle Archidona 入场，在摊位大厅走一圈，再从原入口离开。"
     }
+  },
+  "parque-forestal-la-virreina": {
+    "address": "Avenida de Jane Bowles, Palma-Palmilla",
+    "minutes": "35–65",
+    "kind": "outdoor",
+    "walk": {
+      "en": "Start at the public access on Avenida de Jane Bowles. Pick a signposted viewpoint and return by the same path.",
+      "es": "Empieza en el acceso público de la avenida de Jane Bowles. Elige un mirador señalizado y regresa por el mismo sendero.",
+      "zh": "从 Avenida de Jane Bowles 公共入口出发，沿标记步道到一处观景台，再原路返回。"
+    }
   }
 }
