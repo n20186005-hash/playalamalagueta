@@ -1,3 +1,4 @@
+import { mercadoLaPalma } from './mercado-la-palma';
 import { bibliotecaJorgeGuillen } from './biblioteca-jorge-guillen';
 import { iglesiaStellaMaris } from './iglesia-stella-maris';
 import { iglesiaDelCarmen } from './iglesia-del-carmen';
@@ -50,7 +51,7 @@ import { secondRound } from './second-round';
 import { secondWave } from './second-wave';
 import type { Area } from './types';
 
-export const places = [...landmarks, ...streets, ...museums, ...coast, ...secondRound, ...secondWave, ...westMalaga, ...marketAndFlamenco, ...bailenAndSoho, ...morlacoAndAviation, ...mvaAndRosaleda, ...brenanAndBridge, ...sanTelmoAndCine, ...sanJuanAndLitoral, ...ciudadJardinAndForest, ...elPaloAndCampanillas, ...carranqueAndAlegria, ...albenizAndCanovas, ...ateneoAndLetras, ...santoDomingoAndNorte, dosHermanasMarket, alfonsoCanalesGardens, garciaGranaMarket, portadaAltaMarket, laVirreinaForest, archivoMunicipal, sanPabloChurch, funeraryMosques, fycma, museoEstudiantes, laLlave, cajaBlanca, mariaCristina, lagarTorrijos, yacimientosLaArana, rectoradoUma, contenedorCultural, astillerosNereo, bibliotecaProvincial, museoCautivo, desembocaduraGuadalhorce, museoSepulcro, iglesiaSanPedro, iglesiaSanAgustin, casaDelConsulado, iglesiaDelCarmen, iglesiaStellaMaris, bibliotecaJorgeGuillen];
+export const places = [...landmarks, ...streets, ...museums, ...coast, ...secondRound, ...secondWave, ...westMalaga, ...marketAndFlamenco, ...bailenAndSoho, ...morlacoAndAviation, ...mvaAndRosaleda, ...brenanAndBridge, ...sanTelmoAndCine, ...sanJuanAndLitoral, ...ciudadJardinAndForest, ...elPaloAndCampanillas, ...carranqueAndAlegria, ...albenizAndCanovas, ...ateneoAndLetras, ...santoDomingoAndNorte, dosHermanasMarket, alfonsoCanalesGardens, garciaGranaMarket, portadaAltaMarket, laVirreinaForest, archivoMunicipal, sanPabloChurch, funeraryMosques, fycma, museoEstudiantes, laLlave, cajaBlanca, mariaCristina, lagarTorrijos, yacimientosLaArana, rectoradoUma, contenedorCultural, astillerosNereo, bibliotecaProvincial, museoCautivo, desembocaduraGuadalhorce, museoSepulcro, iglesiaSanPedro, iglesiaSanAgustin, casaDelConsulado, iglesiaDelCarmen, iglesiaStellaMaris, bibliotecaJorgeGuillen, mercadoLaPalma];
 export const getPlace = (slug: string) => places.find((place) => place.slug === slug);
 
 export const checkedOn = '2026-11-24';

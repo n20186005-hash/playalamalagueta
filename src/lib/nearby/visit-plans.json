@@ -1218,5 +1218,15 @@
       "es": "Usa la entrada de la biblioteca en calle Eslava. Pregunta por la sala arqueológica de la planta baja y sigue las indicaciones hacia la exposición permanente.",
       "zh": "从 Calle Eslava 的图书馆入口进馆，询问地面层考古展室的位置，再沿馆内指示参观常设展。"
     }
+  },
+  "mercado-de-la-palma": {
+    "address": "Calle Esla 5",
+    "minutes": "15–30",
+    "kind": "market",
+    "walk": {
+      "en": "Approach from Calle Esla. Make one circuit of the stalls that are open and return to the street.",
+      "es": "Acércate por calle Esla. Da una vuelta por los puestos abiertos y regresa a la calle.",
+      "zh": "从 Calle Esla 一侧到达，沿当天开放的摊位走一圈，再回到街上。"
+    }
   }
 }
