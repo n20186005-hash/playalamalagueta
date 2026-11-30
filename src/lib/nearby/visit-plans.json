@@ -658,5 +658,25 @@
       "es": "Empieza por una sala abierta y usa el texto de sala para elegir unas pocas obras que comparar. Si tienes tiempo, pregunta si hay proyección en el espacio audiovisual. A la salida puedes regresar por los jardines de Pedro Luis Alonso.",
       "zh": "先选一间开放展厅，读导言后挑几件作品对照看。有时间可问当天影像空间有没有放映，离馆后可经佩德罗·路易斯·阿隆索花园折回。"
     }
+  },
+  "mercado-de-huelin": {
+    "address": "Calle La Hoz 39",
+    "minutes": "20–35",
+    "kind": "market",
+    "walk": {
+      "en": "Enter on Calle La Hoz. Make a circuit of the fresh-food counters, then choose which stalls to return to. Leave by the same entrance if you are meeting someone or heading toward the park.",
+      "es": "Entra por calle La Hoz. Recorre los puestos de productos frescos antes de decidir dónde comprar. Sal por el mismo acceso si has quedado con alguien o vas hacia el parque.",
+      "zh": "从 La Hoz 街进场，先绕一圈比较生鲜摊位，再回心仪的摊位购买。与人会合或接着去公园，可从同一入口出场。"
+    }
+  },
+  "playa-guadalmar": {
+    "address": "Playa de Guadalmar, Guadalmar",
+    "minutes": "30–50",
+    "kind": "beach",
+    "walk": {
+      "en": "Start at the signed neighbourhood access and walk toward the river on dry sand. Stop well short of the mouth and turn back to the same access. Check the return bus before lengthening the walk.",
+      "es": "Empieza en el acceso señalizado del barrio y camina hacia el río por la arena seca. Da la vuelta antes de la desembocadura y vuelve por el mismo acceso. Consulta el autobús de vuelta antes de alargar el paseo.",
+      "zh": "从街区有标识的入口上沙滩，沿干沙往河口方向走，在离河口仍有一段距离时折返。计划延长步行前先查回程公交。"
+    }
   }
 }
