@@ -1,0 +1,76 @@
+import { foundation, place, type Place } from './types';
+
+export const mvaAndRosaleda: Place[] = [
+  {
+    ...place(
+      'centro-cultural-maria-victoria-atencia', 'Centro Cultural María Victoria Atencia (MVA)', 'north',
+      'https://www.malaga.es/culturama/1120/centro-cultural-provincial-mva', foundation('Diputación de Málaga'),
+      [
+        'María Victoria Atencia Cultural Centre, exhibitions on Calle Ollerías',
+        'Málaga’s provincial cultural centre occupies a former foundling home whose history goes back to 1573. The renovated complex hosts temporary exhibitions, events and the Antigua Imprenta Sur print workshop. It took the Málaga writer María Victoria Atencia’s name in 2014.',
+        'Look for the way the renovated building connects Calle Ollerías with Calle Parras. Pick an exhibition or an auditorium event from the programme, then ask at the entrance which spaces are open that day.',
+        'From La Malagueta, walk west along Paseo del Parque and enter the old town by the Roman Theatre. Continue towards Plaza de la Merced and Calle Álamos, then head north on Calle Ollerías to number 34.',
+        'Check the specific listing in the provincial cultural agenda. A daytime exhibition and an evening event may have different opening hours, room access and booking rules.',
+        'Take a picture of the sign and street frontage from the pavement. Ask before photographing individual works or taking pictures during a performance.',
+        'Check the exhibition and event calendars separately. A gallery visit may fit into a daytime walk, while an auditorium event can have its own admission procedure and start time.',
+      ],
+      [
+        'Centro Cultural María Victoria Atencia, exposiciones en calle Ollerías',
+        'El centro cultural de la Diputación ocupa la antigua Casa de Expósitos, cuyo origen se remonta a 1573. El edificio rehabilitado alberga exposiciones temporales, actos y la Antigua Imprenta Sur. En 2014 adoptó el nombre de la escritora malagueña María Victoria Atencia.',
+        'Fíjate en cómo el edificio rehabilitado enlaza las calles Ollerías y Parras. Elige una exposición o un acto del salón de actos y pregunta a la entrada qué espacios se pueden visitar ese día.',
+        'Desde La Malagueta, ve al oeste por el Paseo del Parque y entra en el casco antiguo junto al Teatro Romano. Sigue hacia la plaza de la Merced y calle Álamos, y sube por Ollerías hasta el número 34.',
+        'Consulta la ficha de la actividad en la agenda de la Diputación. La exposición diurna y un acto de tarde pueden tener horarios, accesos y sistemas de reserva distintos.',
+        'Fotografía el rótulo y la fachada desde la acera. Pregunta antes de fotografiar una obra concreta o de hacer fotos durante una función.',
+        'Consulta por separado las exposiciones y los actos. Una sala puede encajar en un paseo diurno, mientras que un acto en el auditorio puede tener su propio horario y procedimiento de entrada.',
+      ],
+      [
+        '玛丽亚·维多利亚·阿滕西亚文化中心：奥列里亚斯街展览',
+        '马拉加省政府的文化中心设在一座旧育婴院内，其历史可追溯到 1573 年。改造后的建筑用于临时展览和文化活动，并设有旧南方印刷工坊。2014 年，中心以马拉加作家玛丽亚·维多利亚·阿滕西亚命名。',
+        '留意改造后的建筑如何连接 Ollerías 街与 Parras 街。先从节目单选一场展览或礼堂活动，到入口再问当天开放哪些空间。',
+        '从马拉盖塔沿公园大道向西，经古罗马剧场进入老城。往梅尔塞德广场和 Álamos 街方向走，再沿 Ollerías 街向北到 34 号。',
+        '先查省政府文化日程中的活动页面。白天的展览和晚间活动可能有各自的时间、入场方式及预约规则。',
+        '可从人行道拍招牌和沿街立面。拍摄单件作品或在演出中拍照前，先问工作人员。',
+        '分别查看展览和活动日程。白天步行时可安排看展，礼堂活动则有自己的开场时间和入场手续。',
+      ],
+      'Centro Cultural María Victoria Atencia MVA, Calle Ollerías 34',
+    ),
+    checkedOn: '2026-11-30',
+    furtherReading: 'https://www.malaga.es/culturama/2157/agenda',
+  },
+  {
+    ...place(
+      'estadio-la-rosaleda', 'Estadio La Rosaleda', 'north',
+      'https://www.malagacf.com/es/museo', foundation('Málaga CF · Museo & Tour'),
+      [
+        'La Rosaleda Stadium, Málaga CF’s museum and stadium visit',
+        'La Rosaleda officially opened in 1941 on Paseo de Martiricos. The stadium later hosted three group matches at the 1982 World Cup. Málaga CF runs a guided museum and stadium visit on selected dates.',
+        'Start with the club objects in the museum, then compare the two stadium models to see how the ground changed. If the itinerary permits, look back across the stands from the pitch approach.',
+        'From La Malagueta, walk west via Paseo del Parque and Alameda Principal. At the Guadalmedina follow the river north to Paseo de Martiricos. Meet at Gate 0, Antonio Benítez, by the official shop and ticket offices.',
+        'Use the club’s calendar to choose a guided visit and arrive at Gate 0 at least ten minutes before the booked time. Tours close on Málaga CF home match days, and club activity can change the itinerary.',
+        'Photograph the gate signs or stadium exterior from the pavement. On the tour, ask the guide where photography is allowed and stay with the group.',
+        'The stadium tour has its own booking and meeting time. For a home match, check the match ticket and the gate printed on it.',
+      ],
+      [
+        'Estadio La Rosaleda, museo y visita al estadio del Málaga CF',
+        'La Rosaleda se inauguró oficialmente en 1941 en el Paseo de Martiricos. El estadio acogió tres partidos de la fase de grupos del Mundial de 1982. El Málaga CF ofrece una visita guiada al museo y al estadio en fechas seleccionadas.',
+        'Empieza por los objetos del club en el museo y compara las dos maquetas para ver cómo cambió el campo. Si el recorrido lo permite, observa las gradas desde la salida hacia el terreno de juego.',
+        'Desde La Malagueta, ve al oeste por el Paseo del Parque y la Alameda Principal. Al llegar al Guadalmedina, sigue el río hacia el norte hasta el Paseo de Martiricos. El punto de encuentro es la Puerta 0 Antonio Benítez, junto a la tienda y las taquillas.',
+        'Elige una visita guiada en el calendario del club y llega a la Puerta 0 al menos diez minutos antes. El tour cierra cuando el Málaga CF juega en casa y la actividad del equipo puede modificar el itinerario.',
+        'Fotografía las señales de la puerta o la fachada desde la acera. Durante el recorrido pregunta al guía dónde se permiten las fotos y permanece con el grupo.',
+        'El tour del estadio tiene su propia reserva y hora de encuentro. Para un partido en casa, consulta la entrada del encuentro y la puerta que figure en ella.',
+      ],
+      [
+        '玫瑰园球场：马拉加足球俱乐部博物馆与球场导览',
+        '玫瑰园球场于 1941 年在 Paseo de Martiricos 正式启用，后来承办了 1982 年世界杯三场小组赛。马拉加足球俱乐部在指定日期提供博物馆及球场导览。',
+        '先看博物馆里的俱乐部藏品，再对照两个球场模型，看看场地如何演变。若当天路线允许，可从通往球场的出口回望看台。',
+        '从马拉盖塔沿公园大道和阿拉梅达主大道向西，到瓜达尔梅迪纳河后沿河向北走到 Paseo de Martiricos。集合点在官方商店和售票处旁的 0 号门 Antonio Benítez。',
+        '通过俱乐部日历选择导览场次，至少提前十分钟到 0 号门。马拉加俱乐部主场比赛日暂停导览，球队活动也可能改变参观路线。',
+        '从人行道拍入口标志或球场外观。导览中先问哪些地方允许拍摄，并跟随队伍。',
+        '球场导览有自己的预约和集合时间。若要看主场比赛，请查看比赛门票及票面入口。',
+      ],
+      'Estadio La Rosaleda, Puerta 0 Antonio Benítez, Paseo de Martiricos',
+    ),
+    checkedOn: '2026-11-30',
+    furtherReading: 'https://www.malagacf.com/estadio-la-rosaleda',
+  },
+];

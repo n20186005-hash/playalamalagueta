@@ -738,5 +738,25 @@
       "es": "Recoge un plano en recepción. Empieza en la antigua terminal, sigue por la exposición de tecnología y termina con los aviones de la zona exterior.",
       "zh": "在接待处领地图，先看旧航站楼，再走技术展区，最后到室外看飞机。"
     }
+  },
+  "centro-cultural-maria-victoria-atencia": {
+    "address": "Calle Ollerías 34",
+    "minutes": "30–55",
+    "kind": "museum",
+    "walk": {
+      "en": "Go to the entrance on Calle Ollerías. Check which gallery your listing names, and allow a separate block of time if you are also attending an auditorium event.",
+      "es": "Ve a la entrada de calle Ollerías. Comprueba qué sala indica la ficha y reserva un tiempo aparte si también vas a un acto en el auditorio.",
+      "zh": "到 Ollerías 街的入口，按活动页面确认展厅。若还要参加礼堂活动，另留一段时间。"
+    }
+  },
+  "estadio-la-rosaleda": {
+    "address": "Puerta 0 Antonio Benítez, Paseo de Martiricos",
+    "minutes": "60–90",
+    "kind": "museum",
+    "walk": {
+      "en": "Meet the guide at Gate 0. Follow the day’s route through the museum and stadium, and check ahead with the club if stairs or a particular room affect your visit.",
+      "es": "Reúnete con el guía en la Puerta 0. Sigue el itinerario del día por el museo y el estadio, y consulta antes al club si los escalones o una sala concreta condicionan tu visita.",
+      "zh": "在 0 号门与导览员会合，按当天路线参观博物馆和球场。若楼梯或特定展区开放情况会影响游览，先向俱乐部确认。"
+    }
   }
 }
