@@ -1,0 +1,77 @@
+import { foundation, place, type Place } from './types';
+
+export const ateneoAndLetras: Place[] = [
+  {
+    ...place(
+      'ateneo-de-malaga', 'Ateneo de Málaga', 'center',
+      'https://ateneomalaga.org/contacto/', foundation('Ateneo de Málaga'),
+      [
+        'Ateneo de Málaga, exhibitions at the former San Telmo art school',
+        'The Ateneo is a cultural association founded in 1966. Its founding assembly met at the former San Telmo art school, which became its permanent home in 2000. The association runs exhibitions and events in the historic centre.',
+        'Start with the galleries listed as open on the day you visit. Check the address in the event listing, as the association also programmes activities at other venues.',
+        'From La Malagueta, follow Paseo del Parque west into the centre. Continue along Calle Larios to Plaza de la Constitución and turn into Calle Compañía. The Ateneo entrance is at number 2.',
+        'Compare the venue’s published visiting hours with the dates and admission details for the exhibition you want to see. Ask the Ateneo in advance if you need step-free access to a particular room.',
+        'Photograph the doorway from Calle Compañía. Ask gallery staff about photography before taking pictures of individual works.',
+        'You can make a short stop if a gallery is open. Check the exhibition dates, since the galleries can have a different schedule from a talk or a concert.',
+      ],
+      [
+        'Ateneo de Málaga, exposiciones en la antigua Escuela de San Telmo',
+        'El Ateneo es una asociación cultural fundada en 1966. Su asamblea constituyente se reunió en la antigua Escuela de San Telmo, que desde 2000 es su sede permanente. La asociación ofrece exposiciones y actividades en el centro histórico.',
+        'Empieza por las salas que figuren abiertas ese día. Confirma la dirección en la ficha, porque el Ateneo también programa actividades en otros recintos.',
+        'Desde La Malagueta, ve al oeste por el Paseo del Parque hasta el centro. Sigue por calle Larios hasta la plaza de la Constitución y gira por calle Compañía. La entrada del Ateneo está en el número 2.',
+        'Compara el horario de visita de la sede con las fechas y condiciones de la exposición elegida. Si necesitas acceso sin escalones a una sala concreta, pregunta al Ateneo antes de ir.',
+        'Fotografía el portal desde calle Compañía. Pregunta al personal antes de hacer fotos de obras concretas en la sala.',
+        'Puedes hacer una visita breve si alguna sala está abierta. Comprueba las fechas de exposición, porque sus horarios pueden diferir de los de una charla o un concierto.',
+      ],
+      [
+        '马拉加雅典娜文化协会：旧圣特尔莫艺术学校展厅',
+        '马拉加雅典娜文化协会成立于 1966 年。创立大会在旧圣特尔莫艺术学校举行，这栋建筑也于 2000 年成为协会的固定会址。协会在老城举办展览及文化活动。',
+        '先看当天开放哪些展厅。协会也在其他场地举办活动，出发前要核对活动页面上的地址。',
+        '从马拉盖塔沿公园大道向西进市中心，沿拉里奥斯街走到宪法广场，再转入 Calle Compañía。协会入口在 2 号。',
+        '把会址公布的开放时间与所选展览的日期和入场规则对照。若需要到某个展厅的无台阶通道，先向协会询问。',
+        '可从 Calle Compañía 拍入口。拍摄室内单件作品前，先问展厅工作人员。',
+        '展厅开放时可以短停。提前查一下展期，因为看展、听讲座和听音乐会可能有不同的时间安排。',
+      ],
+      'Ateneo de Málaga, Calle Compañía 2',
+    ),
+    checkedOn: '2026-11-30',
+    furtherReading: 'https://ateneomalaga.org/institucion/',
+  },
+  {
+    ...place(
+      'centro-andaluz-de-las-letras', 'Centro Andaluz de las Letras', 'center',
+      'https://www.juntadeandalucia.es/organismos/culturapatrimoniohistoricoydeporte/servicios/directorio-instituciones/detalle/2822.html',
+      foundation('Agencia Andaluza de Instituciones Culturales · Junta de Andalucía'),
+      [
+        'Centro Andaluz de las Letras, Málaga’s literary centre on Calle Álamos',
+        'The Andalusian Centre for Literature began in Málaga in 1998 under the poet Pablo García Baena. Its Málaga headquarters hosts public activities such as author conversations and temporary exhibitions, supporting reading and literary creation across Andalusia.',
+        'Use the agenda to choose between a daytime exhibition and an author event. For a temporary exhibition, look at how the labels connect the material on display with the writers or illustrators in the programme.',
+        'From La Malagueta, walk west along Paseo del Parque and into the old town near the Roman Theatre. Continue towards Plaza de la Merced, then follow Calle Álamos to the entrance at number 24.',
+        'Check the activity listing for its location, hours, language and admission arrangements. The centre runs events across Andalusia, so verify that the listing names the Málaga headquarters before travelling.',
+        'Photograph the street sign and entrance from the pavement. Ask before photographing exhibited material, an author or an audience inside.',
+        'When a public exhibition is on, you can visit during the hours in its listing. An author event has its own start time and may have separate booking arrangements.',
+      ],
+      [
+        'Centro Andaluz de las Letras, sede literaria de Málaga en calle Álamos',
+        'El Centro Andaluz de las Letras nació en Málaga en 1998 bajo la dirección del poeta Pablo García Baena. La sede malagueña acoge actividades públicas, como encuentros con autores y exposiciones temporales, dentro de su labor de promoción de la lectura y la creación literaria en Andalucía.',
+        'Usa la agenda para elegir entre una exposición diurna y un encuentro literario. En una muestra temporal, lee cómo las cartelas enlazan lo expuesto con los escritores o ilustradores del programa.',
+        'Desde La Malagueta, ve al oeste por el Paseo del Parque y entra en el casco antiguo cerca del Teatro Romano. Sigue hacia la plaza de la Merced y después por calle Álamos hasta el número 24.',
+        'Comprueba el lugar, el horario, el idioma y las condiciones de entrada en la ficha de la actividad. El centro organiza actos en toda Andalucía, así que confirma que la actividad se celebra en la sede de Málaga.',
+        'Fotografía el rótulo y la entrada desde la acera. Pregunta antes de fotografiar obras expuestas, ponentes o asistentes en el interior.',
+        'Cuando haya una exposición pública, puedes visitarla en el horario de su ficha. Un encuentro con un autor tiene su propia hora de inicio y puede requerir otra reserva.',
+      ],
+      [
+        '安达卢西亚文学中心：马拉加 Álamos 街的文学场馆',
+        '安达卢西亚文学中心于 1998 年在马拉加创立，由诗人巴勃罗·加西亚·巴埃纳担任首任负责人。马拉加会址举办作家对谈和临时展览等公共活动，是中心推动安达卢西亚阅读和文学创作的场地之一。',
+        '可在活动日程里选一场白天的展览或作家见面会。看临展时留意展签如何把展出材料与节目中的作家或插画家联系起来。',
+        '从马拉盖塔沿公园大道向西，经古罗马剧场附近进入老城。朝梅尔塞德广场走，再沿 Calle Álamos 找 24 号入口。',
+        '从活动页面确认地点、时间、语言和入场方式。中心也在安达卢西亚其他城市举办活动，出发前确认选中的是马拉加会址。',
+        '可从人行道拍招牌和入口。入内拍展品、作家或观众前，先征得同意。',
+        '有面向公众的展览时，可按该展览公布的时段参观。作家活动另有开场时间，也可能需要单独预约。',
+      ],
+      'Centro Andaluz de las Letras, Calle Álamos 24',
+    ),
+    checkedOn: '2026-11-30',
+    furtherReading: 'https://www.juntadeandalucia.es/aaiicc/caletras/actividades',
+  },
+];

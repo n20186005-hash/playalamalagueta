@@ -898,5 +898,25 @@
       "es": "Ve al acceso señalizado en plaza El Ejido 5. El tiempo sugerido es para ver el exterior. Si tienes entrada, planifica la visita según la función y la sala.",
       "zh": "从 Plaza El Ejido 5 号有标识的入口到访。建议时长适用于看外观，持票观演时按演出时间和演出厅安排。"
     }
+  },
+  "ateneo-de-malaga": {
+    "address": "Calle Compañía 2",
+    "minutes": "25–50",
+    "kind": "museum",
+    "walk": {
+      "en": "Enter the former San Telmo art school at number 2. Go to the gallery named in the exhibition listing and leave additional time for a scheduled event.",
+      "es": "Entra en la antigua Escuela de San Telmo por el número 2. Ve a la sala que indique la ficha y reserva tiempo aparte si vas a un acto.",
+      "zh": "从 2 号进入旧圣特尔莫艺术学校，前往展览页面所列的展厅。若要参加活动，另留时间。"
+    }
+  },
+  "centro-andaluz-de-las-letras": {
+    "address": "Calle Álamos 24",
+    "minutes": "20–45",
+    "kind": "museum",
+    "walk": {
+      "en": "Use the door on Calle Álamos 24. Confirm the room on the agenda and plan your stop around the exhibition or book event that brought you there.",
+      "es": "Usa la puerta de calle Álamos 24. Confirma la sala en la agenda y organiza tu parada según la exposición o el encuentro literario que hayas elegido.",
+      "zh": "从 Calle Álamos 24 号入内。按日程确认展厅或活动室，再根据选定的展览或文学活动安排停留。"
+    }
   }
 }
