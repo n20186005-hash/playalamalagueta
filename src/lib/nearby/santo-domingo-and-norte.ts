@@ -1,0 +1,77 @@
+import { city, foundation, place, type Place } from './types';
+
+export const santoDomingoAndNorte: Place[] = [
+  {
+    ...place(
+      'iglesia-santo-domingo-de-guzman', 'Iglesia de Santo Domingo de Guzmán', 'west',
+      'https://diocesismalaga.es/pagina-de-inicio/2014061174/iglesia-de-santo-domingo-de-guzman/',
+      foundation('Parroquia de Santo Domingo de Guzmán · Diócesis de Málaga'),
+      [
+        'Santo Domingo de Guzmán, a historic parish church in El Perchel',
+        'The church is the main surviving part of a former Dominican convent in El Perchel. The Diocese of Málaga describes its three naves and records the restoration designed by diocesan architect Enrique Atencia in 1953.',
+        'From the square, look for the main doorway and the round window above it. If the church is open to visitors, look along the central nave towards the chancel and notice the arches separating the three naves.',
+        'From La Malagueta, walk west through Paseo del Parque and Alameda Principal. Reach the Guadalmedina and cross to El Perchel. Approach the church from Plaza Fray Alonso de Santo Tomás, on the west side of the river. Guadalmedina metro is an alternative for the western part of the trip.',
+        'Check the diocese’s visitor information and contact the parish for current access. A service or restoration work may affect the visit. Wait outside if worship is in progress.',
+        'Use Plaza Fray Alonso de Santo Tomás to frame the façade and its upper window. Ask the parish before taking photographs indoors.',
+        'For the interior, check with the parish. If the building is closed, spend a few minutes in the square looking at the doorway and the surviving convent structure.',
+      ],
+      [
+        'Iglesia de Santo Domingo de Guzmán, parroquia histórica de El Perchel',
+        'La iglesia es el principal vestigio del antiguo convento dominico de El Perchel. La Diócesis de Málaga describe sus tres naves y documenta el proyecto de restauración de 1953 del arquitecto diocesano Enrique Atencia.',
+        'Desde la plaza, localiza la portada principal y el óculo que tiene encima. Si el templo admite visitas, mira hacia el presbiterio por la nave central y observa los arcos que separan las tres naves.',
+        'Desde La Malagueta, ve al oeste por el Paseo del Parque y la Alameda Principal. Llega al Guadalmedina y cruza hacia El Perchel. Acércate por la plaza Fray Alonso de Santo Tomás, en la margen oeste. Para el tramo occidental también puedes usar el metro de Guadalmedina.',
+        'Consulta la información de visitas de la diócesis y pregunta a la parroquia por el acceso vigente. Los oficios o las obras pueden afectar a la visita. Espera fuera si hay culto en curso.',
+        'Desde la plaza Fray Alonso de Santo Tomás, encuadra la fachada y su óculo. Pregunta a la parroquia antes de fotografiar el interior.',
+        'Para entrar, consulta a la parroquia. Si el templo está cerrado, puedes detenerte en la plaza para ver la portada y el volumen conservado del antiguo convento.',
+      ],
+      [
+        '圣多明各·德古斯曼教堂：埃尔佩切尔的历史堂区教堂',
+        '教堂是埃尔佩切尔旧道明会修院的主要遗存。马拉加教区记载了它的三廊布局，以及教区建筑师恩里克·阿滕西亚于 1953 年拟定的修复方案。',
+        '先从广场找正门和上方圆窗。教堂开放参观时，可沿中廊望向祭坛区，再看分隔三条廊道的拱券。',
+        '从马拉盖塔沿公园大道和阿拉梅达主大道向西，到瓜达尔梅迪纳河后过河进入埃尔佩切尔。从河西的 Plaza Fray Alonso de Santo Tomás 广场走向教堂。西段也可搭地铁到 Guadalmedina。',
+        '先查教区的访客资料，再向堂区确认当天是否开放。礼拜或修缮可能影响参观。礼拜进行时，请在外面等候。',
+        '可从 Plaza Fray Alonso de Santo Tomás 拍立面和圆窗。室内拍摄前先向堂区询问。',
+        '想入内参观时请先问堂区。若教堂关门，可以在广场短停，看看正门和旧修院留存的建筑。',
+      ],
+      'Iglesia de Santo Domingo de Guzmán, Plaza Fray Alonso de Santo Tomás, El Perchel',
+    ),
+    checkedOn: '2026-11-30',
+    furtherReading: 'https://diocesismalaga.es/parroquias/38/santo-domingo-de-guzman-malaga',
+  },
+  {
+    ...place(
+      'parque-del-norte', 'Parque del Norte', 'west',
+      'https://medioambiente.malaga.eu/parques-y-jardines/parques-y-jardines-de-malaga/parques-infantiles-y-biosaludables/detalle-del-parque/Parque-Infantil-Parque-del-Norte/', city,
+      [
+        'Parque del Norte, a long neighbourhood garden in Bailén-Miraflores',
+        'This municipal park stretches between Avenida Valle Inclán and Avenida Carlos de Haya. The city describes four areas within the grounds, including a landscaped section of lawn, trees and shrubs alongside separate facilities for play, exercise and dogs.',
+        'Follow the length of the landscaped area to see how the park is laid out. Choose the garden paths for a quiet stroll or head towards the play area if visiting with children.',
+        'From La Malagueta, walk west towards Paseo del Parque and check an EMT connection for the Bailén-Miraflores district. Use Avenida Valle Inclán on the park map to find the signed public access.',
+        'Go during daylight and read the gate notices. The park has fenced areas, so check municipal announcements after severe weather. For events, use the organiser’s listing for exact entry information.',
+        'Frame the long garden from a public path, using trees and lawns to show its shape. Keep people in the play and exercise areas out of the frame.',
+        'Yes. Enter from the Avenida Valle Inclán side, walk a short section of the garden and retrace your steps. Add time if you want to visit the play area or cross the length of the park.',
+      ],
+      [
+        'Parque del Norte, un jardín alargado de Bailén-Miraflores',
+        'Este parque municipal se extiende entre la avenida Valle Inclán y la avenida Carlos de Haya. El Ayuntamiento describe cuatro zonas, entre ellas un jardín de césped, árboles y arbustos, junto a espacios diferenciados de juego, ejercicio y esparcimiento canino.',
+        'Sigue la zona ajardinada para entender el trazado alargado. Elige los caminos del jardín para un paseo tranquilo o acércate a la zona de juegos si vas con niños.',
+        'Desde La Malagueta, ve al oeste hacia el Paseo del Parque y consulta una conexión de EMT para Bailén-Miraflores. Usa la avenida Valle Inclán en el mapa del parque para localizar el acceso público señalizado.',
+        'Ve con luz y lee los avisos en la entrada. Como el parque tiene zonas valladas, consulta los avisos municipales si ha hecho mal tiempo. Para un acto, revisa las condiciones de entrada del organizador.',
+        'Encuadra el jardín alargado desde un camino público y utiliza los árboles y el césped para mostrar su forma. Evita incluir a las personas que usan la zona de juegos o de ejercicio.',
+        'Sí. Entra por el lado de la avenida Valle Inclán, recorre un tramo de jardín y vuelve por el mismo camino. Reserva más tiempo si quieres llegar al área infantil o recorrer todo el parque.',
+      ],
+      [
+        '北部公园：拜伦—米拉弗洛雷斯的狭长街区花园',
+        '这座市政公园位于 Avenida Valle Inclán 与 Avenida Carlos de Haya 之间。市政府将园内划为四个区域，包括有草坪、乔木和灌木的花园，以及各自独立的游乐、健身和犬只活动区。',
+        '沿花园的长边走一段，就能看清公园的布局。想安静散步时可走花园园路，带孩子时也可以去游乐区。',
+        '从马拉盖塔向西走到公园大道，查询前往拜伦—米拉弗洛雷斯的 EMT 公交。用专属地图定位 Avenida Valle Inclán 一侧有标识的公共入口。',
+        '建议白天到访并看入口告示。园内有围栏区域，恶劣天气过后先查市政公告。若专程参加活动，按主办方公布的入场方式安排。',
+        '从公共园路把乔木与草坪拍进一张照片，表现花园的狭长布局。取景时避开游乐区与健身区的访客。',
+        '可以。从 Avenida Valle Inclán 一侧进入，沿花园走一段再原路返回。若要去游乐区或走完全园，可多留些时间。',
+      ],
+      'Parque del Norte, Avenida Valle Inclán, Bailén-Miraflores',
+    ),
+    checkedOn: '2026-11-30',
+    furtherReading: 'https://visita.malaga.eu/es/que-ver-y-hacer/turismo-en-familia/los-parques-y-jardines-mas-sorprendentes',
+  },
+];

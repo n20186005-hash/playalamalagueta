@@ -918,5 +918,25 @@
       "es": "Usa la puerta de calle Álamos 24. Confirma la sala en la agenda y organiza tu parada según la exposición o el encuentro literario que hayas elegido.",
       "zh": "从 Calle Álamos 24 号入内。按日程确认展厅或活动室，再根据选定的展览或文学活动安排停留。"
     }
+  },
+  "iglesia-santo-domingo-de-guzman": {
+    "address": "Plaza Fray Alonso de Santo Tomás, El Perchel",
+    "minutes": "15–35",
+    "kind": "church",
+    "walk": {
+      "en": "Start in Plaza Fray Alonso de Santo Tomás and look up at the round window over the main entrance. If visits are allowed, continue inside to see the arches from the central nave.",
+      "es": "Empieza en la plaza Fray Alonso de Santo Tomás y mira el óculo de la portada. Si se permiten visitas, entra para ver los arcos desde la nave central.",
+      "zh": "从 Plaza Fray Alonso de Santo Tomás 开始，抬头看正门上方的圆窗。允许参观时，再到中廊看两边的拱券。"
+    }
+  },
+  "parque-del-norte": {
+    "address": "Avenida Valle Inclán, Bailén-Miraflores",
+    "minutes": "25–45",
+    "kind": "garden",
+    "walk": {
+      "en": "Use the Avenida Valle Inclán side. Follow the landscaped path past the lawns, then return to the same gate or continue through the park if you have more time.",
+      "es": "Entra por el lado de la avenida Valle Inclán. Sigue el camino ajardinado junto al césped y vuelve por la misma puerta o continúa por el parque si tienes tiempo.",
+      "zh": "从 Avenida Valle Inclán 一侧入园，沿草坪旁的园路走，再从原入口返回。时间充足可继续走到公园另一端。"
+    }
   }
 }

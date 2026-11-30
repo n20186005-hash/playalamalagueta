@@ -3,6 +3,8 @@ import type { Localized } from './types';
 const q = (en: string, es: string, zh: string): Localized => ({ en, es, zh });
 
 export const questions: Record<string, Localized> = {
+  'iglesia-santo-domingo-de-guzman': q('Can I see both the façade and the interior?', '¿Se puede ver la fachada y también el interior?', '能同时参观教堂外观和内部吗？'),
+  'parque-del-norte': q('Can I take a short walk without crossing the whole park?', '¿Se puede pasear un rato sin cruzar todo el parque?', '可以只在园内走一小段吗？'),
   'ateneo-de-malaga': q('Can I visit just to see an exhibition?', '¿Puedo ir solo a ver una exposición?', '可以只去看展吗？'),
   'centro-andaluz-de-las-letras': q('Can I visit during the day without attending a talk?', '¿Puedo ir de día sin asistir a una charla?', '不参加讲座，白天也能到访吗？'),
   'cine-albeniz': q('What does VOSE mean in the listings?', '¿Qué significa VOSE en la cartelera?', '排片表里的 VOSE 是什么意思？'),
