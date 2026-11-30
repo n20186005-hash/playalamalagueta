@@ -3,6 +3,7 @@ import type { Localized } from './types';
 const q = (en: string, es: string, zh: string): Localized => ({ en, es, zh });
 
 export const questions: Record<string, Localized> = {
+  'archivo-municipal-malaga': q('Can I visit the galleries without consulting archive records?', '¿Puedo ver las exposiciones sin consultar fondos del Archivo?', '不查阅档案，也可以进展厅参观吗？'),
   'parque-forestal-la-virreina': q('Can I visit on a short out-and-back walk?', '¿Puedo hacer un paseo corto de ida y vuelta?', '可以只走一小段原路往返吗？'),
   'mercado-de-portada-alta': q('Can I make a short stop by metro?', '¿Puedo hacer una parada breve en metro?', '可以搭地铁来短暂停留吗？'),
   'mercado-de-garcia-grana': q('Can I visit the market directly from the street?', '¿Se puede visitar el mercado directamente desde la calle?', '可以直接从街上进市场吗？'),
