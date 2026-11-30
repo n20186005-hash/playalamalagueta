@@ -1058,5 +1058,15 @@
       "es": "Accede por el número 8 de la avenida. Pregunta en recepción por la sala de exposiciones de la planta baja o por el auditorio. El tiempo sugerido es para la exposición. Para un espectáculo, consulta el programa.",
       "zh": "从大道 8 号进场，可在接待处询问一楼展厅或演出厅的位置。建议时长适用于看展，演出时长请查节目单。"
     }
+  },
+  "sala-maria-cristina": {
+    "address": "Calle Marqués de Valdecañas 2",
+    "minutes": "45–60",
+    "kind": "theatre",
+    "walk": {
+      "en": "Meet at number 2 at the time on your confirmation. The suggested duration is for a guided visit. For a concert, follow the running time and entry instructions on your ticket.",
+      "es": "Preséntate en el número 2 a la hora indicada en tu confirmación. El tiempo sugerido es para una visita guiada. Si vas a un concierto, sigue la duración y las instrucciones de tu entrada.",
+      "zh": "按预约确认上的时间到 2 号会合。建议时长适用于导览。若去听音乐会，按票面说明确认入场时间和演出时长。"
+    }
   }
 }

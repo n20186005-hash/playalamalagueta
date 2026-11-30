@@ -3,6 +3,7 @@ import type { Localized } from './types';
 const q = (en: string, es: string, zh: string): Localized => ({ en, es, zh });
 
 export const questions: Record<string, Localized> = {
+  'sala-maria-cristina': q('Can I see the hall without attending a concert?', '¿Puedo conocer la sala sin asistir a un concierto?', '不听音乐会也能参观吗？'),
   'la-caja-blanca': q('When is La Caja Blanca open to visitors?', '¿Cuándo abre La Caja Blanca al público?', 'La Caja Blanca 何时对外开放？'),
   'centro-cultural-la-llave': q('Do I need to book before visiting?', '¿Tengo que reservar antes de ir?', '到访前要预约吗？'),
   'museo-cofradia-estudiantes': q('Can I visit outside Holy Week?', '¿Se puede visitar fuera de Semana Santa?', '圣周以外也能参观吗？'),
