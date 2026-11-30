@@ -1008,5 +1008,15 @@
       "es": "Empieza en calle Trinidad 35. Mira la portada y el chapitel desde la calle y entra si la parroquia está recibiendo visitas.",
       "zh": "从 Calle Trinidad 35 号开始，在街上看门廊和尖塔。堂区开放参观时再入内。"
     }
+  },
+  "mezquitas-funerarias-de-malaga": {
+    "address": "Calle Agua 22",
+    "minutes": "55–65",
+    "kind": "archaeology",
+    "walk": {
+      "en": "Meet the guide at Calle Agua 22 and follow the guided route past the mosque remains and the decorated mausoleum.",
+      "es": "Reúnete con el guía en calle Agua 22 y sigue el recorrido por los restos de las mezquitas y el mausoleo decorado.",
+      "zh": "在 Calle Agua 22 号和导览员会合，再随导览参观清真寺遗迹和带纹饰的陵墓。"
+    }
   }
 }
