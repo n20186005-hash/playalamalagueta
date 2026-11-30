@@ -678,5 +678,25 @@
       "es": "Empieza en el acceso señalizado del barrio y camina hacia el río por la arena seca. Da la vuelta antes de la desembocadura y vuelve por el mismo acceso. Consulta el autobús de vuelta antes de alargar el paseo.",
       "zh": "从街区有标识的入口上沙滩，沿干沙往河口方向走，在离河口仍有一段距离时折返。计划延长步行前先查回程公交。"
     }
+  },
+  "mercado-del-carmen": {
+    "address": "Calle La Serna 3",
+    "minutes": "20–35",
+    "kind": "market",
+    "walk": {
+      "en": "Start at the Calle La Serna entrance. See the fresh-fish counters before browsing the other stalls, then make your purchases just before leaving.",
+      "es": "Empieza en la entrada de calle La Serna. Mira las pescaderías antes de recorrer los demás puestos y haz tus compras justo antes de salir.",
+      "zh": "从 La Serna 街入口进场，先看鱼摊，再逛其他摊位，把购买留到离场前。"
+    }
+  },
+  "museo-flamenco-juan-breva": {
+    "address": "Calle Ramón Franquelo 4",
+    "minutes": "35–55",
+    "kind": "museum",
+    "walk": {
+      "en": "Ask which galleries are open. Start with the instruments, then look for the recording displays to compare how the sound was preserved. Return to the street entrance for the short walk to Plaza de la Merced.",
+      "es": "Pregunta qué salas están abiertas. Empieza por los instrumentos y sigue hacia las grabaciones para comparar cómo se conservaba el sonido. Vuelve a la salida de calle para continuar a la plaza de la Merced.",
+      "zh": "先问哪些展厅开放。从乐器看起，再去找录音展品，比较不同年代保留声音的方式。之后从街道入口离馆，步行接上梅尔塞德广场。"
+    }
   }
 }

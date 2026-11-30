@@ -1,0 +1,76 @@
+import { city, foundation, place, type Place } from './types';
+
+export const marketAndFlamenco: Place[] = [
+  {
+    ...place(
+      'mercado-del-carmen', 'Mercado del Carmen', 'west',
+      'https://mercadosmunicipalesyviapublica.malaga.eu/mercados-municipales/mercados-municipales/sgnoticia/Mercado-de-El-Carmen/', city,
+      [
+        'Mercado del Carmen, the food market of El Perchel',
+        'The municipal market on Calle La Serna serves El Perchel, a neighbourhood with close ties to Málaga’s fishing trade. Fresh fish remains one of the reasons to stop here.',
+        'Go first to the fish counters to see what is being sold that morning. Then make a second pass for bakery or produce. Ask the trader which goods need refrigeration if you are continuing to the beach.',
+        'From La Malagueta walk west along Paseo del Parque and Alameda Principal. Cross the Guadalmedina at Puente de Tetuán, then head into El Perchel to Calle La Serna 3. Guadalmedina metro is a useful alternative for the inland leg.',
+        'Go in the morning and check the municipal listing for current hours. The market and its individual food counters may keep different hours.',
+        'Photograph the market entrance from the public pavement. Inside, ask before taking a close-up of a person or stall and leave space for shoppers.',
+        'It fits naturally between the María Zambrano station area and the walk back into the centre. Allow a short morning stop to shop or ask about the prepared food available that day.',
+      ],
+      [
+        'Mercado del Carmen, mercado de abastos de El Perchel',
+        'El mercado municipal de calle La Serna sirve a El Perchel, un barrio vinculado al comercio pesquero malagueño. El pescado fresco sigue siendo uno de los motivos para acercarse.',
+        'Empieza por las pescaderías para ver qué se vende esa mañana. Después busca pan o fruta. Si vas a seguir hacia la playa, pregunta qué productos deben mantenerse fríos.',
+        'Desde La Malagueta, ve al oeste por el Paseo del Parque y la Alameda Principal. Cruza el Guadalmedina por el puente de Tetuán y entra en El Perchel hasta calle La Serna 3. El metro de Guadalmedina es otra opción para el tramo interior.',
+        'Ve por la mañana y consulta la ficha municipal para el horario vigente. Los puestos y los locales de comida pueden llevar otro ritmo que el mercado.',
+        'Fotografía la entrada desde la acera pública. Dentro, pide permiso antes de fotografiar de cerca a una persona o un puesto y deja paso a quienes compran.',
+        'Encaja entre el entorno de la estación María Zambrano y el paseo hacia el centro. Reserva un rato por la mañana para comprar o preguntar qué comida preparada hay ese día.',
+      ],
+      [
+        '卡门市政市场：埃尔佩切尔街区的菜市场',
+        'La Serna 街上的市政市场服务埃尔佩切尔街区。这里与马拉加的渔业贸易有渊源，鲜鱼至今仍是到访的一大看点。',
+        '先到鱼摊看看当日上午有什么鱼货，再转去找面包或果蔬。买完要继续去海滩时，可问摊主哪些食材需要冷藏。',
+        '从马拉盖塔沿公园大道、阿拉梅达主大道向西，经得土安桥跨过瓜达尔梅迪纳河，再进入埃尔佩切尔街区，找 La Serna 街 3 号。也可乘地铁到瓜达尔梅迪纳站再走。',
+        '建议上午到访，开放时间以市政府页面为准。个别摊位或餐饮柜台可能另有营业时间。',
+        '从公共人行道拍摄入口。在室内近距离拍摄人物或摊位前先征得同意，并给购物者让路。',
+        '从玛丽亚·赞布拉诺车站出来、打算步行进市中心时，可以把它安排为上午短停。逛摊或问问当日有哪些即食食品，再继续走。',
+      ],
+      'Mercado del Carmen, Calle La Serna 3',
+    ),
+    checkedOn: '2026-11-30',
+    furtherReading: 'https://mercadomalaga.es/mercados/mercado-del-carmen/',
+  },
+  {
+    ...place(
+      'museo-flamenco-juan-breva', 'Museo de Arte Flamenco Peña Juan Breva', 'center',
+      'https://xn--peajuanbreva-bhb.eu/museo-arte-flamenco/', foundation('Peña Juan Breva'),
+      [
+        'Peña Juan Breva’s Flamenco Art Museum',
+        'The flamenco association displays its collection at its own premises on Calle Ramón Franquelo. Guitars, historic recordings and playback equipment help trace how flamenco was performed and recorded.',
+        'Compare one guitar label with one recording or playback device. The collection includes a guitar associated with Juan Breva and examples of early recording formats such as wax cylinders.',
+        'From La Malagueta, take Paseo del Parque west. Enter the old town by the Roman Theatre, continue toward Plaza de la Merced, then find the signed door at Calle Ramón Franquelo 4.',
+        'Use the association’s museum page for current visiting hours and contact details. If you want live music, check the association’s separate cultural programme before choosing a date.',
+        'Photograph the street sign or entrance from the pavement. Ask the staff before photographing guitars or archival objects in the galleries.',
+        'Book or plan a museum visit around the collection. A performance is a separate event: check its listing, venue and admission with Peña Juan Breva.',
+      ],
+      [
+        'Museo de Arte Flamenco de la Peña Juan Breva',
+        'La peña flamenca expone sus fondos en su sede de calle Ramón Franquelo. Guitarras, grabaciones antiguas y reproductores permiten seguir la historia del flamenco interpretado y grabado.',
+        'Compara la cartela de una guitarra con una grabación o un aparato reproductor. Entre las piezas hay una guitarra vinculada a Juan Breva y soportes históricos como los cilindros de cera.',
+        'Desde La Malagueta, ve al oeste por el Paseo del Parque. Entra en el casco antiguo junto al Teatro Romano, sigue hacia la plaza de la Merced y busca el acceso señalizado de Ramón Franquelo 4.',
+        'Consulta la página del museo para horarios vigentes y contacto. Si buscas música en directo, revisa la programación cultural separada de la peña antes de escoger fecha.',
+        'Fotografía el rótulo o la entrada desde la acera. Pregunta al personal antes de fotografiar guitarras o piezas de archivo en las salas.',
+        'Organiza la visita al museo para ver la colección. Una actuación es otra actividad: consulta la ficha, el recinto y las condiciones de acceso con la Peña Juan Breva.',
+      ],
+      [
+        '胡安·布雷瓦协会弗拉门戈艺术博物馆',
+        '弗拉门戈协会在 Ramón Franquelo 街的会址展出馆藏。吉他、历史录音和播放设备让人了解弗拉门戈的演奏与录音是如何发展的。',
+        '挑一把吉他读展签，再看一份录音或一台播放设备。馆藏有与胡安·布雷瓦有关的吉他，也有蜡筒等早期录音载体。',
+        '从马拉盖塔沿公园大道向西，经古罗马剧场进入老城，往梅尔塞德广场方向走，再找 Ramón Franquelo 街 4 号有标识的入口。',
+        '先查协会官网的博物馆开放时间与联系方式。想听现场演出时，另查协会活动日程再选日期。',
+        '可从人行道拍摄馆名或入口。在展厅拍吉他或档案件前，先向工作人员询问。',
+        '博物馆参观主要看馆藏。现场演出是单独安排的活动，需另向协会核对场次、地点和入场方式。',
+      ],
+      'Museo de Arte Flamenco Peña Juan Breva, Calle Ramón Franquelo 4',
+    ),
+    checkedOn: '2026-11-30',
+    furtherReading: 'https://www.malaga.eu/la-ciudad/instalaciones-y-espacios/detalle-de-la-instalacion/?id=2546',
+  },
+];
