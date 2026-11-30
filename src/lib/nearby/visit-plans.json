@@ -1158,5 +1158,15 @@
       "es": "Entra por el número 5 y empieza en el salón de tronos de la planta baja. Sigue por las vitrinas y pregunta si está abierta la pinacoteca de arriba.",
       "zh": "从 5 号进馆，先看地面层的抬台大厅，再看展柜。随后可询问楼上画廊是否开放。"
     }
+  },
+  "iglesia-san-pedro-apostol-malaga": {
+    "address": "Avenida de la Aurora 8",
+    "minutes": "15–25",
+    "kind": "church",
+    "walk": {
+      "en": "Start at the entrance on Avenida de la Aurora. If the church is open for visits, take a quiet look along the nave and at the timber roof.",
+      "es": "Empieza en la entrada de la avenida de la Aurora. Si el templo está abierto a las visitas, recorre la nave en silencio y fíjate en la cubierta de madera.",
+      "zh": "从 Avenida de la Aurora 的入口开始。若当时对访客开放，可安静地看中殿和木屋顶。"
+    }
   }
 }

@@ -3,6 +3,7 @@ import type { Localized } from './types';
 const q = (en: string, es: string, zh: string): Localized => ({ en, es, zh });
 
 export const questions: Record<string, Localized> = {
+  'iglesia-san-pedro-apostol-malaga': q('Can I visit outside worship times?', '¿Puedo visitar la iglesia fuera del horario de culto?', '可以在礼拜之外的时段参观吗？'),
   'museo-del-santo-sepulcro': q('What should I see first on a short visit?', '¿Qué veo primero si dispongo de poco tiempo?', '如果时间不多，应该先看什么？'),
   'paraje-natural-desembocadura-del-guadalhorce': q('Can I reach a bird hide on a short walk?', '¿Puedo llegar a un observatorio con un paseo corto?', '走一小段就能到观鸟屋吗？'),
   'museo-del-cautivo-y-la-trinidad': q('Where do visitors enter the museum?', '¿Por dónde se entra al museo?', '博物馆从哪里进？'),
