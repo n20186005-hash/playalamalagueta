@@ -948,5 +948,15 @@
       "es": "Entra por calle Ingeniero Díaz Pettersen, recorre los pasillos y vuelve a la misma calle para continuar.",
       "zh": "从 Calle Ingeniero Díaz Pettersen 进场，逐条通道逛，再回到原来的街道继续行程。"
     }
+  },
+  "jardines-alfonso-canales": {
+    "address": "Plaza de Alfonso Canales, acceso desde Calle Vendeja",
+    "minutes": "10–20",
+    "kind": "garden",
+    "walk": {
+      "en": "Enter from Calle Vendeja and walk around the bottle tree. See the fountain and the poet’s bust before continuing towards the port.",
+      "es": "Entra desde calle Vendeja y rodea el árbol botella. Mira la fuente y el busto del poeta antes de seguir hacia el puerto.",
+      "zh": "从 Calle Vendeja 一侧进入，绕瓶树走一段，看过喷泉和诗人半身像后再往港边走。"
+    }
   }
 }
