@@ -958,5 +958,15 @@
       "es": "Entra desde calle Vendeja y rodea el árbol botella. Mira la fuente y el busto del poeta antes de seguir hacia el puerto.",
       "zh": "从 Calle Vendeja 一侧进入，绕瓶树走一段，看过喷泉和诗人半身像后再往港边走。"
     }
+  },
+  "mercado-de-garcia-grana": {
+    "address": "Calle Virgen de la Fuensanta 15",
+    "minutes": "15–30",
+    "kind": "market",
+    "walk": {
+      "en": "Start at number 15 and follow the street-facing shops. Browse the open counters and return along the same pavement.",
+      "es": "Empieza en el número 15 y recorre los comercios que dan a la calle. Mira los mostradores abiertos y vuelve por la misma acera.",
+      "zh": "从 15 号沿街走，看看营业的小店，再沿原来的人行道返回。"
+    }
   }
 }
