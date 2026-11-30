@@ -1,3 +1,4 @@
+import { laLlave } from './la-llave';
 import { museoEstudiantes } from './museo-estudiantes';
 import { fycma } from './fycma';
 import { funeraryMosques } from './mezquitas-funerarias';
@@ -32,7 +33,7 @@ import { secondRound } from './second-round';
 import { secondWave } from './second-wave';
 import type { Area } from './types';
 
-export const places = [...landmarks, ...streets, ...museums, ...coast, ...secondRound, ...secondWave, ...westMalaga, ...marketAndFlamenco, ...bailenAndSoho, ...morlacoAndAviation, ...mvaAndRosaleda, ...brenanAndBridge, ...sanTelmoAndCine, ...sanJuanAndLitoral, ...ciudadJardinAndForest, ...elPaloAndCampanillas, ...carranqueAndAlegria, ...albenizAndCanovas, ...ateneoAndLetras, ...santoDomingoAndNorte, dosHermanasMarket, alfonsoCanalesGardens, garciaGranaMarket, portadaAltaMarket, laVirreinaForest, archivoMunicipal, sanPabloChurch, funeraryMosques, fycma, museoEstudiantes];
+export const places = [...landmarks, ...streets, ...museums, ...coast, ...secondRound, ...secondWave, ...westMalaga, ...marketAndFlamenco, ...bailenAndSoho, ...morlacoAndAviation, ...mvaAndRosaleda, ...brenanAndBridge, ...sanTelmoAndCine, ...sanJuanAndLitoral, ...ciudadJardinAndForest, ...elPaloAndCampanillas, ...carranqueAndAlegria, ...albenizAndCanovas, ...ateneoAndLetras, ...santoDomingoAndNorte, dosHermanasMarket, alfonsoCanalesGardens, garciaGranaMarket, portadaAltaMarket, laVirreinaForest, archivoMunicipal, sanPabloChurch, funeraryMosques, fycma, museoEstudiantes, laLlave];
 export const getPlace = (slug: string) => places.find((place) => place.slug === slug);
 
 export const checkedOn = '2026-11-24';

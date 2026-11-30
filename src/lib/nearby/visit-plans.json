@@ -1038,5 +1038,15 @@
       "es": "Entra por el número 3. Empieza en el salón de tronos y sigue hacia las vitrinas abiertas ese día.",
       "zh": "从 3 号进馆，先看抬台大厅，再参观当天开放的展柜。"
     }
+  },
+  "centro-cultural-la-llave": {
+    "address": "Calle Almería 77",
+    "minutes": "30–60",
+    "kind": "theatre",
+    "walk": {
+      "en": "Use the street entrance at number 77. The suggested time is for an exhibition. For performances, use the running time in the programme.",
+      "es": "Accede desde la calle por el número 77. El tiempo sugerido es para una exposición. Para las actuaciones, utiliza la duración indicada en el programa.",
+      "zh": "从街上的 77 号入口进场。建议时长适用于参观展览。演出时长请查活动节目单。"
+    }
   }
 }
