@@ -938,5 +938,15 @@
       "es": "Entra por el lado de la avenida Valle Inclán. Sigue el camino ajardinado junto al césped y vuelve por la misma puerta o continúa por el parque si tienes tiempo.",
       "zh": "从 Avenida Valle Inclán 一侧入园，沿草坪旁的园路走，再从原入口返回。时间充足可继续走到公园另一端。"
     }
+  },
+  "mercado-de-dos-hermanas": {
+    "address": "Calle Ingeniero Díaz Pettersen 10",
+    "minutes": "20–35",
+    "kind": "market",
+    "walk": {
+      "en": "Enter from Calle Ingeniero Díaz Pettersen, browse one aisle at a time and return to the same street for your onward trip.",
+      "es": "Entra por calle Ingeniero Díaz Pettersen, recorre los pasillos y vuelve a la misma calle para continuar.",
+      "zh": "从 Calle Ingeniero Díaz Pettersen 进场，逐条通道逛，再回到原来的街道继续行程。"
+    }
   }
 }
