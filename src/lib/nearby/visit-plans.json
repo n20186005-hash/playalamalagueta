@@ -1118,5 +1118,15 @@
       "es": "Reúnete en el número 8 y pregunta por el recorrido de visitantes. Empieza por la exposición y sigue al guía a las zonas del taller incluidas en tu reserva.",
       "zh": "在 8 号集合，先确认哪些区域可供访客通行。参观展陈后，再随导览员前往预约所含的工坊区域。"
     }
+  },
+  "biblioteca-provincial-de-malaga": {
+    "address": "Avenida de Europa 49",
+    "minutes": "25–45",
+    "kind": "museum",
+    "walk": {
+      "en": "Enter at number 49. Ask at the information desk for the room hosting the current exhibition. Allow more time if you plan to consult local material.",
+      "es": "Entra por el número 49. Pregunta en información en qué sala se celebra la exposición actual. Deja más tiempo si quieres consultar el fondo local.",
+      "zh": "从 49 号进馆，在咨询台询问当期展览所在的展厅。若打算查阅地方文献，可多预留些时间。"
+    }
   }
 }
