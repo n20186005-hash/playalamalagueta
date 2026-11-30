@@ -1088,5 +1088,15 @@
       "es": "Reúnete con el guía en el centro de interpretación. Mira los hallazgos de la exposición y sigue al guía hasta los abrigos o cuevas incluidos en la reserva. Confirma la duración con la asociación.",
       "zh": "在解说中心与导览员会合，先看展出的考古发现，再随导览员前往预约所含的岩棚或洞穴。参观时长以协会确认为准。"
     }
+  },
+  "rectorado-uma-antiguo-correos": {
+    "address": "Avenida de Cervantes 2",
+    "minutes": "25–45",
+    "kind": "museum",
+    "walk": {
+      "en": "Start on Avenida de Cervantes for a view of the two turrets. At number 2, follow the signs to the current exhibition. Allow more time for a guided visit if one is offered.",
+      "es": "Empieza en la avenida de Cervantes para ver las dos torrecillas. En el número 2, sigue las indicaciones de la exposición. Reserva más tiempo si se ofrece una visita guiada.",
+      "zh": "先在 Avenida de Cervantes 看两座塔楼。从 2 号进楼后，按指示前往当期展厅。如有导览，可多留些时间。"
+    }
   }
 }
