@@ -1178,5 +1178,15 @@
       "es": "Empieza frente a la portada barroca de calle San Agustín. Cuando esté abierto a las visitas, recorre la nave hacia el retablo mayor y mira las capillas laterales abiertas.",
       "zh": "从 Calle San Agustín 的巴洛克门廊开始。若教堂开放，可沿中殿朝主祭坛屏走，再看当天开放的两侧小堂。"
     }
+  },
+  "casa-del-consulado-malaga": {
+    "address": "Plaza de la Constitución 7",
+    "minutes": "20–40",
+    "kind": "museum",
+    "walk": {
+      "en": "Start in the square to see the marble portal. Enter at number 7 during published hours and follow the signs for the current exhibition.",
+      "es": "Empieza en la plaza para ver la portada de mármol. Entra por el número 7 en el horario publicado y sigue las señales de la exposición actual.",
+      "zh": "先在广场看大理石门廊。按公布时段从 7 号进楼，再沿指示前往当期展览。"
+    }
   }
 }
