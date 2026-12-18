@@ -5,106 +5,112 @@ export const beachTopics: Record<string, TopicEntry> = {
     category: 'beach',
     related: ['parking', 'airport-to-malagueta', 'train-station-to-malagueta', 'promenade-walk'],
     en: {
-      title: 'How to Get to Malagueta Beach, Málaga',
-      description:
-        'Ways to reach Playa de la Malagueta from Málaga city centre, by bus, on foot, by bike and by car, with the closest stops and walking times.',
-      intro:
-        'Playa de la Malagueta sits on the Paseo Marítimo Pablo Ruiz Picasso, just east of Málaga’s historic centre. It is one of the easiest urban beaches in the city to reach, whether you walk, take the bus, cycle or drive.',
-      sections: [
+      "title": "Getting to Malagueta Beach from Málaga old town or Muelle Uno",
+      "description": "Choose the park route for a direct walk or the harbour route for a stroll past the lighthouse. Find the promenade, bus stops and an easy meeting point.",
+      "intro": "La Malagueta is also the name of the neighbourhood. For the sand, search for Playa de la Malagueta. Plaza de Toros takes you to the bullring, several streets inland.",
+      "sections": [
         {
-          id: 'on-foot',
-          title: 'On foot from the centre',
-          content:
-            'From the Alcazaba or the port area, the beach is about a 15–20 minute walk along the seafront. Follow the Paseo del Parque and continue onto the Paseo Marítimo Pablo Ruiz Picasso. The flat, shaded promenade makes the walk pleasant even in summer.',
+          "id": "on-foot",
+          "title": "From the old town via the park",
+          "content": "From Paseo del Parque, head for the Three Graces fountain at Plaza del General Torrijos. Cross at the lights and follow Avenida de Cánovas del Castillo towards the sea."
         },
         {
-          id: 'by-bus',
-          title: 'By urban bus',
-          content:
-            'EMT Málaga lines 11 and 34 stop closest to the beach (parada “Malagueta”). Line 11 runs from the city centre and the bus station, while line 34 connects the centre with the eastern seafront. A single ticket is cheap and buses run frequently during the day.',
+          "id": "walking",
+          "title": "Along the harbour via La Farola",
+          "content": "From Muelle Uno, follow the quay towards La Farola. At the lighthouse end turn onto Paseo Marítimo Ciudad de Melilla, with the open sea on your right."
         },
         {
-          id: 'by-bike',
-          title: 'By bike or on foot along the promenade',
-          content:
-            'The seafront has a segregated cycle lane that links the centre, the port and La Malagueta. Málaga’s public bike scheme and shared scooters are practical for the short hop from the old town.',
+          "id": "by-bus",
+          "title": "Bus or taxi",
+          "content": "Check the destination and return stop in the EMT Málaga journey planner. Compare the final walk to your chosen beach entrance before boarding."
         },
         {
-          id: 'by-car',
-          title: 'By car',
-          content:
-            'Driving takes only a few minutes from the centre, but parking on the promenade fills up fast in summer. See our parking guide for the nearest paid lots and tips on when to arrive.',
-        },
+          "id": "by-car",
+          "title": "What should I tell the taxi driver?",
+          "content": "For a taxi, give the promenade name and a nearby landmark. If you need the accessible point, ask for Residencia Militar Reyes Católicos on the seafront."
+        }
       ],
-      faq: [
+      "faq": [
         {
-          question: 'How long is the walk from Málaga centre to Malagueta Beach?',
-          answer:
-            'Roughly 15–20 minutes on foot along the flat seafront promenade from the Alcazaba or port area.',
+          "question": "Is the bullring on the beach?",
+          "answer": "No. From the bullring, head towards Avenida de Cánovas del Castillo and follow it to the seafront before looking for the wooden walkways."
         },
         {
-          question: 'Which bus goes to Malagueta Beach?',
-          answer:
-            'EMT lines 11 and 34 stop at “Malagueta”, a short walk from the sand. Both connect the city centre with the beach.',
+          "question": "Which walk should I choose with limited time?",
+          "answer": "From the eastern end of the park, go straight towards the sea via Cánovas del Castillo. The lighthouse adds a detour if you are already by the fountain."
         },
         {
-          question: 'Can I reach the beach without a car?',
-          answer:
-            'Yes. The beach is walkable from the centre, served by urban buses, and linked by a seafront cycle lane and shared bikes.',
+          "question": "I can see yachts and shops. Am I there yet?",
+          "answer": "You are on the harbour side at Muelle Uno. Keep the water on your right as you walk towards the lighthouse, then look for the open coast beyond the harbour."
         },
+        {
+          "question": "How do I pick the right bus stop?",
+          "answer": "Check the destination and return stop in the EMT Málaga journey planner. Compare the final walk to your chosen beach entrance before boarding."
+        },
+        {
+          "question": "What should I tell the taxi driver?",
+          "answer": "For a taxi, give the promenade name and a nearby landmark. If you need the accessible point, ask for Residencia Militar Reyes Católicos on the seafront."
+        },
+        {
+          "question": "Where should a group meet after arriving separately?",
+          "answer": "Share a pin on the paved side of a walkway before going down to the water. That way anyone arriving with luggage or a pushchair can wait on firm ground."
+        }
       ],
-      updated: 'October 2026',
+      "updated": "December 2026"
     },
     es: {
-      title: 'Cómo llegar a la Playa de la Malagueta, Málaga',
-      description:
-        'Formas de llegar a la Playa de la Malagueta desde el centro de Málaga en autobús, a pie, en bici y en coche, con las paradas más cercanas y tiempos a pie.',
-      intro:
-        'La Playa de la Malagueta se encuentra en el Paseo Marítimo Pablo Ruiz Picasso, justo al este del centro histórico de Málaga. Es una de las playas urbanas más fáciles de alcanzar, ya sea a pie, en autobús, en bicicleta o en coche.',
-      sections: [
+      "title": "Cómo llegar a la playa de la Malagueta desde el centro o Muelle Uno",
+      "description": "Elige entre el paseo del Parque y el recorrido por el puerto. Localiza la salida a la playa, las paradas de autobús y un punto de encuentro.",
+      "intro": "La Malagueta da nombre al barrio y a la playa. Para ir a la arena, busca Playa de la Malagueta. La plaza de toros queda unas calles hacia el interior.",
+      "sections": [
         {
-          id: 'on-foot',
-          title: 'A pie desde el centro',
-          content:
-            'Desde la Alcazaba o la zona del puerto, la playa está a unos 15–20 minutos a pie por el frente marítimo. Sigue el Paseo del Parque y continúa por el Paseo Marítimo Pablo Ruiz Picasso. El paseo llano y con sombra hace el trayecto agradable incluso en verano.',
+          "id": "on-foot",
+          "title": "Desde el centro por el parque",
+          "content": "Desde el paseo del Parque, busca la fuente de las Tres Gracias en la plaza del General Torrijos. Cruza por los semáforos y sigue la avenida de Cánovas del Castillo hacia el mar."
         },
         {
-          id: 'by-bus',
-          title: 'En autobús urbano',
-          content:
-            'Las líneas 11 y 34 de EMT Málaga son las que paran más cerca de la playa (parada “Malagueta”). La línea 11 sale del centro y de la estación de autobuses, y la 34 conecta el centro con el frente oriental. El billete sencillo es económico y los autobuses circulan con frecuencia durante el día.',
+          "id": "walking",
+          "title": "Por el puerto y la Farola",
+          "content": "Desde Muelle Uno, sigue el muelle hacia la Farola. Al llegar al extremo del faro, gira hacia el paseo marítimo Ciudad de Melilla y deja el mar abierto a tu derecha."
         },
         {
-          id: 'by-bike',
-          title: 'En bicicleta o a pie por el paseo',
-          content:
-            'El frente marítimo tiene un carril bici segregado que une el centro, el puerto y La Malagueta. El sistema público de bicicletas de Málaga y los patinetes compartidos son prácticos para el corto trayecto desde el casco antiguo.',
+          "id": "by-bus",
+          "title": "En autobús o taxi",
+          "content": "Consulta en el planificador de EMT Málaga la parada de destino y la de vuelta. Antes de subir, comprueba cuánto queda a pie hasta tu acceso a la playa."
         },
         {
-          id: 'by-car',
-          title: 'En coche',
-          content:
-            'En coche se tarda solo unos minutos desde el centro, pero el aparcamiento del paseo se llena pronto en verano. Consulta nuestra guía de aparcamiento para los parkings de pago más cercanos y cuándo llegar.',
-        },
+          "id": "by-car",
+          "title": "¿Qué referencia doy al taxista?",
+          "content": "En taxi, indica el nombre del paseo y una referencia cercana. Para el punto accesible, pide la Residencia Militar Reyes Católicos, junto a la playa."
+        }
       ],
-      faq: [
+      "faq": [
         {
-          question: '¿Cuánto se tarda a pie del centro a la Playa de la Malagueta?',
-          answer:
-            'Unos 15–20 minutos a pie por el paseo llano y marítimo desde la Alcazaba o la zona del puerto.',
+          "question": "¿Está la plaza de toros a pie de playa?",
+          "answer": "No. Desde la plaza de toros, ve hacia la avenida de Cánovas del Castillo y síguela hasta el paseo marítimo. Allí encontrarás las pasarelas."
         },
         {
-          question: '¿Qué autobús va a la Playa de la Malagueta?',
-          answer:
-            'Las líneas 11 y 34 de EMT paran en “Malagueta”, a pocos pasos de la arena. Ambas conectan el centro con la playa.',
+          "question": "¿Qué recorrido elijo si tengo poco tiempo?",
+          "answer": "Desde el extremo oriental del parque baja por Cánovas del Castillo. Si ya estás junto a la fuente, pasar por la Farola supone dar un rodeo."
         },
         {
-          question: '¿Se puede llegar a la playa sin coche?',
-          answer:
-            'Sí. La playa es accesible a pie desde el centro, cuenta con autobuses urbanos y está unida por un carril bici de frente marítimo y bicicletas compartidas.',
+          "question": "Veo tiendas y barcos de recreo. ¿Ya he llegado?",
+          "answer": "Sigues en el lado del puerto, en Muelle Uno. Camina con el agua a la derecha hacia la Farola y busca la costa abierta al otro lado."
         },
+        {
+          "question": "¿Qué parada de autobús me conviene?",
+          "answer": "Consulta en el planificador de EMT Málaga la parada de destino y la de vuelta. Antes de subir, comprueba cuánto queda a pie hasta tu acceso a la playa."
+        },
+        {
+          "question": "¿Qué referencia doy al taxista?",
+          "answer": "En taxi, indica el nombre del paseo y una referencia cercana. Para el punto accesible, pide la Residencia Militar Reyes Católicos, junto a la playa."
+        },
+        {
+          "question": "¿Dónde quedamos si llegamos por separado?",
+          "answer": "Envía la ubicación del inicio de una pasarela en el paseo antes de bajar al agua. Quien llegue con maletas o carrito podrá esperar en suelo firme."
+        }
       ],
-      updated: 'October 2026',
+      "updated": "Diciembre de 2026"
     },
   },
 
@@ -567,94 +573,102 @@ export const beachTopics: Record<string, TopicEntry> = {
     category: 'beach',
     related: ['sunbeds-and-umbrellas', 'accessibility', 'beach-safety', 'chiringuitos'],
     en: {
-      title: 'Facilities at Malagueta Beach',
-      description:
-        'Public showers, toilets, lifeguards, children’s play areas and accessibility at Playa de la Malagueta.',
-      intro:
-        'Malagueta is one of the best-equipped urban beaches in Málaga, with the services you would expect from a city beach managed by the Ayuntamiento de Málaga.',
-      sections: [
+      "title": "Malagueta Beach facilities, showers and assisted bathing",
+      "description": "Find toilets and walkways, check shower availability and book assisted bathing at the Reyes Católicos access point in Málaga.",
+      "intro": "The city lists toilets, showers, walkways and a play area. Check the signs at your entrance for closures and water availability before settling in.",
+      "sections": [
         {
-          id: 'services',
-          title: 'Public services',
-          content:
-            'The beach has public toilets and open-air showers, foot-rinse points, and a seasonal lifeguard and rescue post. There are litter bins and regular cleaning through the day.',
+          "id": "services",
+          "title": "Before unpacking",
+          "content": "Look for the signs marked aseos (toilets) and duchas (showers). With children, pick a walkway near the play area and agree where to meet if you lose sight of each other."
         },
         {
-          id: 'family',
-          title: 'For families',
-          content:
-            'A children’s playground and calm, shallow-entry swimming make it popular with families. The wide promenade is buggy-friendly and good for a stroll.',
+          "id": "family",
+          "title": "Assisted bathing at La Malagueta",
+          "content": "The city’s 2026–27 Disfruta la Playa guide requires an appointment. Call +34 687 674 105 to confirm dates and equipment. The meeting point is beside Residencia Militar Reyes Católicos on Paseo Marítimo Ciudad de Melilla."
         },
         {
-          id: 'season',
-          title: 'Seasonal notes',
-          content:
-            'Lifeguards and some services operate mainly from June to September. Outside summer, the beach is quieter and services are reduced, but the sand and promenade remain open.',
-        },
+          "id": "season",
+          "title": "What to check on the day",
+          "content": "A fixed walkway can be in place even when assistance is off duty. Check the rescue post for staffed hours and current flags. Ask the rental attendant about shade and prices before choosing a spot."
+        }
       ],
-      faq: [
+      "faq": [
         {
-          question: 'Are there showers and toilets at Malagueta Beach?',
-          answer:
-            'Yes. There are public toilets, open-air showers and foot-rinse points along the beach.',
+          "question": "How can I find an open toilet?",
+          "answer": "Follow the aseos signs from the promenade. If the first block is closed, check the next access along the pavement before carrying bags onto the sand."
         },
         {
-          question: 'Is there a lifeguard?',
-          answer:
-            'A lifeguard and rescue post operates in the summer season, roughly June to September.',
+          "question": "Can I count on a shower after swimming?",
+          "answer": "The city lists showers, but check the tap and any water notices first. If you need to change before a train or flight, leave time to return to your accommodation."
         },
         {
-          question: 'Is Malagueta good for families?',
-          answer:
-            'Yes. It has a children’s playground, gentle entry to the water and a wide, buggy-friendly promenade.',
+          "question": "Does a walkway guarantee help into the sea?",
+          "answer": "No. A walkway helps you cross the sand. For a transfer or an amphibious chair, ask about equipment and a time slot when booking Disfruta la Playa."
         },
+        {
+          "question": "Do I need to rent a sunbed?",
+          "answer": "No. Bring a towel and use the free stretch of sand. For a bed, ask whether the quoted rate includes a parasol and when the rental ends."
+        },
+        {
+          "question": "Can I use the play area as a meeting point?",
+          "answer": "Yes, but share the nearest walkway too. A child returning from the shore can use the walkway to find the right part of the promenade."
+        },
+        {
+          "question": "What should I check before going into the sea?",
+          "answer": "Check the flag and lifeguard hours at your entrance before swimming. A red flag means no swimming."
+        }
       ],
-      updated: 'October 2026',
+      "updated": "December 2026"
     },
     es: {
-      title: 'Servicios de la Playa de la Malagueta',
-      description:
-        'Duchas públicas, aseos, socorristas, zona infantil y accesibilidad en la Playa de la Malagueta.',
-      intro:
-        'La Malagueta es una de las playas urbanas mejor equipadas de Málaga, con los servicios propios de una playa gestionada por el Ayuntamiento de Málaga.',
-      sections: [
+      "title": "Servicios de la playa de la Malagueta, duchas y baño asistido",
+      "description": "Localiza aseos y pasarelas, comprueba si funcionan las duchas y consulta cómo reservar el baño asistido junto a la Residencia Militar Reyes Católicos.",
+      "intro": "La ficha municipal recoge aseos, duchas, pasarelas y juegos infantiles. Consulta los avisos del acceso por si hay cierres o restricciones de agua antes de instalarte.",
+      "sections": [
         {
-          id: 'services',
-          title: 'Servicios públicos',
-          content:
-            'La playa cuenta con aseos públicos y duchas al aire libre, puntos de aclarado de pies y un puesto de socorrismo estival. Hay papeleras y limpieza regular durante el día.',
+          "id": "services",
+          "title": "Antes de instalarte",
+          "content": "Busca las señales de aseos y duchas. Si vas con niños, elige una pasarela cerca de los juegos infantiles y acordad dónde reuniros si os perdéis de vista."
         },
         {
-          id: 'family',
-          title: 'Para familias',
-          content:
-            'Un área infantil y un baño de entrada suave la hacen muy popular con las familias. El ancho paseo es cómodo para cochecitos y para pasear.',
+          "id": "family",
+          "title": "Baño asistido en la Malagueta",
+          "content": "La guía municipal 2026–27 exige cita previa para Disfruta la Playa. Llama al 687 674 105 para confirmar fechas y material. El punto está junto a la Residencia Militar Reyes Católicos, en el paseo marítimo Ciudad de Melilla."
         },
         {
-          id: 'season',
-          title: 'Notas de temporada',
-          content:
-            'Socorristas y algunos servicios funcionan sobre todo de junio a septiembre. Fuera del verano la playa está más tranquila y con servicios reducidos, pero la arena y el paseo siguen abiertos.',
-        },
+          "id": "season",
+          "title": "Qué comprobar ese día",
+          "content": "La pasarela puede estar instalada aunque no haya personal de apoyo. Consulta el horario y la bandera en el puesto de socorro. Pregunta por la sombra y el precio antes de alquilar una hamaca."
+        }
       ],
-      faq: [
+      "faq": [
         {
-          question: '¿Hay duchas y aseos en la Playa de la Malagueta?',
-          answer:
-            'Sí. Hay aseos públicos, duchas al aire libre y puntos de aclarado de pies por la playa.',
+          "question": "¿Dónde encuentro un aseo abierto?",
+          "answer": "Sigue las señales de aseos desde el paseo. Si el módulo está cerrado, comprueba el siguiente acceso por el paseo antes de bajar con las bolsas."
         },
         {
-          question: '¿Hay socorrista?',
-          answer:
-            'Hay puesto de socorrismo en temporada estival, aproximadamente de junio a septiembre.',
+          "question": "¿Podré ducharme después del baño?",
+          "answer": "El Ayuntamiento incluye duchas en la ficha. Comprueba si sale agua y lee los avisos. Si tienes tren o avión, deja margen para cambiarte en el alojamiento."
         },
         {
-          question: '¿Es la Malagueta buena para familias?',
-          answer:
-            'Sí. Tiene área infantil, entrada suave al agua y un ancho paseo cómodo para cochecitos.',
+          "question": "¿La pasarela garantiza ayuda para entrar al mar?",
+          "answer": "No. La pasarela facilita el paso por la arena. Si necesitas una transferencia o silla anfibia, confirma el material y la hora al reservar Disfruta la Playa."
         },
+        {
+          "question": "¿Es obligatorio alquilar una hamaca?",
+          "answer": "No. Puedes poner la toalla en la zona libre. Si alquilas una hamaca, pregunta si incluye sombrilla y hasta qué hora puedes usarla."
+        },
+        {
+          "question": "¿Conviene quedar en los juegos infantiles?",
+          "answer": "Sí, pero señala también la pasarela más cercana. Al volver de la orilla, los niños podrán seguirla hasta el punto acordado del paseo."
+        },
+        {
+          "question": "¿Qué debo mirar antes de entrar en el mar?",
+          "answer": "Antes de bañarte, mira la bandera y el horario de socorrismo del acceso. Con bandera roja está prohibido bañarse."
+        }
       ],
-      updated: 'October 2026',
+      "updated": "Diciembre de 2026"
     },
   },
 

@@ -14,8 +14,8 @@ const STATE_PROVINCE = 'Andalucía';
 const COUNTRY_NAME = 'Spain';
 const COUNTRY_CODE_2LETTER = 'ES';
 const POSTAL_CODE = '29016';
-const LATITUDE = 36.7176651;
-const LONGITUDE = -4.4082141;
+const LATITUDE = 36.717051;
+const LONGITUDE = -4.4102835;
 const MAPS_SHARE_URL = 'https://maps.app.goo.gl/hLbRvdwVPo37TgFq8';
 const GOVT_TOURISM_URL = 'https://visita.malaga.eu/';
 const NEARBY_LANDMARK_1 = 'Plaza de Toros de La Malagueta';
@@ -26,27 +26,14 @@ export function generateStaticParams() {
 }
 
 const TITLES = {
-  es: 'Playa de la Malagueta: cómo llegar, hamacas y dónde comer',
-  en: 'Malagueta Beach, Málaga: Sunbeds, Food & Getting Here',
-  zh: 'Playa de la Malagueta（马拉盖塔海滩）：交通、躺椅与餐饮指南',
+  "en": "Malagueta Beach, Málaga – Directions, Sunbeds & Facilities",
+  "es": "Playa de la Malagueta en Málaga – Accesos y servicios",
+  "zh": "马拉加马拉盖塔海滩 Playa de la Malagueta｜交通与设施"
 };
-
 const DESCRIPTIONS = {
-  es: 'Guía práctica de Playa de la Malagueta en Málaga: cómo llegar desde el centro, el aeropuerto o el puerto de cruceros, alquiler de hamacas y sombrillas, duchas y servicios, dónde comer en los chiringuitos y qué ver cerca, como la Plaza de Toros y Muelle Uno.',
-  en: 'Practical guide to Malagueta Beach in Málaga: how to get here from the centre, airport or cruise port, sunbed and umbrella rental, showers and facilities, where to eat at the chiringuitos, and what to see nearby such as the bullring and Muelle Uno.',
-  zh: 'Playa de la Malagueta（马拉盖塔海滩）实用指南：如何从市中心、机场或邮轮港到达，躺椅与遮阳伞租赁，淋浴与设施，在海滩餐吧用餐，以及周边如斗牛场与 Muelle Uno 的景点。',
-};
-
-const OG_TITLES = {
-  es: 'Playa de la Malagueta - Guía de playa en Málaga',
-  en: 'Malagueta Beach - Málaga Beach Guide',
-  zh: 'Playa de la Malagueta（马拉盖塔海滩）- 马拉加海滩指南',
-};
-
-const OG_DESCRIPTIONS = {
-  es: 'Guía independiente de visita a Playa de la Malagueta en Málaga, Andalucía, España.',
-  en: 'Independent visitor guide to Malagueta Beach in Málaga, Andalucía, Spain.',
-  zh: '西班牙安达卢西亚马拉加 Playa de la Malagueta（马拉盖塔海滩）独立游览指南。',
+  "en": "Find the sand from Málaga’s old town or Muelle Uno, choose a meeting point and check showers, sunbed hire and assisted bathing before your visit.",
+  "es": "Llega a la playa desde el centro o Muelle Uno, elige dónde quedar y consulta aseos, duchas, alquiler de hamacas y reserva de baño asistido.",
+  "zh": "从马拉加老城或一号码头步行到马拉盖塔海滩，认清街区、斗牛场与沙滩的位置，查找厕所、淋浴、躺椅租赁和无障碍助浴预约方式。"
 };
 
 export async function generateMetadata({
@@ -76,8 +63,8 @@ export async function generateMetadata({
       },
     },
     openGraph: {
-      title: OG_TITLES[localeKey],
-      description: OG_DESCRIPTIONS[localeKey],
+      title: TITLES[localeKey],
+      description: DESCRIPTIONS[localeKey],
       url: selfUrl,
       siteName: 'Playa la Malagueta',
       locale: locale === 'zh' ? 'zh_CN' : locale === 'en' ? 'en_US' : 'es_ES',
@@ -93,57 +80,12 @@ export async function generateMetadata({
     },
     twitter: {
       card: 'summary_large_image',
-      title: OG_TITLES[localeKey],
-      description: OG_DESCRIPTIONS[localeKey],
+      title: TITLES[localeKey],
+      description: DESCRIPTIONS[localeKey],
       images: [HERO_IMAGE],
     },
   };
 }
-
-const FAQ_ENTITIES = {
-  es: [
-    {
-      name: '¿Dónde se encuentra Playa de la Malagueta?',
-      text: 'Playa de la Malagueta se encuentra en Málaga, Andalucía, España, en el P.º Marítimo Pablo Ruiz Picasso, código postal 29016.',
-    },
-    {
-      name: '¿Es gratuita la visita a Playa la Malagueta?',
-      text: 'Sí, Playa de la Malagueta es un espacio público y su acceso es gratuito durante todo el año.',
-    },
-    {
-      name: '¿Qué servicios ofrece Playa de la Malagueta?',
-      text: 'Playa de la Malagueta cuenta con aseos, duchas, alquiler de hamacas y sombrillas, servicio de salvamento (en temporada estival), zonas infantiles, acceso para personas con movilidad reducida y restauración en los chiringuitos de la playa.',
-    },
-  ],
-  en: [
-    {
-      name: 'Where is Playa de la Malagueta located?',
-      text: 'Playa de la Malagueta is located in Málaga, Andalucía, Spain, at P.º Marítimo Pablo Ruiz Picasso, postal code 29016.',
-    },
-    {
-      name: 'Is Playa la Malagueta free to visit?',
-      text: 'Yes, Playa de la Malagueta is a public space and is free to visit year-round.',
-    },
-    {
-      name: 'What facilities does Playa de la Malagueta offer?',
-      text: 'Playa de la Malagueta features public toilets, showers, sun lounger and umbrella rental, lifeguard service (in the summer season), children\'s play areas, accessible access for people with reduced mobility, and dining at the beach chiringuitos.',
-    },
-  ],
-  zh: [
-    {
-      name: 'Playa de la Malagueta（马拉盖塔海滩）位于哪里？',
-      text: 'Playa de la Malagueta（马拉盖塔海滩）位于西班牙安达卢西亚自治区马拉加市，地址为P.º Marítimo Pablo Ruiz Picasso，邮编29016。',
-    },
-    {
-      name: '游览Playa la Malagueta（马拉盖塔海滩）是否免费？',
-      text: '是的，Playa de la Malagueta（马拉盖塔海滩）是公共场所，全年免费开放。',
-    },
-    {
-      name: 'Playa de la Malagueta（马拉盖塔海滩）提供哪些设施？',
-      text: 'Playa de la Malagueta设有公共厕所、淋浴室、躺椅和遮阳伞租赁、救生员服务（夏季）、儿童游乐区、无障碍通道，以及海滩餐吧（chiringuitos）餐饮服务。',
-    },
-  ],
-};
 
 export default async function LocaleLayout({
   children,
@@ -161,7 +103,6 @@ export default async function LocaleLayout({
   setRequestLocale(locale);
   const messages = await getMessages();
   const localeKey = (locale === 'zh' || locale === 'en' || locale === 'es') ? locale : 'en';
-  const faqItems = FAQ_ENTITIES[localeKey];
   const selfUrl = locale === 'zh' ? `${BASE_URL}/zh` : locale === 'en' ? `${BASE_URL}/en` : `${BASE_URL}/es`;
 
   const touristAttractionSchema = {
@@ -222,29 +163,12 @@ export default async function LocaleLayout({
     ],
   };
 
-  const faqSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: faqItems.map((item: { name: string; text: string }) => ({
-      '@type': 'Question',
-      name: item.name,
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: item.text,
-      },
-    })),
-  };
-
   return (
     <html lang={locale === 'zh' ? 'zh-CN' : locale === 'es' ? 'es-ES' : 'en'} suppressHydrationWarning>
       <head>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(touristAttractionSchema) }}
-        />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
         />
         <script
           dangerouslySetInnerHTML={{

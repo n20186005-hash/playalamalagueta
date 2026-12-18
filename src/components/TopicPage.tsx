@@ -1,3 +1,4 @@
+import BeachSources from './BeachSources';
 import { BASE_URL, CATEGORY_LABELS, type Locale, type TopicEntry, type TopicLocaleContent } from '@/lib/topic-types';
 import { getTopic, topicContent } from '@/lib/topics';
 import { nearbyText } from '@/lib/nearby/directory';
@@ -148,6 +149,7 @@ export default function TopicPage({ locale, slug, entry, content }: Props) {
             >
               {content.intro}
             </p>
+           {(slug === 'getting-here' || slug === 'facilities') && <BeachSources locale={locale} slug={slug} />}
           </div>
         </section>
 

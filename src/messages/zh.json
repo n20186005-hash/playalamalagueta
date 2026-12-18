@@ -21,8 +21,8 @@
   },
   "intro": {
     "title": "关于 Playa de la Malagueta",
-    "entityEquivalence": "欢迎来到<strong>Playa de la Malagueta</strong>，在日常语境中通称为<strong>Playa la Malagueta（马拉盖塔海滩）</strong>。海滩坐落于<strong>西班牙</strong>安达卢西亚自治区<strong>马拉加</strong>市的核心滨海地带，是到访该地区游客的核心目的地与城市生活中心。",
-    "description": "Playa de la Malagueta（马拉盖塔海滩）是马拉加最具标志性的城市海滩之一，位于 Paseo Marítimo Pablo Ruiz Picasso（巴勃罗·毕加索海滨大道），紧邻市中心。这片金色沙滩为游客提供了亲近阳光与地中海的便利去处，是当地人和游客共同喜爱的目的地。海滩设有公共淋浴室、儿童游乐场、躺椅和遮阳伞租赁、救生员服务及无障碍通道。",
+    "entityEquivalence": "La Malagueta 既是街区名，也是海滩名。去沙滩请搜 Playa de la Malagueta。名称里有 Plaza de Toros 的地点是斗牛场，离海边还隔着几条街。",
+    "description": "市政府公布的海滩长度约为 1.2 公里。和朋友碰面，最好分享 Ciudad de Melilla 海滨步道上某条下沙滩栈道的定位。只发海滩名，可能各自走到不同的一头。",
     "breadcrumb": {
       "title": "地理归属层级",
       "items": [
@@ -45,10 +45,9 @@
     "visitGuide": {
       "title": "游览建议",
       "items": [
-        "海滩全年开放，入场免费。",
-        "非常适合享受阳光和地中海游泳。",
-        "设有海滩餐吧（chiringuitos）与餐饮服务。",
-        "旺季建议提早抵达以寻找停车位。"
+        "沙滩免费开放，遇临时封闭请遵守现场标志。",
+        "下水前先看入口旗帜和救生员值班时间。红旗表示禁止下水。",
+        "不用。自带浴巾就能在公共沙地区域休息。租躺椅时先问报价是否包含遮阳伞，以及能用到几点。"
       ]
     },
     "alsoKnownAs": {
@@ -72,7 +71,7 @@
       {
         "id": "layout",
         "title": "位置与如何前往马拉加的 Playa la Malagueta",
-        "content": "海滩位于 Paseo Marítimo Pablo Ruiz Picasso，地处马拉加东部（Málaga-Este），邮编29016。拥有宽敞的步行海滨大道、独立自行车道、休息区，以及面朝地中海的优质 chiringuitos（海滩餐吧）和餐饮选择。"
+        "content": "从一号码头沿港池往 La Farola 灯塔方向走，到灯塔一端转入 Ciudad de Melilla 海滨步道，右手边就是外海。"
       },
       {
         "id": "culture",
@@ -82,7 +81,7 @@
       {
         "id": "facilities",
         "title": "游客服务、设施与无障碍通道",
-        "content": "海滩提供躺椅和遮阳伞租赁、公共淋浴室与更衣室、救生员与救援岗位、chiringuitos（海滩餐吧）餐饮区、自行车租赁、儿童游乐场及无障碍通道。海滨大道设有宽阔的休闲运动区、长椅和绿化空间，全年向公众开放。"
+        "content": "市政府列有厕所、淋浴、栈道和儿童游乐区。铺开浴巾前先看入口公告，确认设施开放情况和淋浴是否供水。"
       }
     ]
   },
@@ -110,49 +109,49 @@
   "hours": {
     "title": "开放时间",
     "park": "海滩开放",
-    "parkTime": "全年开放（24小时）",
+    "parkTime": "沙滩免费开放，遇临时封闭请遵守现场标志。",
     "bestTime": "最佳游览时间",
     "bestTimeSpring": "春季：气候宜人，适合散步",
     "bestTimeSummer": "夏季：地中海游泳，节日氛围",
     "bestTimeAutumn": "秋季：温暖的日子，游客较少",
     "bestTimeWinter": "冬季：海滨散步，宁静的景观",
-    "tip": "海滩全天24小时开放，但 chiringuitos（海滩餐吧）服务和救生员在夏季运营。"
+    "tip": "下水前先看入口旗帜和救生员值班时间。红旗表示禁止下水。"
   },
   "tickets": {
     "title": "门票信息",
     "park": "海滩进入",
     "parkPrice": "免费入场",
     "parking": "停车",
-    "parkingPrice": "海滨大道设有停车场（旺季收费）",
+    "parkingPrice": "停车前看清现场费率与限停标志。",
     "services": "海滩服务",
     "servicesPrice": "躺椅和遮阳伞可租赁",
     "guided": "设施",
-    "guidedPrice": "淋浴、救生员、无障碍通道"
+    "guidedPrice": "下沙滩栈道及季节性救生服务"
   },
   "transport": {
     "title": "交通指南",
     "fromCenter": "从马拉加市中心",
-    "fromCenterDesc": "从市中心可步行到达（约20分钟）或乘坐城市公交车。",
+    "fromCenterDesc": "沿公园大道（Paseo del Parque）走到托里霍斯将军广场的美惠三女神喷泉，在信号灯处过街，沿 Avenida de Cánovas del Castillo 向海边走。",
     "fromStation": "从火车站",
     "fromStationDesc": "可从玛丽亚·赞布拉诺（María Zambrano）火车站乘坐城市公交车或步行到达。",
     "fromAirport": "从机场",
     "fromAirportDesc": "从马拉加-太阳海岸机场，可乘坐C1火车或出租车前往市中心。",
     "publicTransport": "公共交通",
-    "publicTransportDesc": "马拉加城市公交网络连接良好，附近有站点。",
+    "publicTransportDesc": "在 EMT Málaga 查去程和回程站点，上车前先看下车后还要走多远才能到选好的沙滩入口。",
     "walking": "步行",
-    "walkingDesc": "可从城市多个区域步行到达，非常适合在海滨大道散步。",
+    "walkingDesc": "从一号码头沿港池往 La Farola 灯塔方向走，到灯塔一端转入 Ciudad de Melilla 海滨步道，右手边就是外海。",
     "driving": "自驾",
-    "drivingDesc": "可驾车到达，海滨大道设有停车选项。"
+    "drivingDesc": "停车前看清现场费率与限停标志。"
   },
   "route": {
     "title": "推荐游览路线",
     "overview": "享受沿海岸和周边的愉快散步。",
     "steps": [
-      "从巴勃罗·毕加索海滨大道开始",
-      "享受金色沙滩和地中海",
-      "在海滩餐吧（chiringuitos）享用当地美食",
-      "沿着海边的自行车道散步",
-      "探索附近的马拉盖塔斗牛场"
+      "Paseo del Parque",
+      "Plaza del General Torrijos",
+      "Avenida de Cánovas del Castillo",
+      "Paseo Marítimo Ciudad de Melilla",
+      "Playa de la Malagueta"
     ]
   },
   "photoSpots": {
@@ -215,7 +214,7 @@
   },
   "mapSection": {
     "title": "Playa la Malagueta（马拉盖塔海滩）位置与地图",
-    "subtitle": "P.º Marítimo Pablo Ruiz Picasso, Málaga-Este, 29016 Málaga, España · 经纬度坐标：36.7176651, -4.4082141",
+    "subtitle": "Playa de la Malagueta · Málaga · 36.717051, −4.4102835",
     "openMaps": "打开 Google Maps",
     "mapUrl": "https://maps.app.goo.gl/hLbRvdwVPo37TgFq8",
     "embedSrc": "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d22753.88782945414!2d-4.4082141!3d36.7176651!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd72f7e8c598bacf%3A0x803b7c8f64e1ef37!2sPlaya%20de%20la%20Malagueta!5e1!3m2!1szh-CN!2sCN!4v1787902992444",
@@ -305,19 +304,35 @@
   },
   "faq": {
     "title": "Playa de la Malagueta（马拉盖塔海滩）常见问题",
-    "subtitle": "游客高频咨询与权威解答",
+    "subtitle": "抵达、海滩设施和下水须知",
     "items": [
       {
-        "question": "Playa de la Malagueta（马拉盖塔海滩）位于哪里？",
-        "answer": "Playa de la Malagueta（马拉盖塔海滩）位于西班牙王国安达卢西亚自治区马拉加市东部（Málaga-Este）的 P.º Marítimo Pablo Ruiz Picasso（巴勃罗·毕加索海滨大道），邮编29016。地理坐标：北纬 36.7176651，西经 -4.4082141。"
+        "question": "在马拉盖塔海滩约在哪里碰面？",
+        "answer": "市政府公布的海滩长度约为 1.2 公里。和朋友碰面，最好分享 Ciudad de Melilla 海滨步道上某条下沙滩栈道的定位。只发海滩名，可能各自走到不同的一头。"
       },
       {
-        "question": "游览 Playa la Malagueta（马拉盖塔海滩）是否需要门票？",
-        "answer": "Playa de la Malagueta 是西班牙市政公共海滩，全年365天免费开放，无需购买门票。躺椅、遮阳伞、chiringuitos（海滩餐吧）餐饮等增值服务为商业收费项目，可按需选择。"
+        "question": "从老城怎么步行到海滩？",
+        "answer": "沿公园大道（Paseo del Parque）走到托里霍斯将军广场的美惠三女神喷泉，在信号灯处过街，沿 Avenida de Cánovas del Castillo 向海边走。"
       },
       {
-        "question": "Playa de la Malagueta（马拉盖塔海滩）提供哪些游客设施？",
-        "answer": "海滩配备全套公共服务设施：公共淋浴室与更衣室、儿童游乐场、躺椅与遮阳伞租赁、夏季救生员值守、残疾人无障碍通道、chiringuitos（海滩餐吧）餐饮区、公共自行车租赁点；海滨大道设有宽阔步行道、专用自行车道、休憩长椅与绿化带。"
+        "question": "从港口能走到沙滩吗？",
+        "answer": "从一号码头沿港池往 La Farola 灯塔方向走，到灯塔一端转入 Ciudad de Melilla 海滨步道，右手边就是外海。"
+      },
+      {
+        "question": "一定要租躺椅吗？",
+        "answer": "不用。自带浴巾就能在公共沙地区域休息。租躺椅时先问报价是否包含遮阳伞，以及能用到几点。"
+      },
+      {
+        "question": "游完泳一定能冲澡吗？",
+        "answer": "市政设施清单列有淋浴。抵达时请先确认是否供水，若要赶车或赶飞机，预留回住处换洗的时间。"
+      },
+      {
+        "question": "需要协助下水，如何预约？",
+        "answer": "市政府 2026–27 年指南注明 Disfruta la Playa 助浴需预约。请拨 +34 687 674 105 确认日期及设备。服务点在 Ciudad de Melilla 海滨步道的 Reyes Católicos 军人招待所旁。"
+      },
+      {
+        "question": "下水前要检查什么？",
+        "answer": "下水前先看入口旗帜和救生员值班时间。红旗表示禁止下水。"
       }
     ]
   }

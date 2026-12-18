@@ -2,46 +2,58 @@ import type { TopicLocaleContent } from './topic-types';
 
 export const beachZh: Record<string, TopicLocaleContent> = {
   'getting-here': {
-    title: '如何前往马拉盖塔海滩',
-    description: '前往马拉盖塔海滩的交通方式：从马拉加市中心步行、公交与自驾，以及从机场与火车站到达的实用指南。',
-    intro: '马拉盖塔海滩（Playa de la Malagueta）紧邻马拉加市中心东侧，交通极为方便。无论你住在老城、乘火车还是坐飞机抵达，都能轻松到达这片城市海滩。',
-    sections: [
+    "title": "从马拉加老城或一号码头前往马拉盖塔海滩",
+    "description": "从公园大道直接去海边，或沿港口经灯塔散步到沙滩。了解两条路线的转弯处、公交查站方法和会合地点。",
+    "intro": "La Malagueta 既是街区名，也是海滩名。去沙滩请搜 Playa de la Malagueta。名称里有 Plaza de Toros 的地点是斗牛场，离海边还隔着几条街。",
+    "sections": [
       {
-        id: 'from-city-centre',
-        title: '从市中心步行',
-        content: '从老城（Centro Histórico）沿海滨步道向东步行约 15–20 分钟即可到达。沿途经过港口与公园，路线平坦，适合边走边看海。',
+        "id": "on-foot",
+        "title": "老城出发，沿公园大道走",
+        "content": "沿公园大道（Paseo del Parque）走到托里霍斯将军广场的美惠三女神喷泉，在信号灯处过街，沿 Avenida de Cánovas del Castillo 向海边走。"
       },
       {
-        id: 'by-bus',
-        title: '乘坐公交',
-        content: '多条城市公交线路在海滩附近设站，从市中心与火车站均可直达。班次频繁，是避开停车难题的经济选择。',
+        "id": "walking",
+        "title": "沿港口走到灯塔",
+        "content": "从一号码头沿港池往 La Farola 灯塔方向走，到灯塔一端转入 Ciudad de Melilla 海滨步道，右手边就是外海。"
       },
       {
-        id: 'by-car',
-        title: '自驾前往',
-        content: '海滩后方有停车场，但旺季一位难求。建议早到，或把车停在老城外围的公共停车场，再步行或乘车过来。',
+        "id": "by-bus",
+        "title": "公交或出租车",
+        "content": "在 EMT Málaga 查去程和回程站点，上车前先看下车后还要走多远才能到选好的沙滩入口。"
       },
       {
-        id: 'tips',
-        title: '实用提示',
-        content: '夏季与周末最易拥堵，优先选择公共交通或步行。码头（Muelle Uno）与海滩之间步行仅十来分钟，可作为中转点。',
-      },
+        "id": "by-car",
+        "title": "打车时怎么说？",
+        "content": "打车时给出海滨步道名称和附近地标。前往无障碍服务点可告诉司机目的地是海边的 Residencia Militar Reyes Católicos。"
+      }
     ],
-    faq: [
+    "faq": [
       {
-        question: '马拉盖塔海滩怎么去最方便？',
-        answer: '从市中心步行约 15–20 分钟最省力；赶时间可乘公交，避免旺季停车难题。',
+        "question": "斗牛场在沙滩旁吗？",
+        "answer": "斗牛场在街区内。从斗牛场往 Avenida de Cánovas del Castillo 走，沿路到海滨步道再找下沙滩的栈道。"
       },
       {
-        question: '从老城到马拉盖塔要走多久？',
-        answer: '沿海滨步道向东约 15–20 分钟，路面平坦，沿途有港口与公园景色。',
+        "question": "赶时间走哪条路？",
+        "answer": "已经走到公园东端喷泉的话，沿 Cánovas del Castillo 往海边走更直接，不必再绕去灯塔。"
       },
       {
-        question: '海滩附近有停车场吗？',
-        answer: '有，但旺季很紧张，建议早到或把车停在老城外围再步行过来。',
+        "question": "看到游艇和商店就到了吗？",
+        "answer": "这里还是一号码头的港池一侧。让港池在右手边，朝灯塔走，到另一侧能看到开阔海面和沙滩。"
       },
+      {
+        "question": "公交在哪一站下车？",
+        "answer": "在 EMT Málaga 查去程和回程站点，上车前先看下车后还要走多远才能到选好的沙滩入口。"
+      },
+      {
+        "question": "打车时怎么说？",
+        "answer": "打车时给出海滨步道名称和附近地标。前往无障碍服务点可告诉司机目的地是海边的 Residencia Militar Reyes Católicos。"
+      },
+      {
+        "question": "分头抵达在哪里集合？",
+        "answer": "下沙滩前，分享栈道靠海滨步道一端的定位。带行李或推婴儿车的人可以在硬地上等候。"
+      }
     ],
-    updated: '2026 年 10 月',
+    "updated": "2026年12月"
   },
 
   'airport-to-malagueta': {
@@ -255,46 +267,53 @@ export const beachZh: Record<string, TopicLocaleContent> = {
   },
 
   facilities: {
-    title: '马拉盖塔海滩设施',
-    description: '马拉盖塔海滩上的公共与商用设施：厕所、淋浴、租赁、餐饮与家庭服务一览。',
-    intro: '作为马拉加最主要的城市海滩，马拉盖塔的设施很齐全，从冲淋到沙滩餐厅都能在步行范围内解决。',
-    sections: [
+    "title": "马拉盖塔海滩设施、淋浴和助浴预约",
+    "description": "查找厕所、栈道与淋浴，了解如何预约 Reyes Católicos 旁的无障碍助浴服务。",
+    "intro": "市政府列有厕所、淋浴、栈道和儿童游乐区。铺开浴巾前先看入口公告，确认设施开放情况和淋浴是否供水。",
+    "sections": [
       {
-        id: 'on-beach',
-        title: '沙滩上的设施',
-        content: '海滩设有公共厕所、淋浴与冲脚处，并划分了游泳区。夏季还有救生员值守。',
+        "id": "services",
+        "title": "放好行李之前",
+        "content": "厕所标志是 aseos，淋浴是 duchas。带孩子可选靠近游乐区的栈道，先约好走散后去哪里会合。"
       },
       {
-        id: 'food',
-        title: '餐饮与租赁',
-        content: '步道后方与沙滩上有 chiringuito（沙滩吧）与餐厅，也有躺椅、遮阳伞与海上运动的租赁点。',
+        "id": "family",
+        "title": "马拉盖塔助浴服务",
+        "content": "市政府 2026–27 年指南注明 Disfruta la Playa 助浴需预约。请拨 +34 687 674 105 确认日期及设备。服务点在 Ciudad de Melilla 海滨步道的 Reyes Católicos 军人招待所旁。"
       },
       {
-        id: 'family',
-        title: '家庭友好',
-        content: '平缓的坡道、围栏的游泳区与就近的厕所淋浴，让带孩子的家庭较容易安排一天。',
-      },
-      {
-        id: 'tips',
-        title: '实用提示',
-        content: '旺季早到可避开租赁排队；冲淋点在步道一侧，游完泳顺路冲洗最方便。',
-      },
+        "id": "season",
+        "title": "当天要确认的事项",
+        "content": "栈道开放时助浴人员未必在岗。先到救生站查看值班表和旗帜，再向出租点确认遮阳范围和收费。"
+      }
     ],
-    faq: [
+    "faq": [
       {
-        question: '马拉盖塔海滩有厕所和淋浴吗？',
-        answer: '有，海滩设有公共厕所、淋浴与冲脚处，夏季还有救生员。',
+        "question": "怎么找到开放的厕所？",
+        "answer": "沿海滨步道找 aseos 标志。如果这处关闭，先沿硬地去下一个入口查看，免得带着行李穿过沙地。"
       },
       {
-        question: '海滩上能吃饭吗？',
-        answer: '可以，步道后方与沙滩上有 chiringuito 与餐厅。',
+        "question": "游完泳一定能冲澡吗？",
+        "answer": "市政清单列有淋浴。先看供水公告并确认水龙头有水。如果要赶火车或飞机，请预留回住处换洗的时间。"
       },
       {
-        question: '适合带小孩吗？',
-        answer: '适合，坡道平缓、游泳区有围栏且设施集中，家庭较易安排。',
+        "question": "有栈道就有人协助下水吗？",
+        "answer": "栈道方便穿过沙地。如需协助转移或水陆两用轮椅，请在预约 Disfruta la Playa 时说明需求，确认设备与时段。"
       },
+      {
+        "question": "一定要租躺椅吗？",
+        "answer": "不用。自带浴巾就能在公共沙地区域休息。租躺椅时先问报价是否包含遮阳伞，以及能用到几点。"
+      },
+      {
+        "question": "可以约在儿童游乐区吗？",
+        "answer": "可以，也请指给孩子看最近的栈道。从水边回来时，沿栈道就能找到约定的步道位置。"
+      },
+      {
+        "question": "下水前要检查什么？",
+        "answer": "下水前先看入口旗帜和救生员值班时间。红旗表示禁止下水。"
+      }
     ],
-    updated: '2026 年 10 月',
+    "updated": "2026年12月"
   },
 
   accessibility: {

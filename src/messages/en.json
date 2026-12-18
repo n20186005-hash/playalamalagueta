@@ -21,8 +21,8 @@
   },
   "intro": {
     "title": "About Playa de la Malagueta",
-    "entityEquivalence": "Welcome to <strong>Playa de la Malagueta</strong>, widely recognized as the central <strong>Playa la Malagueta</strong>. Located in the heart of <strong>Málaga</strong>, <strong>Andalucía</strong>, <strong>Spain</strong>, this destination serves as a primary hub for travellers visiting the Costa del Sol region.",
-    "description": "Playa de la Malagueta is one of the most iconic urban beaches in Málaga, located on the Paseo Marítimo Pablo Ruiz Picasso. This golden-sand beach sits close to the city centre and offers an easy place to enjoy the sun and the Mediterranean Sea, being a favourite destination for both locals and visitors. Public showers, a children's playground, sun lounger and umbrella rental, lifeguard service, and wheelchair access are all available.",
+    "entityEquivalence": "La Malagueta is also the name of the neighbourhood. For the sand, search for Playa de la Malagueta. Plaza de Toros takes you to the bullring, several streets inland.",
+    "description": "Málaga City Council puts the length of the beach at about 1.2 km. If you are meeting friends, share a specific walkway on Paseo Marítimo Ciudad de Melilla. A pin for the whole beach can leave you at opposite ends.",
     "breadcrumb": {
       "title": "Geographic Hierarchy",
       "items": [
@@ -45,10 +45,9 @@
     "visitGuide": {
       "title": "Visit Tips",
       "items": [
-        "The beach is accessible year-round and admission is free.",
-        "Ideal for enjoying the sun and swimming in the Mediterranean.",
-        "Features beach chiringuitos and authentic dining.",
-        "Arrive early during peak season for parking availability."
+        "Public beach access is free. Follow temporary closures and local signs.",
+        "Check the flag and lifeguard hours at your entrance before swimming. A red flag means no swimming.",
+        "No. Bring a towel and use the free stretch of sand. For a bed, ask whether the quoted rate includes a parasol and when the rental ends."
       ]
     },
     "alsoKnownAs": {
@@ -72,7 +71,7 @@
       {
         "id": "layout",
         "title": "Location & How to Visit Playa la Malagueta in Málaga",
-        "content": "The beach is located on the Paseo Marítimo Pablo Ruiz Picasso, in the Málaga-Este district, postal code 29016. It features a wide pedestrian promenade ideal for strolling, a segregated bicycle lane, shaded rest areas, and an excellent array of chiringuitos and seafood restaurants facing the Mediterranean Sea."
+        "content": "From Muelle Uno, follow the quay towards La Farola. At the lighthouse end turn onto Paseo Marítimo Ciudad de Melilla, with the open sea on your right."
       },
       {
         "id": "culture",
@@ -82,7 +81,7 @@
       {
         "id": "facilities",
         "title": "Services, Facilities & Visitor Amenities",
-        "content": "The beach features sun loungers and beach umbrellas for rent, public showers and changing rooms, seasonal lifeguard and rescue post, dining at the beach chiringuitos, a children's playground, and accessible ramps for people with reduced mobility. The promenade provides ample zones for leisure, outdoor exercise, and shaded rest benches."
+        "content": "The city lists toilets, showers, walkways and a play area. Check the signs at your entrance for closures and water availability before settling in."
       }
     ]
   },
@@ -110,49 +109,49 @@
   "hours": {
     "title": "Visiting Hours",
     "park": "Beach Access",
-    "parkTime": "Open year-round (24 hours a day)",
+    "parkTime": "Public beach access is free. Follow temporary closures and local signs.",
     "bestTime": "Best Time to Visit",
     "bestTimeSpring": "Spring: Pleasant temperatures, ideal for walking",
     "bestTimeSummer": "Summer: Mediterranean swimming, festive atmosphere",
     "bestTimeAutumn": "Autumn: Warm days, fewer crowds",
     "bestTimeWinter": "Winter: Seaside walks, tranquil landscapes",
-    "tip": "The beach is accessible 24 hours a day, although chiringuito services and lifeguards operate during the summer season."
+    "tip": "Check the flag and lifeguard hours at your entrance before swimming. A red flag means no swimming."
   },
   "tickets": {
     "title": "Admission Information",
     "park": "Beach Access",
     "parkPrice": "Free admission",
     "parking": "Parking",
-    "parkingPrice": "Parking available on the promenade (paid during high season)",
+    "parkingPrice": "Check the posted tariff and restrictions before leaving the car.",
     "services": "Beach Services",
     "servicesPrice": "Sun loungers and umbrellas for rent",
     "guided": "Facilities",
-    "guidedPrice": "Showers, lifeguards, accessible"
+    "guidedPrice": "Walkways and seasonal lifeguard cover"
   },
   "transport": {
     "title": "How to Get Here",
     "fromCenter": "From Málaga Center",
-    "fromCenterDesc": "The beach is accessible on foot from the center (approx. 20 min) or by urban bus.",
+    "fromCenterDesc": "From Paseo del Parque, head for the Three Graces fountain at Plaza del General Torrijos. Cross at the lights and follow Avenida de Cánovas del Castillo towards the sea.",
     "fromStation": "From Train Station",
     "fromStationDesc": "Accessible by urban bus or on foot from María Zambrano station.",
     "fromAirport": "From Airport",
     "fromAirportDesc": "From Málaga-Costa del Sol Airport, you can take the C1 train or a taxi to the center.",
     "publicTransport": "Public Transport",
-    "publicTransportDesc": "Well connected by Málaga urban bus network, with stops nearby.",
+    "publicTransportDesc": "Check the destination and return stop in the EMT Málaga journey planner. Compare the final walk to your chosen beach entrance before boarding.",
     "walking": "Walking",
-    "walkingDesc": "Accessible on foot from multiple areas of the city, ideal for walking along the promenade.",
+    "walkingDesc": "From Muelle Uno, follow the quay towards La Farola. At the lighthouse end turn onto Paseo Marítimo Ciudad de Melilla, with the open sea on your right.",
     "driving": "Driving",
-    "drivingDesc": "Accessible by car, with parking options on the promenade."
+    "drivingDesc": "Check the posted tariff and restrictions before leaving the car."
   },
   "route": {
     "title": "Recommended Route",
     "overview": "Enjoy a pleasant walk along the coast and its surroundings.",
     "steps": [
-      "Start at Paseo Marítimo Pablo Ruiz Picasso",
-      "Enjoy the golden sand and Mediterranean Sea",
-      "Enjoy local food at the chiringuitos",
-      "Walk along the bike lane by the sea",
-      "Explore the nearby Plaza de Toros de La Malagueta"
+      "Paseo del Parque",
+      "Plaza del General Torrijos",
+      "Avenida de Cánovas del Castillo",
+      "Paseo Marítimo Ciudad de Melilla",
+      "Playa de la Malagueta"
     ]
   },
   "photoSpots": {
@@ -215,7 +214,7 @@
   },
   "mapSection": {
     "title": "Location & Map of Playa la Malagueta in Málaga",
-    "subtitle": "P.º Marítimo Pablo Ruiz Picasso, Málaga-Este, 29016 Málaga, España · Coordinates: 36.7176651, -4.4082141",
+    "subtitle": "Playa de la Malagueta · Málaga · 36.717051, −4.4102835",
     "openMaps": "Open in Google Maps",
     "mapUrl": "https://maps.app.goo.gl/hLbRvdwVPo37TgFq8",
     "embedSrc": "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d22753.88782945414!2d-4.4082141!3d36.7176651!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd72f7e8c598bacf%3A0x803b7c8f64e1ef37!2sPlaya%20de%20la%20Malagueta!5e1!3m2!1sen!2sUS!4v1787902992444",
@@ -305,19 +304,35 @@
   },
   "faq": {
     "title": "Frequently Asked Questions about Playa de la Malagueta",
-    "subtitle": "Authoritative answers to the most common visitor inquiries",
+    "subtitle": "Getting here, finding services and swimming",
     "items": [
       {
-        "question": "Where is Playa de la Malagueta located?",
-        "answer": "Playa de la Malagueta is located in Málaga, Andalucía, Spain, specifically at P.º Marítimo Pablo Ruiz Picasso in the Málaga-Este district, postal code 29016. Its geographic coordinates are latitude 36.7176651 N, longitude 4.4082141 W."
+        "question": "Where should I meet someone at Malagueta Beach?",
+        "answer": "Málaga City Council puts the length of the beach at about 1.2 km. If you are meeting friends, share a specific walkway on Paseo Marítimo Ciudad de Melilla. A pin for the whole beach can leave you at opposite ends."
       },
       {
-        "question": "Is Playa la Malagueta free to visit?",
-        "answer": "Yes. Playa de la Malagueta is a municipal public beach and is completely free to access 365 days a year, 24 hours a day. Additional services such as sun lounger rental, beach umbrellas, or chiringuito dining are paid commercial offerings available at the visitor's discretion."
+        "question": "How do I walk from the old town?",
+        "answer": "From Paseo del Parque, head for the Three Graces fountain at Plaza del General Torrijos. Cross at the lights and follow Avenida de Cánovas del Castillo towards the sea."
       },
       {
-        "question": "What visitor facilities does Playa de la Malagueta provide?",
-        "answer": "Playa de la Malagueta is equipped with a comprehensive suite of amenities: public showers and changing rooms, a children's playground, seasonal sun lounger and umbrella rental, professional lifeguard coverage during summer months, wheelchair accessible ramps, beach chiringuitos (restaurants), and a fully segregated pedestrian promenade with bicycle lane, rest benches, and landscaped green belts."
+        "question": "Can I get to the sand from the port?",
+        "answer": "From Muelle Uno, follow the quay towards La Farola. At the lighthouse end turn onto Paseo Marítimo Ciudad de Melilla, with the open sea on your right."
+      },
+      {
+        "question": "Do I need to rent a sunbed?",
+        "answer": "No. Bring a towel and use the free stretch of sand. For a bed, ask whether the quoted rate includes a parasol and when the rental ends."
+      },
+      {
+        "question": "Can I count on a shower after swimming?",
+        "answer": "Showers are listed by the city. Check the water supply on arrival and leave time to change at your accommodation if you have a train or flight to catch."
+      },
+      {
+        "question": "Where can I arrange assisted bathing?",
+        "answer": "The city’s 2026–27 Disfruta la Playa guide requires an appointment. Call +34 687 674 105 to confirm dates and equipment. The meeting point is beside Residencia Militar Reyes Católicos on Paseo Marítimo Ciudad de Melilla."
+      },
+      {
+        "question": "What should I check before going into the sea?",
+        "answer": "Check the flag and lifeguard hours at your entrance before swimming. A red flag means no swimming."
       }
     ]
   }

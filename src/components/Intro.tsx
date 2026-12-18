@@ -1,3 +1,4 @@
+import BeachSources from './BeachSources';
 import { useTranslations, useMessages, useLocale } from 'next-intl';
 import { cityBeach, nearbyText, isLocale } from '@/lib/nearby/directory';
 
@@ -33,6 +34,7 @@ export default function Intro() {
           </div>
           <a className="mt-3 inline-block underline underline-offset-4" href={cityBeach}>{tOff('source')}</a>
           <a className="ml-4 mt-3 inline-block underline underline-offset-4" href="https://ws205.juntadeandalucia.es/institutodeestadisticaycartografia/cartoteca/mapa/ieca1988099339">{tOff('archive')}</a>
+          <BeachSources locale={language} />
         </div>
 
         {/* Entity Equivalence Statement (首段等位声明) */}

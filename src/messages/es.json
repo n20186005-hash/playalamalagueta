@@ -21,8 +21,8 @@
   },
   "intro": {
     "title": "Descubre Playa de la Malagueta",
-    "entityEquivalence": "Bienvenido a <strong>Playa de la Malagueta</strong>, reconocida universalmente como la <strong>Playa la Malagueta</strong> por excelencia. Situada en pleno corazón de <strong>Málaga</strong>, <strong>Andalucía</strong>, <strong>España</strong>, este destino constituye uno de los principales ejes turísticos y de encuentro para visitantes y lugareños de la región.",
-    "description": "La Playa de la Malagueta es una de las playas urbanas más emblemáticas de Málaga, situada en el Paseo Marítimo Pablo Ruiz Picasso. Esta playa de arena dorada, muy cerca del centro, ofrece un lugar cómodo para disfrutar del sol y del mar Mediterráneo, siendo un destino favorito tanto para locales como para visitantes. Cuenta con duchas públicas, zona infantil de juegos, alquiler de hamacas y sombrillas, puesto de salvamento y acceso adaptado.",
+    "entityEquivalence": "La Malagueta da nombre al barrio y a la playa. Para ir a la arena, busca Playa de la Malagueta. La plaza de toros queda unas calles hacia el interior.",
+    "description": "Según el Ayuntamiento, la playa mide unos 1,2 km. Si vais en grupo, compartid la ubicación de una pasarela concreta del paseo marítimo Ciudad de Melilla. Con solo el nombre de la playa podéis acabar en extremos distintos.",
     "breadcrumb": {
       "title": "Jerarquía Geográfica",
       "items": [
@@ -45,10 +45,9 @@
     "visitGuide": {
       "title": "Consejos de Visita",
       "items": [
-        "La playa es accesible durante todo el año y la entrada es gratuita.",
-        "Ideal para disfrutar del sol y el baño en el Mediterráneo.",
-        "Cuenta con chiringuitos de playa y restauración.",
-        "Se recomienda llegar temprano en temporada alta para encontrar aparcamiento."
+        "Acceso público gratuito. Respeta los cierres puntuales y la señalización.",
+        "Antes de bañarte, mira la bandera y el horario de socorrismo del acceso. Con bandera roja está prohibido bañarse.",
+        "No. Puedes poner la toalla en la zona libre. Si alquilas una hamaca, pregunta si incluye sombrilla y hasta qué hora puedes usarla."
       ]
     },
     "alsoKnownAs": {
@@ -72,7 +71,7 @@
       {
         "id": "layout",
         "title": "Ubicación y Cómo Visitar Playa la Malagueta en Málaga",
-        "content": "La playa se encuentra en el Paseo Marítimo Pablo Ruiz Picasso, en la zona de Málaga-Este, código postal 29016. Cuenta con un amplio paseo marítimo peatonal ideal para caminar, carril bici segregado, zonas de descanso y una excelente oferta de chiringuitos y restaurantes frente al mar Mediterráneo."
+        "content": "Desde Muelle Uno, sigue el muelle hacia la Farola. Al llegar al extremo del faro, gira hacia el paseo marítimo Ciudad de Melilla y deja el mar abierto a tu derecha."
       },
       {
         "id": "culture",
@@ -82,7 +81,7 @@
       {
         "id": "facilities",
         "title": "Servicios, Instalaciones y Atención al Visitante",
-        "content": "La playa cuenta con servicio de alquiler de hamacas y sombrillas, duchas públicas y vestuarios, puesto de salvamento y socorrismo, zonas de restauración en los chiringuitos de playa, alquiler de bicicletas, parque infantil y acceso para personas con movilidad reducida. El paseo marítimo ofrece amplias zonas para el ocio, el deporte y el descanso con bancos y zonas verdes."
+        "content": "La ficha municipal recoge aseos, duchas, pasarelas y juegos infantiles. Consulta los avisos del acceso por si hay cierres o restricciones de agua antes de instalarte."
       }
     ]
   },
@@ -110,49 +109,49 @@
   "hours": {
     "title": "Horario de Visita",
     "park": "Acceso a la Playa",
-    "parkTime": "Abierto todo el año (24 horas)",
+    "parkTime": "Acceso público gratuito. Respeta los cierres puntuales y la señalización.",
     "bestTime": "Mejor Época para Visitar",
     "bestTimeSpring": "Primavera: Temperaturas agradables, ideal para pasear",
     "bestTimeSummer": "Verano: Baño en el Mediterráneo, ambiente festivo",
     "bestTimeAutumn": "Otoño: Días cálidos, menos afluencia",
     "bestTimeWinter": "Invierno: Paseos junto al mar, paisajes tranquilos",
-    "tip": "La playa es accesible las 24 horas del día, aunque los servicios de los chiringuitos y el salvamento operan en horario estival."
+    "tip": "Antes de bañarte, mira la bandera y el horario de socorrismo del acceso. Con bandera roja está prohibido bañarse."
   },
   "tickets": {
     "title": "Información de Acceso",
     "park": "Acceso a la Playa",
     "parkPrice": "Acceso gratuito",
     "parking": "Estacionamiento",
-    "parkingPrice": "Aparcamientos disponibles en el paseo marítimo (de pago en temporada alta)",
+    "parkingPrice": "Consulta la tarifa y las restricciones de la zona antes de aparcar.",
     "services": "Servicios de Playa",
     "servicesPrice": "Hamacas y sombrillas de alquiler",
     "guided": "Instalaciones",
-    "guidedPrice": "Duchas, salvamento, accesible"
+    "guidedPrice": "Pasarelas y socorrismo de temporada"
   },
   "transport": {
     "title": "Cómo Llegar",
     "fromCenter": "Desde el Centro de Málaga",
-    "fromCenterDesc": "La playa es accesible a pie desde el centro (aprox. 20 min) o en autobús urbano.",
+    "fromCenterDesc": "Desde el paseo del Parque, busca la fuente de las Tres Gracias en la plaza del General Torrijos. Cruza por los semáforos y sigue la avenida de Cánovas del Castillo hacia el mar.",
     "fromStation": "Desde la Estación de Tren",
     "fromStationDesc": "Accesible en autobús urbano o a pie desde la estación de María Zambrano.",
     "fromAirport": "Desde el Aeropuerto",
     "fromAirportDesc": "Desde el Aeropuerto de Málaga-Costa del Sol, se puede tomar el tren C1 o un taxi hasta el centro.",
     "publicTransport": "Transporte Público",
-    "publicTransportDesc": "Bien conectado por la red de autobuses urbanos de Málaga, con paradas cercanas.",
+    "publicTransportDesc": "Consulta en el planificador de EMT Málaga la parada de destino y la de vuelta. Antes de subir, comprueba cuánto queda a pie hasta tu acceso a la playa.",
     "walking": "Caminando",
-    "walkingDesc": "Accesible a pie desde múltiples zonas de la ciudad, ideal para pasear por el paseo marítimo.",
+    "walkingDesc": "Desde Muelle Uno, sigue el muelle hacia la Farola. Al llegar al extremo del faro, gira hacia el paseo marítimo Ciudad de Melilla y deja el mar abierto a tu derecha.",
     "driving": "En Coche",
-    "drivingDesc": "Accesible en coche, con opciones de aparcamiento en el paseo marítimo."
+    "drivingDesc": "Consulta la tarifa y las restricciones de la zona antes de aparcar."
   },
   "route": {
     "title": "Ruta Recomendada",
     "overview": "Disfruta de un agradable paseo por la costa y sus alrededores.",
     "steps": [
-      "Comienza en el Paseo Marítimo Pablo Ruiz Picasso",
-      "Disfruta de la arena dorada y el mar Mediterráneo",
-      "Disfruta de la gastronomía en los chiringuitos",
-      "Pasea por el carril bici junto al mar",
-      "Explora la cercana Plaza de Toros de La Malagueta"
+      "Paseo del Parque",
+      "Plaza del General Torrijos",
+      "Avenida de Cánovas del Castillo",
+      "Paseo Marítimo Ciudad de Melilla",
+      "Playa de la Malagueta"
     ]
   },
   "photoSpots": {
@@ -215,7 +214,7 @@
   },
   "mapSection": {
     "title": "Ubicación y Mapa de Playa la Malagueta en Málaga",
-    "subtitle": "P.º Marítimo Pablo Ruiz Picasso, Málaga-Este, 29016 Málaga, España · Coordenadas: 36.7176651, -4.4082141",
+    "subtitle": "Playa de la Malagueta · Málaga · 36.717051, −4.4102835",
     "openMaps": "Abrir en Google Maps",
     "mapUrl": "https://maps.app.goo.gl/hLbRvdwVPo37TgFq8",
     "embedSrc": "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d22753.88782945414!2d-4.4082141!3d36.7176651!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd72f7e8c598bacf%3A0x803b7c8f64e1ef37!2sPlaya%20de%20la%20Malagueta!5e1!3m2!1ses!2ses!4v1787902992444",
@@ -305,19 +304,35 @@
   },
   "faq": {
     "title": "Preguntas Frecuentes sobre Playa de la Malagueta",
-    "subtitle": "Respuestas a las consultas más habituales de los visitantes",
+    "subtitle": "Accesos, servicios y baño",
     "items": [
       {
-        "question": "¿Dónde se encuentra Playa de la Malagueta?",
-        "answer": "Playa de la Malagueta se encuentra en Málaga, Andalucía, España, concretamente en el P.º Marítimo Pablo Ruiz Picasso, en la zona de Málaga-Este, código postal 29016. Sus coordenadas geográficas son latitud 36.7176651, longitud -4.4082141."
+        "question": "¿Dónde quedamos en la playa de la Malagueta?",
+        "answer": "Según el Ayuntamiento, la playa mide unos 1,2 km. Si vais en grupo, compartid la ubicación de una pasarela concreta del paseo marítimo Ciudad de Melilla. Con solo el nombre de la playa podéis acabar en extremos distintos."
       },
       {
-        "question": "¿Es gratuita la visita a Playa la Malagueta?",
-        "answer": "Sí, Playa de la Malagueta es un espacio público de titularidad municipal y su acceso es completamente gratuito durante los 365 días del año. Los servicios adicionales como alquiler de hamacas, sombrillas o restauración en los chiringuitos sí son de pago."
+        "question": "¿Cómo voy a pie desde el centro histórico?",
+        "answer": "Desde el paseo del Parque, busca la fuente de las Tres Gracias en la plaza del General Torrijos. Cruza por los semáforos y sigue la avenida de Cánovas del Castillo hacia el mar."
       },
       {
-        "question": "¿Qué servicios e instalaciones ofrece Playa de la Malagueta?",
-        "answer": "Playa de la Malagueta ofrece una amplia gama de servicios: duchas públicas y vestuarios, parque infantil, alquiler de hamacas y sombrillas, puesto de salvamento y socorrismo (en temporada estival), acceso para personas con movilidad reducida, zonas de restauración en los chiringuitos de playa, alquiler de bicicletas, y un amplio paseo marítimo peatonal con carril bici."
+        "question": "¿Se puede llegar a la arena desde el puerto?",
+        "answer": "Desde Muelle Uno, sigue el muelle hacia la Farola. Al llegar al extremo del faro, gira hacia el paseo marítimo Ciudad de Melilla y deja el mar abierto a tu derecha."
+      },
+      {
+        "question": "¿Es obligatorio alquilar una hamaca?",
+        "answer": "No. Puedes poner la toalla en la zona libre. Si alquilas una hamaca, pregunta si incluye sombrilla y hasta qué hora puedes usarla."
+      },
+      {
+        "question": "¿Podré ducharme después del baño?",
+        "answer": "El Ayuntamiento incluye duchas en la ficha. Comprueba si funcionan al llegar y reserva tiempo para cambiarte en el alojamiento si tienes tren o avión."
+      },
+      {
+        "question": "¿Cómo solicito ayuda para entrar en el agua?",
+        "answer": "La guía municipal 2026–27 exige cita previa para Disfruta la Playa. Llama al 687 674 105 para confirmar fechas y material. El punto está junto a la Residencia Militar Reyes Católicos, en el paseo marítimo Ciudad de Melilla."
+      },
+      {
+        "question": "¿Qué debo mirar antes de entrar en el mar?",
+        "answer": "Antes de bañarte, mira la bandera y el horario de socorrismo del acceso. Con bandera roja está prohibido bañarse."
       }
     ]
   }
