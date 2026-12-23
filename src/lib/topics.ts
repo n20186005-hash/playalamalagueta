@@ -1,5 +1,6 @@
 import { beachTopics } from './topic-data-beach';
 import { foodTopics } from './topic-data-food';
+import muelleUnoGuide from './muelle-uno-guide.json';
 import { nearbyTopics } from './topic-data-nearby';
 import { itineraryTopics } from './topic-data-itinerary';
 import { compareTopics } from './topic-data-compare';
@@ -55,8 +56,21 @@ export function getTopic(slug: string): TopicEntry | undefined {
 export function topicContent(slug: string, locale: Locale): TopicLocaleContent | undefined {
   const entry = TOPICS[slug];
   if (!entry) return undefined;
-  if (locale === 'zh') return entry.zh ?? entry.es;
-  return entry[locale];
+  const original = locale === 'zh' ? entry.zh ?? entry.es : entry[locale];
+  if (slug !== 'muelle-uno') return original;
+
+  const guide = muelleUnoGuide[locale];
+  return {
+    ...original,
+    ...guide,
+    intro: `${original.intro} ${guide.intro}`,
+    sections: guide.sections.map((section) => {
+      const existing = original.sections.find(({ id }) => id === section.id);
+      return { ...section, content: existing ? `${existing.content}\n\n${section.content}` : section.content };
+    }),
+    faq: [...original.faq, ...guide.faq],
+    updated: { en: 'December 2026', es: 'Diciembre de 2026', zh: '2026 年 12 月' }[locale],
+  };
 }
 
 export function topicSlugsForLocale(_locale: Locale): string[] {

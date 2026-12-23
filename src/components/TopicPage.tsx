@@ -175,6 +175,30 @@ export default function TopicPage({ locale, slug, entry, content }: Props) {
                       {para}
                     </p>
                   ))}
+                  {section.items && (
+                    <ol className="mt-5 space-y-4">
+                      {section.items.map((item, index) => (
+                        <li key={item.title} className="rounded-xl border border-[var(--border-color)] bg-[var(--bg-secondary)] p-4 sm:p-5">
+                          <h3 className="font-display text-xl font-semibold text-[var(--text-primary)]">
+                            {index + 1}. {item.title}
+                          </h3>
+                          <p className="mt-2">{item.content}</p>
+                          {item.link && (
+                            <a className="mt-2 inline-block text-sm underline" href={item.link.href}>
+                              {item.link.label}
+                            </a>
+                          )}
+                        </li>
+                      ))}
+                    </ol>
+                  )}
+                  {section.links && (
+                    <ul className="mt-3 flex flex-wrap gap-x-6 gap-y-2 text-sm">
+                      {section.links.map(({ href, label }) => (
+                        <li key={href}><a className="underline" href={href}>{label}</a></li>
+                      ))}
+                    </ul>
+                  )}
                 </div>
               </div>
             ))}

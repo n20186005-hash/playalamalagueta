@@ -9,7 +9,13 @@ export type CategoryKey =
   | 'itinerary'
   | 'compare';
 
-export type TopicSection = { id: string; title: string; content: string };
+export type TopicSection = {
+  id: string;
+  title: string;
+  content: string;
+  items?: { title: string; content: string; link?: { href: string; label: string } }[];
+  links?: { href: string; label: string }[];
+};
 export type TopicFaq = { question: string; answer: string };
 
 export type TopicLocaleContent = {

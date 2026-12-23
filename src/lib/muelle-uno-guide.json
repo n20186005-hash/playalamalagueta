@@ -1,0 +1,650 @@
+{
+  "en": {
+    "sections": [
+      {
+        "id": "what",
+        "title": "Why walk Málaga’s eastern harbour?",
+        "links": [
+          {
+            "href": "https://www.puertomalaga.com/es/puerto-ciudad/",
+            "label": "Port Authority: the two quays"
+          },
+          {
+            "href": "https://junqueraarquitectos.com/projects-archive/integracion-del-puerto-en-la-ciudad-de-malaga-el-palmeral-de-las-sorpresas/",
+            "label": "Palmeral architects"
+          }
+        ],
+        "content": "Muelle Uno occupies the quay that leads toward La Farola. Muelle Dos runs beside Paseo de los Curas and contains the Palmeral de las Sorpresas. The two meet by the Pompidou cube. From the old town, the Palmeral is the approach to Muelle Uno.\n\nThe Port Authority traces this public waterfront to the port-city plan approved in 1998. The Palmeral opened to visitors in 2011. The eastern waterfront opened up while Málaga remained a working port. Notice the contrast between the shaded public edge and the passenger and boating activity across the water."
+      },
+      {
+        "id": "culture",
+        "title": "Five stops from the city to the sea",
+        "links": [
+          {
+            "href": "https://centrepompidou-malaga.eu/nosotros/",
+            "label": "Pompidou: the cube and the museum"
+          },
+          {
+            "href": "https://www.puertomalaga.com/es/la-farola/",
+            "label": "Port Authority: La Farola"
+          }
+        ],
+        "content": "Keep these in order from Plaza de la Marina, or start at stop 2 from the beach side.",
+        "items": [
+          {
+            "title": "Walk under the Palmeral’s white canopy",
+            "content": "From Plaza de la Marina follow the water along Muelle Dos. Junquera Arquitectos designed the repeating canopy and planted promenade as part of the pedestrian link between Calle Larios and the harbour. Pause where the roof frames the basin.",
+            "link": {
+              "href": "https://www.google.com/maps/search/?api=1&query=Palmeral+de+las+Sorpresas%2C+Muelle+Dos%2C+M%C3%A1laga%2C+Espa%C3%B1a",
+              "label": "Palmeral de las Sorpresas on the map"
+            }
+          },
+          {
+            "title": "Find the Pompidou cube at the turn",
+            "content": "Use the coloured glass cube to find the junction of the two quays. Daniel Buren’s intervention marks the museum, which opened in 2015 as the first Centre Pompidou outside France. See the cube from outside on the free walk, or check the museum’s programme and admission before going downstairs.",
+            "link": {
+              "href": "/en/centre-pompidou",
+              "label": "Centre Pompidou Málaga guide"
+            }
+          },
+          {
+            "title": "Follow the marina level of Muelle Uno",
+            "content": "From the cube, travel toward La Farola along the restaurant and shop level beside the moored boats. The upper Paseo de la Farola runs in the same direction. Use the upper walk for a through route or the lower level for a meal and a marina view.",
+            "link": {
+              "href": "https://www.google.com/maps/search/?api=1&query=Muelle+Uno%2C+Paseo+del+Muelle+Uno%2C+Puerto+de+M%C3%A1laga%2C+Espa%C3%B1a",
+              "label": "Muelle Uno marina on the map"
+            }
+          },
+          {
+            "title": "Stop outside La Farola",
+            "content": "The lighthouse opened in 1817 and was designed by naval engineer Joaquín María Pery y Guzmán. Look back toward the city from public pavement. Plan an exterior stop and follow signs where public routes diverge from terminal or port operations.",
+            "link": {
+              "href": "/en/la-farola",
+              "label": "La Farola guide"
+            }
+          },
+          {
+            "title": "Finish on the La Malagueta seafront",
+            "content": "Near the lighthouse follow the public route toward Paseo Marítimo Ciudad de Melilla. You move from the sheltered harbour basin to the open beach. Stay on the paved promenade for an easy return or continue east along the beachfront.",
+            "link": {
+              "href": "/en/getting-here",
+              "label": "Walking directions to La Malagueta"
+            }
+          }
+        ]
+      },
+      {
+        "id": "experiences",
+        "title": "Harbour food, photography and sailing",
+        "links": [
+          {
+            "href": "/en/muelle-uno-restaurants",
+            "label": "Muelle Uno restaurant guide"
+          }
+        ],
+        "content": "For a meal, choose between a marina terrace on the lower level and a beachside chiringuito after the lighthouse. Check each business’s own hours. For photographs, compare the white ribs of the Palmeral with the glass cube, then turn back from La Farola for a harbour skyline. Keep the walking route clear while stopping for a picture.\n\nFor a view of the coast from water level, the optional Mundo Marino sailing is the paid activity in the card above. Use the departure and meeting details on your confirmation. If you only want the port, museum exterior and beach, the free walk already covers all three."
+      },
+      {
+        "id": "visit",
+        "title": "Two ways to plan the walk",
+        "links": [
+          {
+            "href": "/en/parque-de-malaga",
+            "label": "Walk back via Parque de Málaga"
+          },
+          {
+            "href": "/en/la-farola",
+            "label": "La Farola guide"
+          }
+        ],
+        "content": "Short outing: begin at the cube, walk the marina to La Farola, then choose the beach promenade or double back beside the boats. Start at Plaza de la Marina instead if the canopy is a priority.\n\nHalf day: start at Calle Larios, follow the Palmeral to the cube, then fit in either a museum visit or a fixed sailing departure. End at the beach or come back through Paseo del Parque on the city side. Allow a separate buffer for any ship boarding deadline."
+      },
+      {
+        "id": "timing",
+        "title": "When to go",
+        "links": [
+          {
+            "href": "https://www.aemet.es/es/eltiempo/prediccion/playas/la-malagueta-2906707",
+            "label": "AEMET: La Malagueta beach forecast"
+          },
+          {
+            "href": "/en/best-time-to-visit",
+            "label": "Seasonal beach guide"
+          }
+        ],
+        "content": "In summer, plan the exposed lighthouse and beach stretches for morning or later in the day, and put a meal or the museum in the hotter part of the afternoon. In the shorter winter days, do the lighthouse first if a daylight photo matters. In any season, check AEMET’s beach forecast for wind before planning a boat outing or a long exposed walk."
+      },
+      {
+        "id": "transport",
+        "title": "Getting there from the centre, airport or cruise terminal",
+        "links": [
+          {
+            "href": "https://www.puertomalaga.com/es/accesos/",
+            "label": "Port Authority: terminal access"
+          },
+          {
+            "href": "https://www.renfe.com/content/dam/renfe/es/Viajeros/Secciones/Cercanias/Mapas/2025/Mapa_Malaga_Cercanias.pdf",
+            "label": "Renfe: map of the C1 route"
+          },
+          {
+            "href": "/en/airport-to-malagueta",
+            "label": "Airport-to-beach guide"
+          }
+        ],
+        "content": "From Calle Larios go toward Plaza de la Marina and use the signed public entrance to reach the Palmeral. From the airport, take Renfe C1 toward Málaga-Centro Alameda. From that station, cross the Guadalmedina toward the centre and follow Alameda Principal east to Plaza de la Marina.\n\nCruise passengers should follow signs for their actual berth. The Port Authority describes a public bus linking the eastern terminals with Plaza de la Marina when a ship berths at Levante. Check the port’s current arrangements and your ship’s all-aboard time before relying on it."
+      },
+      {
+        "id": "practical",
+        "title": "Before leaving",
+        "links": [
+          {
+            "href": "https://centrepompidou-malaga.eu/visita/",
+            "label": "Museum hours and admission"
+          },
+          {
+            "href": "https://www.muelleuno.com/centro-comercial-malaga/",
+            "label": "Muelle Uno directory"
+          },
+          {
+            "href": "https://www.malaga.eu/la-ciudad/playas/la-malagueta/",
+            "label": "City information on La Malagueta"
+          }
+        ],
+        "content": "Save two map pins: Plaza de la Marina for the old-town entrance and the Pompidou cube for the corner between the quays. Check the museum’s own visit page or the individual business directory for hours; a free walk does not include museum admission or a boat trip. On a windy day, move the beach section to later or shorten it at the cube."
+      },
+      {
+        "id": "duration",
+        "title": "How much time to set aside",
+        "content": "Set aside 45–60 minutes for a paced walk with photo stops, or two to three hours if you want a meal, beach time or just one scheduled activity. These are planning allowances. Add time for the museum programme or sailing check-in rather than trying to fit both into a short stop."
+      },
+      {
+        "id": "worth",
+        "title": "Is Muelle Uno worth including?",
+        "links": [
+          {
+            "href": "/en/getting-here",
+            "label": "Direct walking routes to La Malagueta"
+          }
+        ],
+        "content": "Yes if you want an outdoor link between the city centre and beach, or one walk that pairs a working harbour with contemporary architecture. If the beach is the only goal, use the existing direct beach directions. With a pram or limited walking time, pick one level of the quay and use the cube as your meeting and turnaround point."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Which entrance should I use from Calle Larios?",
+        "answer": "Walk south to Plaza de la Marina and enter the harbour there. You reach Muelle Dos first and then turn at the cube toward Muelle Uno."
+      },
+      {
+        "question": "Can I visit the promenade without paying?",
+        "answer": "Yes. Both quays, the exterior of the cube and the public beach are free to visit. For the Pompidou exhibitions, standard admission is €4 for the temporary show, €7 for the semi-permanent exhibition or €9 for both. The museum admits everyone free on Sundays from 16:00 until closing, with last entry 30 minutes before closing. Admission is also free for eligible visitors, including under-18s, people with accredited disabilities, European Youth Card holders and people officially registered as unemployed. See the museum’s visitor page for the full list and group rules. Meals, parking and sailing are separate."
+      },
+      {
+        "question": "Are Muelle Uno and the Palmeral the same?",
+        "answer": "The Palmeral occupies Muelle Dos, alongside Paseo de los Curas. Muelle Uno continues from the cube toward La Farola."
+      },
+      {
+        "question": "Can I see the Pompidou cube without entering the museum?",
+        "answer": "Yes. The coloured glass cube is visible from the public waterfront. Check the museum’s own visit page if you want to go inside."
+      },
+      {
+        "question": "Can I climb La Farola?",
+        "answer": "Plan to see it from outside. Check any specific advertised opening with the Port Authority before planning around indoor access."
+      },
+      {
+        "question": "Where should we meet if we arrive separately?",
+        "answer": "Send a pin for the Pompidou cube and specify the street-level side. Muelle Uno has two levels and a generic dock pin can separate your group."
+      },
+      {
+        "question": "How do I make this walk shorter with children?",
+        "answer": "Start at the cube, stay on one level, then choose either the boats or the beach. Use the cube as a clear point to regroup."
+      },
+      {
+        "question": "What if it rains on our visit?",
+        "answer": "Check whether the Pompidou is open that day. If you go inside, leave the exposed stretch to La Farola until the rain eases."
+      },
+      {
+        "question": "Is the sailing tour a transfer to the beach?",
+        "answer": "No. It is an optional bay sightseeing trip from Muelle Uno. Walk to La Malagueta from the headland if your destination is the sand."
+      },
+      {
+        "question": "Do shops and restaurants share one opening time?",
+        "answer": "Check the venue you plan to use in Muelle Uno’s own directory. Museum sessions and sailing departures are managed separately."
+      }
+    ],
+    "title": "Muelle Uno, Málaga: harbour walk, lighthouse and beach",
+    "description": "Walk from Málaga’s old town through Muelle Dos to Muelle Uno, the Pompidou, La Farola and La Malagueta. Compare a free walk with a bay sailing trip.",
+    "intro": "Start at Plaza de la Marina for both quays, or at the colourful Pompidou cube if you only have time for the lighthouse and beach. The whole outdoor walk can be done without buying a ticket."
+  },
+  "es": {
+    "sections": [
+      {
+        "id": "what",
+        "title": "Por qué recorrer el puerto oriental de Málaga",
+        "links": [
+          {
+            "href": "https://www.puertomalaga.com/es/puerto-ciudad/",
+            "label": "Autoridad Portuaria: los dos muelles"
+          },
+          {
+            "href": "https://junqueraarquitectos.com/projects-archive/integracion-del-puerto-en-la-ciudad-de-malaga-el-palmeral-de-las-sorpresas/",
+            "label": "Arquitectos del Palmeral"
+          }
+        ],
+        "content": "Muelle Uno ocupa el brazo que lleva hacia la Farola. Muelle Dos discurre junto al paseo de los Curas y alberga el Palmeral de las Sorpresas. Los dos se encuentran a la altura del cubo del Pompidou. Desde el centro histórico, el Palmeral es la forma más clara de llegar a Muelle Uno.\n\nLa Autoridad Portuaria sitúa la transformación de este frente marítimo en el Plan Especial aprobado en 1998. En 2011 abrió el Palmeral. La ciudad ganó espacio público sin que el puerto dejara de funcionar. Fíjate en el contraste entre el paseo a la sombra y la actividad de pasajeros y embarcaciones al otro lado del agua."
+      },
+      {
+        "id": "culture",
+        "title": "Cinco paradas del centro al mar",
+        "links": [
+          {
+            "href": "https://centrepompidou-malaga.eu/nosotros/",
+            "label": "Pompidou: el cubo y el museo"
+          },
+          {
+            "href": "https://www.puertomalaga.com/es/la-farola/",
+            "label": "Autoridad Portuaria: la Farola"
+          }
+        ],
+        "content": "Sigue el orden desde la plaza de la Marina o empieza en la segunda parada si vienes desde la playa.",
+        "items": [
+          {
+            "title": "Camina bajo la pérgola blanca del Palmeral",
+            "content": "Entra desde la plaza de la Marina y sigue el agua por Muelle Dos. Junquera Arquitectos proyectó la cubierta de módulos repetidos y el paseo ajardinado como parte de la conexión peatonal entre la calle Larios y el puerto. Detente donde la pérgola enmarca la dársena.",
+            "link": {
+              "href": "https://www.google.com/maps/search/?api=1&query=Palmeral+de+las+Sorpresas%2C+Muelle+Dos%2C+M%C3%A1laga%2C+Espa%C3%B1a",
+              "label": "Palmeral de las Sorpresas en el mapa"
+            }
+          },
+          {
+            "title": "Encuentra el cubo del Pompidou en el giro",
+            "content": "El cubo de vidrio de colores señala el encuentro de los muelles. La intervención de Daniel Buren identifica el primer Centre Pompidou fuera de Francia, inaugurado en 2015. Puedes verlo desde el paseo gratuito. Para entrar, consulta la programación y las condiciones de acceso.",
+            "link": {
+              "href": "/es/centre-pompidou",
+              "label": "Guía del Centre Pompidou Málaga"
+            }
+          },
+          {
+            "title": "Recorre el nivel de la marina en Muelle Uno",
+            "content": "Desde el cubo, avanza hacia la Farola por el nivel de los restaurantes y tiendas, junto a las embarcaciones amarradas. El paseo de la Farola, en la parte alta, sigue el mismo rumbo. Escoge arriba si vas de paso o baja para comer o mirar la marina.",
+            "link": {
+              "href": "https://www.google.com/maps/search/?api=1&query=Muelle+Uno%2C+Paseo+del+Muelle+Uno%2C+Puerto+de+M%C3%A1laga%2C+Espa%C3%B1a",
+              "label": "Marina de Muelle Uno en el mapa"
+            }
+          },
+          {
+            "title": "Haz una parada exterior junto a la Farola",
+            "content": "El faro, obra del ingeniero de la Armada Joaquín María Pery y Guzmán, se inauguró en 1817. Mira hacia la ciudad desde la acera pública. Cuenta con verlo por fuera y respeta las señales que separan el paseo de las zonas de terminales y trabajo portuario.",
+            "link": {
+              "href": "/es/la-farola",
+              "label": "Guía de la Farola"
+            }
+          },
+          {
+            "title": "Acaba en el paseo marítimo de la Malagueta",
+            "content": "Junto al faro, busca la salida peatonal hacia el paseo marítimo Ciudad de Melilla. Dejas la dársena resguardada y te asomas a la playa abierta. Quédate en el paseo pavimentado para volver con facilidad o continúa por el litoral hacia el este.",
+            "link": {
+              "href": "/es/getting-here",
+              "label": "Ruta a pie a la playa de la Malagueta"
+            }
+          }
+        ]
+      },
+      {
+        "id": "experiences",
+        "title": "Comer junto al agua, hacer fotos o salir a navegar",
+        "links": [
+          {
+            "href": "/es/muelle-uno-restaurants",
+            "label": "Guía de restaurantes de Muelle Uno"
+          }
+        ],
+        "content": "Para comer, decide entre una terraza del nivel inferior con vistas a la marina y un chiringuito después del faro. Comprueba el horario del local. Para fotografiar, compara las costillas blancas del Palmeral con el cubo de vidrio y vuelve la cámara hacia la ciudad desde la Farola. Haz las paradas sin bloquear el paso.\n\nSi te apetece ver la costa desde el agua, la salida de Mundo Marino de la tarjeta anterior es la opción de pago. Revisa en la confirmación el embarque y el punto de encuentro. El paseo gratuito basta para ver el puerto, el exterior del museo y la playa."
+      },
+      {
+        "id": "visit",
+        "title": "Dos formas de organizar el recorrido",
+        "links": [
+          {
+            "href": "/es/parque-de-malaga",
+            "label": "Regreso por el Parque de Málaga"
+          },
+          {
+            "href": "/es/la-farola",
+            "label": "Guía de la Farola"
+          }
+        ],
+        "content": "Paseo corto: sal del cubo, recorre la marina hasta la Farola y elige entre seguir por la playa o regresar junto a los barcos. Si te interesa especialmente la pérgola, empieza en la plaza de la Marina.\n\nMedia jornada: baja por la calle Larios, cruza el Palmeral y, al llegar al cubo, encaja una visita al museo o una salida en catamarán con hora fija. Acaba en la playa o vuelve por el paseo del Parque, en el lado de la ciudad. Si viajas en crucero, deja un margen aparte para regresar al barco."
+      },
+      {
+        "id": "timing",
+        "title": "Cuándo ir",
+        "links": [
+          {
+            "href": "https://www.aemet.es/es/eltiempo/prediccion/playas/la-malagueta-2906707",
+            "label": "AEMET: previsión de la playa de la Malagueta"
+          },
+          {
+            "href": "/es/best-time-to-visit",
+            "label": "Guía de la playa por temporadas"
+          }
+        ],
+        "content": "En verano, reserva la mañana o la última parte del día para los tramos expuestos del faro y la playa. Deja una comida o el museo para las horas de más calor. En invierno, haz primero el faro si quieres fotografiarlo con luz. En cualquier estación, revisa el viento en la previsión de playas de AEMET antes de navegar o caminar por las zonas más expuestas."
+      },
+      {
+        "id": "transport",
+        "title": "Cómo llegar desde el centro, el aeropuerto y el crucero",
+        "links": [
+          {
+            "href": "https://www.puertomalaga.com/es/accesos/",
+            "label": "Autoridad Portuaria: accesos a las terminales"
+          },
+          {
+            "href": "https://www.renfe.com/content/dam/renfe/es/Viajeros/Secciones/Cercanias/Mapas/2025/Mapa_Malaga_Cercanias.pdf",
+            "label": "Renfe: mapa de la línea C1"
+          },
+          {
+            "href": "/es/airport-to-malagueta",
+            "label": "Guía del aeropuerto a la playa"
+          }
+        ],
+        "content": "Desde calle Larios, sigue hasta la plaza de la Marina y usa la entrada peatonal señalizada al Palmeral. Desde el aeropuerto, toma la C1 de Renfe hacia Málaga-Centro Alameda. Allí cruza el Guadalmedina hacia el centro y sigue al este por la Alameda Principal hasta la plaza de la Marina.\n\nSi viajas en crucero, comprueba en qué muelle atracas. La Autoridad Portuaria informa de un autobús público a la plaza de la Marina cuando hay un barco atracado en las terminales de Levante. Revisa el servicio del día y la hora de regreso indicada por tu naviera."
+      },
+      {
+        "id": "practical",
+        "title": "Qué mirar antes de salir",
+        "links": [
+          {
+            "href": "https://centrepompidou-malaga.eu/visita/",
+            "label": "Horarios y entradas del museo"
+          },
+          {
+            "href": "https://www.muelleuno.com/centro-comercial-malaga/",
+            "label": "Directorio de Muelle Uno"
+          },
+          {
+            "href": "https://www.malaga.eu/la-ciudad/playas/la-malagueta/",
+            "label": "Ficha municipal de la Malagueta"
+          }
+        ],
+        "content": "Guarda dos puntos del mapa: plaza de la Marina para entrar desde el centro y cubo del Pompidou para el cruce de los muelles. Consulta la web del museo o el directorio de cada local para conocer su horario. Pasear es gratis, pero las entradas del museo y las salidas en barco se gestionan por separado. Si sopla viento, puedes dejar la playa para más tarde o dar la vuelta en el cubo."
+      },
+      {
+        "id": "duration",
+        "title": "Cuánto tiempo dedicarle",
+        "content": "Calcula 45–60 minutos para caminar sin prisa y hacer alguna foto. Deja dos o tres horas si quieres comer, quedarte en la playa o añadir una actividad con hora. Son márgenes para organizarte: deja tiempo para la visita del museo o la presentación al embarque."
+      },
+      {
+        "id": "worth",
+        "title": "A quién le compensa pasar por Muelle Uno",
+        "links": [
+          {
+            "href": "/es/getting-here",
+            "label": "Rutas directas a pie a la Malagueta"
+          }
+        ],
+        "content": "Inclúyelo si quieres unir centro y playa al aire libre, o si te interesa ver arquitectura contemporánea en un puerto que sigue activo. Si tu objetivo es llegar a la arena, usa la guía de acceso directo a la playa. Con carrito o poco margen para caminar, escoge un solo nivel del muelle y usa el cubo como cita y punto de vuelta."
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Por dónde entro desde la calle Larios?",
+        "answer": "Baja a la plaza de la Marina y entra al puerto por allí. Primero llegarás a Muelle Dos, y junto al cubo podrás girar hacia Muelle Uno."
+      },
+      {
+        "question": "¿Se puede recorrer el paseo sin gastar?",
+        "answer": "Sí. Pasear por ambos muelles, ver el cubo por fuera y llegar a la playa pública es gratis. Para visitar el Pompidou, la tarifa general es de 4 € para la exposición temporal, 7 € para la semipermanente o 9 € para las dos. Los domingos el museo es gratuito para todo el público desde las 16:00 hasta el cierre, con última entrada 30 minutos antes de cerrar. También entran gratis los colectivos que cumplen los requisitos, entre ellos menores de 18 años, personas con discapacidad acreditada, titulares del Carné Joven Europeo y personas en situación oficial de desempleo. Consulta la lista completa y las condiciones para grupos en la página de visita del museo. Comidas, aparcamiento y barco se gestionan por separado."
+      },
+      {
+        "question": "¿Son lo mismo el Palmeral y Muelle Uno?",
+        "answer": "El Palmeral está en Muelle Dos, junto al paseo de los Curas. Muelle Uno sigue desde el cubo hacia la Farola."
+      },
+      {
+        "question": "¿Se ve el cubo sin entrar en el Pompidou?",
+        "answer": "Sí. El cubo de vidrio se ve desde el paseo público. Para visitar el interior, consulta la página de visitas del museo."
+      },
+      {
+        "question": "¿Puedo subir a la Farola?",
+        "answer": "Planifica una parada exterior. Confirma con el Puerto cualquier apertura concreta antes de contar con una visita interior."
+      },
+      {
+        "question": "¿Dónde quedamos si llegamos por separado?",
+        "answer": "Envía la ubicación del cubo del Pompidou y especifica el lado a nivel de calle. En Muelle Uno hay dos niveles y un punto genérico puede llevar al grupo a lugares distintos."
+      },
+      {
+        "question": "¿Cómo acorto el recorrido si voy con niños?",
+        "answer": "Empieza en el cubo, mantente en un nivel y elige entre ver las embarcaciones o seguir hasta la playa. Deja el cubo como referencia para volver a reuniros."
+      },
+      {
+        "question": "¿Qué hago si llueve?",
+        "answer": "Comprueba si abre el Pompidou ese día. Si entras, deja el tramo más expuesto hacia la Farola para cuando amaine."
+      },
+      {
+        "question": "¿El catamarán me deja en la playa?",
+        "answer": "No. Es un paseo opcional por la bahía desde Muelle Uno. Para llegar a la arena, sigue a pie por el paseo de la Malagueta."
+      },
+      {
+        "question": "¿Abren todas las tiendas y restaurantes a la misma hora?",
+        "answer": "Busca el establecimiento en el directorio de Muelle Uno. Las sesiones del museo y las salidas del catamarán tienen sus propios horarios."
+      }
+    ],
+    "title": "Muelle Uno, Málaga: paseo por el puerto, la Farola y la playa",
+    "description": "Recorre el puerto de Málaga desde el centro por Muelle Dos, el Pompidou y la Farola hasta la Malagueta. Compara el paseo gratis y la salida en catamarán.",
+    "intro": "Empieza en la plaza de la Marina para recorrer los dos muelles. Si dispones de poco tiempo y prefieres llegar al faro y a la playa, empieza en el cubo de colores del Pompidou. Todo el paseo exterior puede hacerse sin entrada."
+  },
+  "zh": {
+    "sections": [
+      {
+        "id": "what",
+        "title": "为什么值得走一趟马拉加港东岸",
+        "links": [
+          {
+            "href": "https://www.puertomalaga.com/es/puerto-ciudad/",
+            "label": "港务局：两座码头与港城规划"
+          },
+          {
+            "href": "https://junqueraarquitectos.com/projects-archive/integracion-del-puerto-en-la-ciudad-de-malaga-el-palmeral-de-las-sorpresas/",
+            "label": "棕榈步道设计方"
+          }
+        ],
+        "content": "Muelle Uno（一号码头）沿着港湾伸向灯塔。Muelle Dos（二号码头）则平行于 Paseo de los Curas，著名的棕榈步道 Palmeral de las Sorpresas 就在这里。两段在蓬皮杜彩色立方体附近相接。从老城来，先穿过棕榈步道，下一段才是一号码头。\n\n马拉加港务局把这段港城公共空间的改造追溯到 1998 年批准的专项规划，棕榈步道在 2011 年对公众开放。如今，在树荫下走路时还能看见水面另一边的客船和小艇活动，也能理解公共步道是怎样嵌进一个仍在运作的港口的。"
+      },
+      {
+        "id": "culture",
+        "title": "从老城到海边，沿路看这五站",
+        "links": [
+          {
+            "href": "https://centrepompidou-malaga.eu/nosotros/",
+            "label": "蓬皮杜中心：立方体与美术馆"
+          },
+          {
+            "href": "https://www.puertomalaga.com/es/la-farola/",
+            "label": "港务局：La Farola 灯塔"
+          }
+        ],
+        "content": "从滨海广场出发按顺序走。如果你已在马拉盖塔一带，可以先去第 2 站集合，再沿水边走。",
+        "items": [
+          {
+            "title": "走进二号码头的白色长廊",
+            "content": "从滨海广场进入港区，沿水边走进 Palmeral de las Sorpresas。Junquera Arquitectos 将白色顶棚与绿化步道纳入从拉里奥斯街通往港区的步行线路。想拍有纵深的照片，可停在能同时看见顶棚和港池的一侧。",
+            "link": {
+              "href": "https://www.google.com/maps/search/?api=1&query=Palmeral+de+las+Sorpresas%2C+Muelle+Dos%2C+M%C3%A1laga%2C+Espa%C3%B1a",
+              "label": "查看棕榈步道地图"
+            }
+          },
+          {
+            "title": "在彩色立方体处转入一号码头",
+            "content": "彩色玻璃是艺术家丹尼尔·布伦的作品，也是两个码头交界处的地标。马拉加蓬皮杜中心于 2015 年开馆，是法国以外的首家蓬皮杜中心。只拍立方体可以直接从室外经过；想看展，再查馆方当天开放和参观安排。",
+            "link": {
+              "href": "/zh/centre-pompidou",
+              "label": "马拉加蓬皮杜中心参观指南"
+            }
+          },
+          {
+            "title": "选码头下层看船，或走上层直达",
+            "content": "从立方体向灯塔走，下层沿着泊位布置了商店和餐厅；上层的 Paseo de la Farola 也往同一方向延伸。赶路可以选上层，想看船、吃饭或停下来拍港湾就选下层，没必要两层都走一遍。",
+            "link": {
+              "href": "https://www.google.com/maps/search/?api=1&query=Muelle+Uno%2C+Paseo+del+Muelle+Uno%2C+Puerto+de+M%C3%A1laga%2C+Espa%C3%B1a",
+              "label": "查看一号码头泊位一带地图"
+            }
+          },
+          {
+            "title": "到 La Farola 灯塔外回望城区",
+            "content": "灯塔由海军工程师华金·马里亚·佩里·古斯曼设计，1817 年启用。沿公共人行道走到灯塔一带，转身看港湾和城区。默认安排外观，看到通往码头作业区或邮轮区的标识时，沿公共步道走。",
+            "link": {
+              "href": "/zh/la-farola",
+              "label": "La Farola 灯塔指南"
+            }
+          },
+          {
+            "title": "从灯塔接上马拉盖塔海滨步道",
+            "content": "灯塔附近留意通往 Paseo Marítimo Ciudad de Melilla 的人行路线。转过去，视野会从港池变成开阔的海滩。想少走就留在铺装步道上，精力充足可以沿海滩继续向东。",
+            "link": {
+              "href": "/zh/getting-here",
+              "label": "步行前往马拉盖塔海滩"
+            }
+          }
+        ]
+      },
+      {
+        "id": "experiences",
+        "title": "吃饭、拍照，还是看海上视角",
+        "links": [
+          {
+            "href": "/zh/muelle-uno-restaurants",
+            "label": "一号码头餐饮指南"
+          }
+        ],
+        "content": "想在港湾边歇脚，可挑下层朝码头的露台；更想看开阔海面，就过灯塔再找海滩边的小餐馆。出发前查所选店家的时间。拍照可先用二号码头的白色顶棚做前景，在立方体拍玻璃色块，到灯塔再回望城区。停下来取景时给其他行人留出通道。\n\n想从海面看马拉盖塔海岸，可选页面上方的 Mundo Marino 双体帆船行程。预订后以确认单的集合点和出发时间为准。只想看港口、博物馆外观和海滩，免费步行已足够。"
+      },
+      {
+        "id": "visit",
+        "title": "两种走法，按手上的时间选",
+        "links": [
+          {
+            "href": "/zh/parque-de-malaga",
+            "label": "经马拉加公园走回老城"
+          },
+          {
+            "href": "/zh/la-farola",
+            "label": "La Farola 灯塔指南"
+          }
+        ],
+        "content": "短线：从立方体沿泊位走到灯塔，再决定转向海滩还是沿码头折返。白色长廊是你的重点，就改从滨海广场进港。\n\n半日：从拉里奥斯街下到滨海广场，经二号码头到立方体，只选看展或按固定时段乘船其中一项。之后到海滩，或沿靠城区的 Paseo del Parque 回老城。搭邮轮的游客应另留回船缓冲时间。"
+      },
+      {
+        "id": "timing",
+        "title": "什么时段走更舒服",
+        "links": [
+          {
+            "href": "https://www.aemet.es/es/eltiempo/prediccion/playas/la-malagueta-2906707",
+            "label": "AEMET 马拉盖塔海滩预报"
+          },
+          {
+            "href": "/zh/best-time-to-visit",
+            "label": "海滩季节指南"
+          }
+        ],
+        "content": "夏天把无遮阴的灯塔和海滩放在早上或较晚的时段，较热时去吃饭或看展。冬季日照时间短，想拍白天的灯塔就把它排在前面。无论哪个季节，准备坐船或在临海路段久走之前，可先查西班牙国家气象局 AEMET 的马拉盖塔海滩风况。"
+      },
+      {
+        "id": "transport",
+        "title": "从老城、机场或邮轮下来怎么接上步道",
+        "links": [
+          {
+            "href": "https://www.puertomalaga.com/es/accesos/",
+            "label": "港务局：邮轮码头进出"
+          },
+          {
+            "href": "https://www.renfe.com/content/dam/renfe/es/Viajeros/Secciones/Cercanias/Mapas/2025/Mapa_Malaga_Cercanias.pdf",
+            "label": "Renfe C1 线路图"
+          },
+          {
+            "href": "/zh/airport-to-malagueta",
+            "label": "机场至海滩路线"
+          }
+        ],
+        "content": "从拉里奥斯街向南走到滨海广场，按行人入口标识进入棕榈步道。从机场乘 Renfe C1 往 Málaga-Centro Alameda，下车后向市中心一侧过瓜达尔梅迪纳河，沿 Alameda Principal 向东走到滨海广场。\n\n邮轮游客先认清自己的泊位。港务局说明，Levante 东侧码头有邮轮靠泊时，有连接该处与滨海广场的公共巴士。出发前查当日安排，并用船方通知的最晚登船时间倒推返程。"
+      },
+      {
+        "id": "practical",
+        "title": "出发前确认这几件事",
+        "links": [
+          {
+            "href": "https://centrepompidou-malaga.eu/visita/",
+            "label": "博物馆开放及门票"
+          },
+          {
+            "href": "https://www.muelleuno.com/centro-comercial-malaga/",
+            "label": "一号码头官方商户目录"
+          },
+          {
+            "href": "https://www.malaga.eu/la-ciudad/playas/la-malagueta/",
+            "label": "马拉加市政府的海滩资料"
+          }
+        ],
+        "content": "地图里最好存两个点：从老城进港用滨海广场，码头交界或集合用蓬皮杜立方体。博物馆和餐饮各查自己的官方时间。散步免费，馆内参观和出海各自安排。海风较大时，可以把看海滩挪到稍后，先在立方体附近折返。"
+      },
+      {
+        "id": "duration",
+        "title": "建议留多久",
+        "content": "只走路和拍几张照片，可以留 45–60 分钟；想加一顿饭、在海滩坐一会儿，或安排一项有时间要求的活动，就留两到三小时。这是行程预算。遇到想看的展览或已订的船，按实际安排另外留出入馆或集合时间。"
+      },
+      {
+        "id": "worth",
+        "title": "哪种游客适合把一号码头排进路线",
+        "links": [
+          {
+            "href": "/zh/getting-here",
+            "label": "直达马拉盖塔海滩的步行路线"
+          }
+        ],
+        "content": "想在老城和海滩之间慢慢走，或喜欢在一条路线里看见真实港口与现代建筑，值得绕进来。如果目标只是尽快到沙滩，直接用本站的海滩路线。推婴儿车或不想走太远，可只选码头一层，从立方体出发并在这里集合折返。"
+      }
+    ],
+    "faq": [
+      {
+        "question": "从拉里奥斯街走过去，应该从哪儿进港？",
+        "answer": "往南走到滨海广场，从这里进入港区。你先走到二号码头，再在立方体处转进一号码头。"
+      },
+      {
+        "question": "去一号码头可以完全不花钱吗？",
+        "answer": "可以。逛两个码头、在室外看立方体、去公共海滩都免费。蓬皮杜中心的普通票为临时展 4 欧元、半常设展 7 欧元、两展联票 9 欧元。周日 16:00 至闭馆向所有人免费开放，最迟入馆时间为闭馆前 30 分钟。未满 18 岁、持认可的残障证明或欧洲青年卡、以及已正式登记失业的人等，也可按馆方规定免票。完整免票名单及团体规则见美术馆的参观页面。餐饮、停车和坐船另计。"
+      },
+      {
+        "question": "Palmeral de las Sorpresas 就是一号码头吗？",
+        "answer": "棕榈步道位于二号码头，紧邻 Paseo de los Curas。一号码头是从立方体一带往灯塔走的下一段。"
+      },
+      {
+        "question": "不进蓬皮杜中心也能看见彩色立方体吗？",
+        "answer": "能。玻璃立方体就在公共步道旁，外观可直接看。想入馆则查博物馆自己的参观页面。"
+      },
+      {
+        "question": "可以上 La Farola 灯塔吗？",
+        "answer": "把这里当作外观停留点即可。若看到某天有特别开放，再向港务局确认后安排行程。"
+      },
+      {
+        "question": "同行人分头到达，在哪里会合好找？",
+        "answer": "分享蓬皮杜立方体的定位，并约定在街面一侧碰头。一号码头有高低两层，只发一个笼统的码头定位可能走散。"
+      },
+      {
+        "question": "带孩子想少走一点，怎么取舍？",
+        "answer": "在立方体集合，只选一层走。看完泊位和船就折返，或直接走去海滩，把立方体留作再次集合的地标。"
+      },
+      {
+        "question": "如果下雨，怎样改这段行程？",
+        "answer": "先查当天蓬皮杜中心是否营业。如果进馆，把去灯塔那段无遮阴的步道留到雨势减弱后再走。"
+      },
+      {
+        "question": "坐双体帆船能直接到海滩下船吗？",
+        "answer": "这是从一号码头出发的可选海湾观光。要去沙滩，从灯塔附近接马拉盖塔海滨步道即可。"
+      },
+      {
+        "question": "店铺和餐厅的营业时间一样吗？",
+        "answer": "到 Muelle Uno 官方商户目录查你准备去的那一家。博物馆入馆时间和帆船出发时段另查各自渠道。"
+      }
+    ],
+    "title": "马拉加 Muelle Uno 一号码头攻略｜港口步道、灯塔和海滩",
+    "description": "从马拉加老城经二号码头、蓬皮杜中心和 La Farola 灯塔走到马拉盖塔海滩。附免费步行路线、到达方式、拍照点和双体帆船选择。",
+    "intro": "想逛全两个码头，从滨海广场（Plaza de la Marina）出发。时间紧、只想看灯塔和海滩，就从蓬皮杜中心的彩色玻璃立方体起步。两条走法都能全程在室外免费步行。"
+  }
+}
