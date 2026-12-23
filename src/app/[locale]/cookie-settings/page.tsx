@@ -1,6 +1,6 @@
 import { setRequestLocale } from 'next-intl/server';
 import type { Metadata } from 'next';
-import CookieSettingsClient from './CookieSettingsClient';
+import CookieSettingsContent from './CookieSettingsContent';
 
 export async function generateMetadata({
   params,
@@ -34,5 +34,5 @@ export default async function CookiePage({
 }) {
   const { locale } = await params;
   setRequestLocale(locale);
-  return <CookieSettingsClient />;
+  return <CookieSettingsContent />;
 }

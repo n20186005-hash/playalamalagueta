@@ -243,21 +243,30 @@
   },
   "privacy": {
     "title": "Política de Privacidad",
-    "lastUpdated": "Última actualización: Mayo 2026",
+    "lastUpdated": "Última actualización: diciembre de 2026",
     "sections": [
       {
-        "title": "Recopilación de Información",
-        "content": "Cuando visita nuestro sitio web, podemos recopilar automáticamente información básica sobre su dispositivo, navegador y comportamiento de navegación para brindarle una mejor experiencia de usuario. Esta información no contiene su identidad personal."
+        "title": "Alojamiento y tráfico del sitio",
+        "content": "Cloudflare sirve este sitio y trata datos de conexión y de las solicitudes, como la dirección IP. Puede enviar informes de errores de red. El sitio no carga etiquetas de Google Analytics ni de publicidad."
       },
       {
-        "title": "Uso de Cookies",
-        "content": "Utilizamos cookies para analizar el tráfico del sitio web y optimizar el contenido de las páginas. Puede gestionar sus preferencias en cualquier momento a través de la opción de Configuración de Cookies en la parte inferior de nuestro sitio."
+        "title": "Idioma y apariencia",
+        "content": "La cookie NEXT_LOCALE puede recordar tu idioma durante la sesión del navegador. El sitio guarda el tema claro u oscuro en el almacenamiento del navegador. Puedes borrar estas preferencias desde el navegador."
       },
       {
-        "title": "Seguridad y Protección de Datos",
-        "content": "Nos comprometemos a proteger la seguridad de sus datos de privacidad y no venderemos, alquilaremos ni comerciaremos con sus datos de navegación a ninguna organización comercial de terceros."
+        "title": "Servicios de Google",
+        "content": "El sitio solicita sus tipografías a Google Fonts. Los mapas integrados solo se cargan al pulsar Mostrar Google Maps. Al mostrar un mapa, se envía una solicitud a Google, que puede usar cookies según sus propias políticas. Pulsa Ocultar Google Maps para retirar el mapa de la página. Esto no borra los datos que Google ya haya recibido o guardado."
+      },
+      {
+        "title": "Enlaces externos y reservas",
+        "content": "Si sigues un enlace externo, el otro sitio aplica su propia política de privacidad. El enlace de Viator contiene identificadores que pueden atribuir la reserva a esta guía. Viator gestiona los datos de reserva y pago."
       }
-    ]
+    ],
+    "map": {
+      "notice": "Al mostrar este mapa, tu navegador se conecta a Google, que puede usar cookies.",
+      "show": "Mostrar Google Maps",
+      "hide": "Ocultar Google Maps"
+    }
   },
   "terms": {
     "title": "Términos de Servicio",
@@ -279,22 +288,16 @@
   },
   "cookieSettings": {
     "title": "Configuración de Cookies",
-    "description": "Gestione sus preferencias de cookies.",
+    "description": "Consulta qué datos guarda el sitio y cómo controlar los mapas integrados.",
     "essential": {
-      "title": "Cookies Esenciales",
-      "description": "Requeridas para la funcionalidad básica del sitio web y no se pueden desactivar.",
-      "badge": "Siempre activas"
+      "title": "Preferencias del sitio",
+      "description": "El navegador puede recordar tu idioma durante la sesión y guardar el tema claro u oscuro. Puedes borrar estos datos en la configuración del sitio de tu navegador."
     },
-    "analytics": {
-      "title": "Análisis",
-      "description": "Nos ayudan a entender el comportamiento de los visitantes y mejorar el sitio web."
+    "maps": {
+      "title": "Google Maps opcional",
+      "description": "Pulsa Mostrar Google Maps en la página donde quieras ver el mapa. Pulsa Ocultar Google Maps para retirarlo. El sitio no guarda esta elección para otras páginas."
     },
-    "marketing": {
-      "title": "Marketing",
-      "description": "Utilizadas para seguimiento entre sitios y entrega de anuncios personalizados."
-    },
-    "save": "Guardar Preferencias",
-    "saved": "¡Preferencias guardadas!"
+    "privacyLink": "Lee la política de privacidad"
   },
   "officialManagement": {
     "title": "Playa pública y servicios municipales",

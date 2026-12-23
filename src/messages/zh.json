@@ -243,21 +243,30 @@
   },
   "privacy": {
     "title": "隐私政策",
-    "lastUpdated": "最后更新：2026年5月",
+    "lastUpdated": "最后更新：2026年12月",
     "sections": [
       {
-        "title": "信息收集",
-        "content": "当您访问我们的网站时，我们可能会自动收集有关您设备、浏览器和浏览行为的基本信息，以便为您提供更好的用户体验。这些信息不包含您的身份特征。"
+        "title": "网站托管与流量",
+        "content": "本站由 Cloudflare 提供访问服务。Cloudflare 会处理 IP 地址等连接及请求信息，并可接收网络错误报告。本站不加载 Google Analytics 或广告标签。"
       },
       {
-        "title": "Cookie 的使用",
-        "content": "我们使用 Cookie 来分析网站流量并优化页面内容。您可以通过本站底部的 Cookie 设置选项来随时管理您的偏好。"
+        "title": "语言与外观",
+        "content": "NEXT_LOCALE Cookie 可在当前浏览器会话中记住语言。本站会在浏览器本地保存浅色或深色主题。您可在浏览器中清除这些设置。"
       },
       {
-        "title": "数据安全与保护",
-        "content": "我们致力于保护您的隐私数据安全，不会将您的浏览数据出售、出租或交易给任何第三方商业机构。"
+        "title": "Google 服务",
+        "content": "本站从 Google Fonts 请求字体。内嵌地图仅在您选择「显示 Google 地图」后加载。显示地图时，浏览器会向 Google 发送请求，Google 可能依其政策使用 Cookie。选择「隐藏 Google 地图」可移除内嵌地图，但不会删除 Google 已收到或保存的数据。"
+      },
+      {
+        "title": "外部链接与预订",
+        "content": "打开外部网站后，对方会按自己的隐私政策处理您的访问。Viator 链接含有可将预订归因给本站的标识。预订和付款资料由 Viator 处理。"
       }
-    ]
+    ],
+    "map": {
+      "notice": "显示地图会连接到 Google。Google 可能使用 Cookie。",
+      "show": "显示 Google 地图",
+      "hide": "隐藏 Google 地图"
+    }
   },
   "terms": {
     "title": "服务条款",
@@ -279,22 +288,16 @@
   },
   "cookieSettings": {
     "title": "Cookie 设置",
-    "description": "管理您的Cookie偏好。",
+    "description": "了解本站在浏览器中保存的信息，以及如何控制内嵌地图。",
     "essential": {
-      "title": "必要的Cookie",
-      "description": "基本网站功能所需，无法关闭。",
-      "badge": "始终启用"
+      "title": "网站偏好",
+      "description": "浏览器可在本次会话中记住语言，也可保存浅色或深色主题。您可在浏览器的网站设置中清除这些信息。"
     },
-    "analytics": {
-      "title": "分析",
-      "description": "帮助我们了解访客行为并改进网站。"
+    "maps": {
+      "title": "可选的 Google 地图",
+      "description": "在需要查看地图的页面选择「显示 Google 地图」。选择「隐藏 Google 地图」即可将其移除。本站不会为其他页面保存这项选择。"
     },
-    "marketing": {
-      "title": "营销",
-      "description": "用于跨网站跟踪和个性化广告展示。"
-    },
-    "save": "保存设置",
-    "saved": "设置已保存！"
+    "privacyLink": "阅读隐私政策"
   },
   "officialManagement": {
     "title": "公共海滩与市政服务",

@@ -1,4 +1,5 @@
 import { useTranslations } from 'next-intl';
+import OptionalMap from './OptionalMap';
 
 export default function MapEmbed() {
   const t = useTranslations('mapSection');
@@ -16,21 +17,12 @@ export default function MapEmbed() {
         <div className="w-12 h-0.5 mb-10" style={{ background: 'var(--accent)' }} />
 
         {/* Map */}
-        <div
-          className="map-container relative rounded-xl overflow-hidden"
-          style={{ border: '1px solid var(--map-border)' }}
-        >
-          <iframe
-            src={t('embedSrc')}
-            width="100%"
-            height="450"
-            style={{ border: 0 }}
-            allowFullScreen
-            loading="lazy"
-            referrerPolicy="strict-origin-when-cross-origin"
-            title="Google Maps - Playa de la Malagueta, Málaga"
-          />
-        </div>
+        <OptionalMap
+          className="map-container relative overflow-hidden rounded-xl border border-[var(--map-border)]"
+          frameClassName="block h-[450px] w-full"
+          src={t('embedSrc')}
+          title="Google Maps - Playa de la Malagueta, Málaga"
+        />
 
         {/* Open in Google Maps */}
         <div className="mt-6 flex justify-center">

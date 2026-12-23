@@ -243,21 +243,30 @@
   },
   "privacy": {
     "title": "Privacy Policy",
-    "lastUpdated": "Last updated: May 2026",
+    "lastUpdated": "Last updated: December 2026",
     "sections": [
       {
-        "title": "Information Collection",
-        "content": "When you visit our website, we may automatically collect basic information about your device, browser, and browsing behavior to provide a better user experience. This information does not contain your personal identity."
+        "title": "Hosting and site traffic",
+        "content": "Cloudflare delivers this site and processes connection and request information such as IP addresses. It can report network errors. The site does not load a Google Analytics or advertising tag."
       },
       {
-        "title": "Use of Cookies",
-        "content": "We use cookies to analyze website traffic and optimize page content. You can manage your preferences at any time through the Cookie Settings option at the bottom of our site."
+        "title": "Language and appearance",
+        "content": "The NEXT_LOCALE cookie can remember your language for the browser session. The site saves your light or dark theme in browser storage. You can clear these settings in your browser."
       },
       {
-        "title": "Data Security and Protection",
-        "content": "We are committed to protecting the security of your privacy data and will not sell, rent, or trade your browsing data to any third-party commercial organizations."
+        "title": "Google services",
+        "content": "The site requests its typefaces from Google Fonts. Embedded Google Maps load only when you select Show Google Maps. Showing a map sends a request to Google, which may use cookies under its own policies. Select Hide Google Maps to remove the embed. This does not erase data Google has already received or stored."
+      },
+      {
+        "title": "External links and bookings",
+        "content": "If you follow an external link, the destination handles your visit under its own privacy policy. The Viator link contains identifiers that can attribute a booking to this guide. Viator handles booking and payment information."
       }
-    ]
+    ],
+    "map": {
+      "notice": "Showing this map connects to Google. Google may use cookies.",
+      "show": "Show Google Maps",
+      "hide": "Hide Google Maps"
+    }
   },
   "terms": {
     "title": "Terms of Service",
@@ -279,22 +288,16 @@
   },
   "cookieSettings": {
     "title": "Cookie Settings",
-    "description": "Manage your cookie preferences.",
+    "description": "See what this site stores and how to control embedded maps.",
     "essential": {
-      "title": "Essential Cookies",
-      "description": "Required for basic website functionality and cannot be switched off.",
-      "badge": "Always active"
+      "title": "Site preferences",
+      "description": "Your browser can remember your language for the session and store your light or dark theme. Clear these in your browser’s site settings."
     },
-    "analytics": {
-      "title": "Analytics",
-      "description": "Help us understand visitor behavior and improve the website."
+    "maps": {
+      "title": "Optional Google Maps",
+      "description": "Use Show Google Maps on each page to load the map. Select Hide Google Maps to remove it. The site does not save that choice for other pages."
     },
-    "marketing": {
-      "title": "Marketing",
-      "description": "Used for cross-site tracking and personalized ad delivery."
-    },
-    "save": "Save Preferences",
-    "saved": "Preferences saved!"
+    "privacyLink": "Read the Privacy Policy"
   },
   "officialManagement": {
     "title": "Public beach and municipal services",

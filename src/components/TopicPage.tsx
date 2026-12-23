@@ -3,6 +3,7 @@ import { BASE_URL, CATEGORY_LABELS, type Locale, type TopicEntry, type TopicLoca
 import { getTopic, topicContent } from '@/lib/topics';
 import { nearbyText } from '@/lib/nearby/directory';
 import TopicFaq from './TopicFaq';
+import MuelleUnoSailing from './MuelleUnoSailing';
 import TravelHero from './TravelHero';
 import { photos } from '@/lib/nearby/photos';
 import { getPlace, mapsFor } from '@/lib/nearby/directory';
@@ -149,7 +150,8 @@ export default function TopicPage({ locale, slug, entry, content }: Props) {
             >
               {content.intro}
             </p>
-           {(slug === 'getting-here' || slug === 'facilities') && <BeachSources locale={locale} slug={slug} />}
+            {slug === 'muelle-uno' && <MuelleUnoSailing locale={locale} />}
+            {(slug === 'getting-here' || slug === 'facilities') && <BeachSources locale={locale} slug={slug} />}
           </div>
         </section>
 

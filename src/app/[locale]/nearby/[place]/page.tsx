@@ -5,6 +5,7 @@ import Header from '@/components/Header';
 import TravelHero from '@/components/TravelHero';
 import { planFor } from '@/lib/nearby/planning';
 import Footer from '@/components/Footer';
+import OptionalMap from '@/components/OptionalMap';
 import { areaNames, alternatesFor, beachMaps, checkedOn, cityBus, getPlace, isLocale, mapsFor, nearbyText, pairedGuides, places } from '@/lib/nearby/directory';
 import { secondRoundQuestions } from '@/lib/nearby/second-round';
 import { photos } from '@/lib/nearby/photos';
@@ -154,9 +155,13 @@ export default async function NearbyPlace({ params }: Props) {
               <li><a className="underline" href={cityBus}>{t.bus}</a></li>
               <li><a className="underline" href={beachMaps}>{t.beach} · Google Maps</a></li>
             </ul>
-            <iframe className="mt-4 h-72 w-full rounded-xl border border-[var(--border-color)]" loading="lazy"
+            <OptionalMap
+              key={mapQuery}
+              className="mt-4 overflow-hidden rounded-xl border border-[var(--border-color)]"
+              frameClassName="block h-72 w-full border-0"
               title={`${labels.mapTitle} ${title}`}
-              src={`https://maps.google.com/maps?q=${encodeURIComponent(mapQuery)}&output=embed`} />
+              src={`https://maps.google.com/maps?q=${encodeURIComponent(mapQuery)}&output=embed`}
+            />
           </section>
           <section>
             <h2 className="font-display text-2xl font-semibold text-[var(--text-primary)]">{t.source}</h2>
