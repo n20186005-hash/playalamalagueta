@@ -166,6 +166,13 @@ export default async function LocaleLayout({
   return (
     <html lang={locale === 'zh' ? 'zh-CN' : locale === 'es' ? 'es-ES' : 'en'} suppressHydrationWarning>
       <head>
+        <meta name="google-adsense-account" content="ca-pub-9279583389810634" />
+        {/* Keep the script inert and out of React's script preload handling. */}
+        <template
+          dangerouslySetInnerHTML={{
+            __html: '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9279583389810634" crossorigin="anonymous"></script>',
+          }}
+        />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(touristAttractionSchema) }}
